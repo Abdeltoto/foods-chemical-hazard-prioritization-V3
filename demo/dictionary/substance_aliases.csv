@@ -1,0 +1,2066 @@
+﻿substance_id,alias,alias_key,rule,source,shared_key
+CAS:100-42-5,"Ethylene, phenyl-",ethylene phenyl,name,pubchem_synonym,False
+CAS:100-42-5,"Monomer, Styrene",monomer styrene,name,pubchem_synonym,False
+CAS:100-42-5,Phenethylene,phenethylene,name,pubchem_synonym,False
+CAS:100-42-5,Phenylethylene,phenylethylene,name,pubchem_synonym,False
+CAS:100-42-5,Phenylethylene; Vinylbenzene,phenylethylene vinylbenzene,name,pubchem_synonym,False
+CAS:100-42-5,Styrene monomer,styrene monomer,name,pubchem_synonym,False
+CAS:100-42-5,Vinylbenzol,vinylbenzol,name,pubchem_synonym,False
+CAS:100-42-5,styrene,styrene,name,seed,False
+CAS:10048-13-2,STC,stc,abbrev_strict,seed,False
+CAS:10048-13-2,"3a,12c-Dihydro-8-hydroxy-6-methoxy-7H-furo(3',2':4,5)furo(2,3-c)xanthen-7-one",3a 12c dihydro 8 hydroxy 6 methoxy 7h furo 3 2 4 5 furo 2 3 c xanthen 7 one,name,pubchem_synonym,False
+CAS:10048-13-2,"3a,2':4,5]furo[2,3-c]xanthen-7-one",3a 2 4 5 furo 2 3 c xanthen 7 one,name,pubchem_synonym,False
+CAS:10048-13-2,"7H-Furo(3',2':4,5)furo(2,3-c)xanthen-7-one, 3a,12c-dihydro-8-hydroxy-6-methoxy-",7h furo 3 2 4 5 furo 2 3 c xanthen 7 one 3a 12c dihydro 8 hydroxy 6 methoxy,name,pubchem_synonym,False
+CAS:10048-13-2,"7H-Furo[3',5]furo[2,3-c]xanthen-7-one, 3a,12c-dihydro-8-hydroxy-6-methoxy-",7h furo 3 5 furo 2 3 c xanthen 7 one 3a 12c dihydro 8 hydroxy 6 methoxy,name,pubchem_synonym,False
+CAS:10048-13-2,"8-Hydroxy-6-methoxy-3a,12c-dihydro-7H-furo[3',2':4,5]furo[2,3-c]xanthen-7-one",8 hydroxy 6 methoxy 3a 12c dihydro 7h furo 3 2 4 5 furo 2 3 c xanthen 7 one,name,pubchem_synonym,False
+CAS:10048-13-2,STERIGMATOCYSTIN [IARC],sterigmatocystin iarc,name,pubchem_synonym,False
+CAS:10048-13-2,sterigmatocystin,sterigmatocystin,name,seed,False
+CAS:101043-37-2,MC-LR,mc lr,abbrev,seed,False
+CAS:101043-37-2,5-L-Arginine-microcystin LA,5 l arginine microcystin la,name,pubchem_synonym,False
+CAS:101043-37-2,5-L-Argininecyanoginosin LA,5 l argininecyanoginosin la,name,pubchem_synonym,False
+CAS:101043-37-2,"Cyanoginosin LA, 5-L-arginine-",cyanoginosin la 5 l arginine,name,pubchem_synonym,False
+CAS:101043-37-2,MICROCYSTIN-LR [IARC],microcystin lr iarc,name,pubchem_synonym,False
+CAS:101043-37-2,"microcystin-la, 5-l-arginine-",microcystin la 5 l arginine,name,pubchem_synonym,False
+CAS:101043-37-2,microcystin-lr,microcystin lr,name,seed,False
+CAS:10265-92-6,(methoxy(methylsulfanyl)phosphoryl)amine,methoxy methylsulfanyl phosphoryl amine,name,pubchem_synonym,False
+CAS:10265-92-6,Metamidofos estrella,metamidofos estrella,name,pubchem_synonym,False
+CAS:10265-92-6,Methamidophos [ANSI:BSI:ISO],methamidophos ansi bsi iso,name,pubchem_synonym,False
+CAS:10265-92-6,Methyl phosphoramidothioate,methyl phosphoramidothioate,name,pubchem_synonym,False
+CAS:10265-92-6,"O,S-DIMETHYL ESTER AMIDE OF AMIDOTHIOATE",o s dimethyl ester amide of amidothioate,name,pubchem_synonym,False
+CAS:10265-92-6,"O,S-Dimethyl phosphoramidothioate",o s dimethyl phosphoramidothioate,name,pubchem_synonym,False
+CAS:10265-92-6,"O,S-Dimethyl phosphoramidothiolate",o s dimethyl phosphoramidothiolate,name,pubchem_synonym,False
+CAS:10265-92-6,"O,S-dimethyl phosphoroamidothioate",o s dimethyl phosphoroamidothioate,name,pubchem_synonym,False
+CAS:10265-92-6,"O,S-dimethylphosphoroamidothioate",o s dimethylphosphoroamidothioate,name,pubchem_synonym,False
+CAS:10265-92-6,"Phosphoramidothioic acid O,S-dimethyl ester",phosphoramidothioic acid o s dimethyl ester,name,pubchem_synonym,False
+CAS:10265-92-6,"Thiophosphorsaeure-O,S-dimethylesteramid",thiophosphorsaeure o s dimethylesteramid,name,pubchem_synonym,False
+CAS:10265-92-6,[amino(methylsulfanyl)phosphoryl]oxymethane,amino methylsulfanyl phosphoryl oxymethane,name,pubchem_synonym,False
+CAS:10265-92-6,methamidophos,methamidophos,name,seed,False
+CAS:10265-92-6,"o,S-Dimethyl amidothiophosphate",o s dimethyl amidothiophosphate,name,pubchem_synonym,False
+CAS:10605-21-7,2-(Carbomethoxyamino)benzimidazole,2 carbomethoxyamino benzimidazole,name,pubchem_synonym,False
+CAS:10605-21-7,2-(Methoxycarbamoyl)benzimidazole,2 methoxycarbamoyl benzimidazole,name,pubchem_synonym,False
+CAS:10605-21-7,Benzimidazolecarbamic,benzimidazolecarbamic,name,pubchem_synonym,False
+CAS:10605-21-7,"Carbamic acid, 1H-benzimidazol-2-yl-, methyl ester",carbamic acid 1h benzimidazol 2 yl methyl ester,name,pubchem_synonym,False
+CAS:10605-21-7,Carbendazol,carbendazol,name,pubchem_synonym,False
+CAS:10605-21-7,Carbendazole,carbendazole,name,pubchem_synonym,False
+CAS:10605-21-7,Methyl 1H-benzimidazole-2-carbamate,methyl 1h benzimidazole 2 carbamate,name,pubchem_synonym,False
+CAS:10605-21-7,Methyl 2-benzimidazolecarbamate,methyl 2 benzimidazolecarbamate,name,pubchem_synonym,False
+CAS:10605-21-7,Methyl benzimidazol-2-ylcarbamate,methyl benzimidazol 2 ylcarbamate,name,pubchem_synonym,False
+CAS:10605-21-7,Methyl benzimidazolylcarbamate,methyl benzimidazolylcarbamate,name,pubchem_synonym,False
+CAS:10605-21-7,carbendazim,carbendazim,name,seed,False
+CAS:10605-21-7,carbendazine,carbendazine,name,pubchem_synonym,False
+CAS:10605-21-7,methyl N-(1H-benzimidazol-2-yl)carbamate,methyl n 1h benzimidazol 2 yl carbamate,name,pubchem_synonym,False
+CAS:107-02-8,2-Propen-1-one,2 propen 1 one,name,pubchem_synonym,False
+CAS:107-02-8,Acrolein (stabilized with hydroquinone),acrolein stabilized with hydroquinone,name,pubchem_synonym,False
+CAS:107-02-8,Acrolein-d4DISCONTINUED,acrolein d4discontinued,name,pubchem_synonym,False
+CAS:107-02-8,acrolein,acrolein,name,seed,False
+CAS:107-02-8,trans-Acrolein,trans acrolein,name,pubchem_synonym,False
+CAS:1071-83-6,(Carboxymethylamino)methylphosphonic acid,carboxymethylamino methylphosphonic acid,name,pubchem_synonym,False
+CAS:1071-83-6,(Phosphonomethyl)glycine,phosphonomethyl glycine,name,pubchem_synonym,False
+CAS:1071-83-6,(carboxymethylazaniumyl)methyl-hydroxyphosphinate,carboxymethylazaniumyl methyl hydroxyphosphinate,name,pubchem_synonym,False
+CAS:1071-83-6,2-((Phosphonomethyl)amino)acetic acid,2 phosphonomethyl amino acetic acid,name,pubchem_synonym,False
+CAS:1071-83-6,2-(phosphonomethylamino)acetic acid,2 phosphonomethylamino acetic acid,name,pubchem_synonym,False
+CAS:1071-83-6,"Glycine, N-(phosphonomethyl)-",glycine n phosphonomethyl,name,pubchem_synonym,False
+CAS:1071-83-6,Glyphosate CT,glyphosate ct,name,pubchem_synonym,False
+CAS:1071-83-6,Glyphosphate,glyphosphate,name,pubchem_synonym,False
+CAS:1071-83-6,N-(PHOSPHONOMETHYL)-GLYCINE,n phosphonomethyl glycine,name,pubchem_synonym,False
+CAS:1071-83-6,N-Phosphomethylglycine,n phosphomethylglycine,name,pubchem_synonym,False
+CAS:1071-83-6,N-Phosphonomethylglycine,n phosphonomethylglycine,name,pubchem_synonym,False
+CAS:1071-83-6,Phosphonomethyliminoacetic acid,phosphonomethyliminoacetic acid,name,pubchem_synonym,False
+CAS:1071-83-6,[(phosphonomethyl)amino]acetic acid,phosphonomethyl amino acetic acid,name,pubchem_synonym,False
+CAS:1071-83-6,glyphosate,glyphosate,name,seed,False
+CAS:1071-83-6,phosphonomethylglycine,phosphonomethylglycine,name,pubchem_synonym,False
+CAS:107534-96-3,"(RS)-1-(4-Chlorophenyl)-4,4-dimethyl-3-(1H-1,2,4-triazol-1-ylmethyl)pentan-3-ol",rs 1 4 chlorophenyl 4 4 dimethyl 3 1h 1 2 4 triazol 1 ylmethyl pentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,"(RS)-1-p-Chlorophenyl-4,4-dimethyl-3-(1H-1,2,4-triazol-1-ylmethyl)pentan-3-ol",rs 1 p chlorophenyl 4 4 dimethyl 3 1h 1 2 4 triazol 1 ylmethyl pentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,"1-(4-Chlorophenyl)-4,4-dimethyl-3-(1,2,4-triazol-1-ylmethyl)pentan-3-ol",1 4 chlorophenyl 4 4 dimethyl 3 1 2 4 triazol 1 ylmethyl pentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,"1-(4-Chlorophenyl)-4,4-dimethyl-3-(1H-1,2,4-triazol-1-ylmethyl)-3-pentanol",1 4 chlorophenyl 4 4 dimethyl 3 1h 1 2 4 triazol 1 ylmethyl 3 pentanol,name,pubchem_synonym,False
+CAS:107534-96-3,"1-(4-Chlorophenyl)-4,4-dimethyl-3-[(1H-1,2,4-triazol-1-yl)methyl]pentan-3-ol",1 4 chlorophenyl 4 4 dimethyl 3 1h 1 2 4 triazol 1 yl methyl pentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,"1-(4-chlorophenyl)-4,4-dimethyl-3-(1H-1,2,4-triazol-1-ylmethyl)pentan-3-ol",1 4 chlorophenyl 4 4 dimethyl 3 1h 1 2 4 triazol 1 ylmethyl pentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,"3-((1H-1,2,4-Triazol-1-yl)methyl)-1-(4-chlorophenyl)-4,4-dimethylpentan-3-ol",3 1h 1 2 4 triazol 1 yl methyl 1 4 chlorophenyl 4 4 dimethylpentan 3 ol,name,pubchem_synonym,False
+CAS:107534-96-3,Ethyltrianol,ethyltrianol,name,pubchem_synonym,False
+CAS:107534-96-3,tebuconazole,tebuconazole,name,seed,False
+CAS:108-78-1,"1,3,5-Triazine-2,4,6(1H,3H,5H)-triimine",1 3 5 triazine 2 4 6 1h 3h 5h triimine,name,pubchem_synonym,False
+CAS:108-78-1,"1,3,5-Triazine-2,4,6-triamine",1 3 5 triazine 2 4 6 triamine,name,pubchem_synonym,False
+CAS:108-78-1,"1,3,5-Triazine-2,4,6-triamine (Melamine)",1 3 5 triazine 2 4 6 triamine melamine,name,pubchem_synonym,False
+CAS:108-78-1,"1,3,5-triazinane-2,4,6-triimine",1 3 5 triazinane 2 4 6 triimine,name,pubchem_synonym,False
+CAS:108-78-1,"2,4,6-Triamino-1,3,5-triazine",2 4 6 triamino 1 3 5 triazine,name,pubchem_synonym,False
+CAS:108-78-1,"2,4,6-Triamino-s-triazine",2 4 6 triamino s triazine,name,pubchem_synonym,False
+CAS:108-78-1,"2,4,6-Triaminotriazine",2 4 6 triaminotriazine,name,pubchem_synonym,False
+CAS:108-78-1,Melamine Monomer,melamine monomer,name,pubchem_synonym,False
+CAS:108-78-1,"NtN',N''-tri-2-pyridinyl-1,3,5-triazine-2,4,6-triamine",ntn n tri 2 pyridinyl 1 3 5 triazine 2 4 6 triamine,name,pubchem_synonym,False
+CAS:108-78-1,Triaminotriazine,triaminotriazine,name,pubchem_synonym,False
+CAS:108-78-1,melamine,melamine,name,seed,False
+CAS:108-78-1,"s-Triazine, 2,4,6-triamino-",s triazine 2 4 6 triamino,name,pubchem_synonym,False
+CAS:108-78-1,s-Triazinetriamine,s triazinetriamine,name,pubchem_synonym,False
+CAS:108-78-1,s-triaminotriazine,s triaminotriazine,name,pubchem_synonym,False
+CAS:108-78-1,sym-Triaminotriazine,sym triaminotriazine,name,pubchem_synonym,False
+CAS:110-00-9,"1,4-Epoxy-1,3-butadiene",1 4 epoxy 1 3 butadiene,name,pubchem_synonym,False
+CAS:110-00-9,2-Furan,2 furan,name,pubchem_synonym,False
+CAS:110-00-9,FURAN [IARC],furan iarc,name,pubchem_synonym,False
+CAS:110-00-9,Furan (stabilized with BHT),furan stabilized with bht,name,pubchem_synonym,False
+CAS:110-00-9,Oxacyclopentadiene,oxacyclopentadiene,name,pubchem_synonym,False
+CAS:110-00-9,Oxycyclopentadiene,oxycyclopentadiene,name,pubchem_synonym,False
+CAS:110-00-9,beta-furan,beta furan,name,pubchem_synonym,False
+CAS:110-00-9,furan,furan,name,seed,False
+CAS:110-44-1,(2-Butenylidene)acetic acid,2 butenylidene acetic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(2E,4E)-2,4-Hexadienoic acid",2e 4e 2 4 hexadienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(2E,4E)-hexa-2,4-dienoic acid",2e 4e hexa 2 4 dienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(E,E)-1,3-pentadiene-1-carboxylic acid",e e 1 3 pentadiene 1 carboxylic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(E,E)-2,4-Hexadienoic acid",e e 2 4 hexadienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(E,E)-Sorbic acid",e e sorbic acid,name,pubchem_synonym,False
+CAS:110-44-1,"(e,e)-4-hexadienoicacid",e e 4 hexadienoicacid,name,pubchem_synonym,False
+CAS:110-44-1,"1,3-Pentadiene-1-carboxylic acid",1 3 pentadiene 1 carboxylic acid,name,pubchem_synonym,False
+CAS:110-44-1,"1,3-Pentadiene-1-carboxylic acid, (E,E)-",1 3 pentadiene 1 carboxylic acid e e,name,pubchem_synonym,False
+CAS:110-44-1,"2,4-Hexadienoic acid, (2E,4E)-",2 4 hexadienoic acid 2e 4e,name,pubchem_synonym,False
+CAS:110-44-1,"2,4-Hexadienoic acid, (E,E)-",2 4 hexadienoic acid e e,name,pubchem_synonym,False
+CAS:110-44-1,2-Propenylacrylic acid,2 propenylacrylic acid,name,pubchem_synonym,False
+CAS:110-44-1,"2E,4E-Hexadienoic acid",2e 4e hexadienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"Acetic acid, (2-butenylidene)-",acetic acid 2 butenylidene,name,pubchem_synonym,False
+CAS:110-44-1,"Acetic acid, crotylidene-",acetic acid crotylidene,name,pubchem_synonym,False
+CAS:110-44-1,"Acid, Hexadienoic",acid hexadienoic,name,pubchem_synonym,False
+CAS:110-44-1,Crotylidene acetic acid,crotylidene acetic acid,name,pubchem_synonym,False
+CAS:110-44-1,"Hexa-2,4-dienoic acid",hexa 2 4 dienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,Hexadienic acid,hexadienic acid,name,pubchem_synonym,False
+CAS:110-44-1,Hexadienoic acid,hexadienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"Hexadienoic acid, (E,E)",hexadienoic acid e e,name,pubchem_synonym,False
+CAS:110-44-1,"Kyselina 1,3-pentadien-1-karboxylova",kyselina 1 3 pentadien 1 karboxylova,name,pubchem_synonym,False
+CAS:110-44-1,Sorbic acid (NF),sorbic acid nf,name,pubchem_synonym,False
+CAS:110-44-1,alpha-trans-gamma-trans-Sorbic acid,alpha trans gamma trans sorbic acid,name,pubchem_synonym,False
+CAS:110-44-1,potassium sorbate,potassium sorbate,name,seed,False
+CAS:110-44-1,sorbates,sorbates,name,seed,False
+CAS:110-44-1,sorbic acid,sorbic acid,name,seed,False
+CAS:110-44-1,"trans,trans-2,4-Hexadienoic acid",trans trans 2 4 hexadienoic acid,name,pubchem_synonym,False
+CAS:110-44-1,"trans,trans-Sorbic acid",trans trans sorbic acid,name,pubchem_synonym,False
+CAS:112-86-7,(13Z)-13-Docosenoic acid,13z 13 docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,(13Z)-Docosenoic acid,13z docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,(13Z)-docos-13-enoic acid,13z docos 13 enoic acid,name,pubchem_synonym,False
+CAS:112-86-7,(Z)-13-Docosenoic acid,z 13 docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,(Z)-13-docosenoate,z 13 docosenoate,name,pubchem_synonym,False
+CAS:112-86-7,(Z)-Docos-13-enoic acid,z docos 13 enoic acid,name,pubchem_synonym,False
+CAS:112-86-7,.delta.13-cis-Docosenoic acid,delta 13 cis docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,"13-Docosenoic acid, (13Z)-",13 docosenoic acid 13z,name,pubchem_synonym,False
+CAS:112-86-7,"13-Docosenoic acid, (Z)-",13 docosenoic acid z,name,pubchem_synonym,False
+CAS:112-86-7,13-cis-Docosenoic acid,13 cis docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,13-docosenoate,13 docosenoate,name,pubchem_synonym,False
+CAS:112-86-7,Cis 13-docosaenoic Acid,cis 13 docosaenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,Cis-docos-13-enoic Acid,cis docos 13 enoic acid,name,pubchem_synonym,False
+CAS:112-86-7,Fatty Acid 22:1 n-9 cis,fatty acid 22 1 n 9 cis,name,pubchem_synonym,False
+CAS:112-86-7,Fatty Acid cis 22:1 n-9,fatty acid cis 22 1 n 9,name,pubchem_synonym,False
+CAS:112-86-7,cis-13-Docosenoate,cis 13 docosenoate,name,pubchem_synonym,False
+CAS:112-86-7,cis-13-Docosenoic acid,cis 13 docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,cis-erucic acid,cis erucic acid,name,pubchem_synonym,False
+CAS:112-86-7,cis-eruic acid,cis eruic acid,name,pubchem_synonym,False
+CAS:112-86-7,delta 13-cis-Docosenoate,delta 13 cis docosenoate,name,pubchem_synonym,False
+CAS:112-86-7,delta13-cis-Docosenoic acid,delta13 cis docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,delta13:14-Docosenoic acid,delta13 14 docosenoic acid,name,pubchem_synonym,False
+CAS:112-86-7,erucic acid,erucic acid,name,seed,False
+CAS:115-29-7,"1,4,5,6,7,7-Hexachloro-8,9,10-trinorborn-5-en-2,3-ylenedimethyl sulphite",1 4 5 6 7 7 hexachloro 8 9 10 trinorborn 5 en 2 3 ylenedimethyl sulphite,name,pubchem_synonym,False
+CAS:115-29-7,Endosulfan 35 EC,endosulfan 35 ec,name,pubchem_synonym,False
+CAS:115-29-7,"Hexachlorohexahydromethano-2,4,3-benzodioxathiepin-3-oxide",hexachlorohexahydromethano 2 4 3 benzodioxathiepin 3 oxide,name,pubchem_synonym,False
+CAS:115-29-7,Thiodan 4E Insecticide Liquid,thiodan 4e insecticide liquid,name,pubchem_synonym,False
+CAS:115-29-7,Thiodan 4EC Insecticide,thiodan 4ec insecticide,name,pubchem_synonym,False
+CAS:115-29-7,Thiodan 50 WP Insecticide,thiodan 50 wp insecticide,name,pubchem_synonym,False
+CAS:115-29-7,Thiodan Dust Insecticide,thiodan dust insecticide,name,pubchem_synonym,False
+CAS:115-29-7,Thiosulfan,thiosulfan,name,pubchem_synonym,False
+CAS:115-29-7,Thiosulfan tionel,thiosulfan tionel,name,pubchem_synonym,False
+CAS:115-29-7,Thiotox (insecticide),thiotox insecticide,name,pubchem_synonym,False
+CAS:115-29-7,alpha Endosulfan,alpha endosulfan,name,pubchem_synonym,False
+CAS:115-29-7,endosulfan,endosulfan,name,seed,False
+CAS:1162-65-8,AFB-1,afb 1,abbrev,seed,False
+CAS:1162-65-8,AFB1,afb1,abbrev,seed,False
+CAS:1162-65-8,5-carboxylate,5 carboxylate,name,pubchem_synonym,False
+CAS:1162-65-8,"Aflatoxin B1, reference material",aflatoxin b1 reference material,name,pubchem_synonym,False
+CAS:1162-65-8,aflatoxin b1,aflatoxin b1,name,seed,False
+CAS:116355-83-0,FB1,fb1,abbrev,seed,False
+CAS:116355-83-0,FUMONISIN B1 [IARC],fumonisin b1 iarc,name,pubchem_synonym,False
+CAS:116355-83-0,"Fumonisin B1, reference material",fumonisin b1 reference material,name,pubchem_synonym,False
+CAS:116355-83-0,fumonisin b1,fumonisin b1,name,seed,False
+CAS:116355-84-1,FB2,fb2,abbrev,seed,False
+CAS:116355-84-1,"Fumonisin B2, Fusarium moniliforme",fumonisin b2 fusarium moniliforme,name,pubchem_synonym,False
+CAS:116355-84-1,fumonisin b2,fumonisin b2,name,seed,False
+CAS:1165-39-5,AFG1,afg1,abbrev,seed,False
+CAS:1165-39-5,aflatoxin g1,aflatoxin g1,name,seed,False
+CAS:1165-39-5,rac-Des(4-cyclohexyl-L-proline) Fosinopril Acetic Acid,rac des 4 cyclohexyl l proline fosinopril acetic acid,name,pubchem_synonym,False
+CAS:117-81-7,DEHP,dehp,abbrev,seed,False
+CAS:117-81-7,"1,2-Benzenedicarboxylic acid bis(2-ethylhexyl) ester",1 2 benzenedicarboxylic acid bis 2 ethylhexyl ester,name,pubchem_synonym,False
+CAS:117-81-7,"1,2-Benzenedicarboxylic acid, 1,2-bis(2-ethylhexyl) ester",1 2 benzenedicarboxylic acid 1 2 bis 2 ethylhexyl ester,name,pubchem_synonym,False
+CAS:117-81-7,"1,2-bis(2-ethylhexyl) benzene-1,2-dicarboxylate",1 2 bis 2 ethylhexyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:117-81-7,2-Ethylhexyl phthalate,2 ethylhexyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,"Bis(2-ethylhexyl) 1, 2-benzenedicarboxylate",bis 2 ethylhexyl 1 2 benzenedicarboxylate,name,pubchem_synonym,False
+CAS:117-81-7,"Bis(2-ethylhexyl) benzene-1,2-dicarboxylate",bis 2 ethylhexyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:117-81-7,Bis(2-ethylhexyl) o-phthalate,bis 2 ethylhexyl o phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Bis(ethylhexyl) phthalate,bis ethylhexyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Di(2-ethylhexyl) o-phthalate,di 2 ethylhexyl o phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Di(2-ethylhexyl) orthophthalate,di 2 ethylhexyl orthophthalate,name,pubchem_synonym,False
+CAS:117-81-7,Di(ethylhexyl) phthalate,di ethylhexyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Dioctylphthalate,dioctylphthalate,name,pubchem_synonym,False
+CAS:117-81-7,Ethyl hexyl phthalate,ethyl hexyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Ethylhexyl phthalate,ethylhexyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Octyl phthalate,octyl phthalate,name,pubchem_synonym,False
+CAS:117-81-7,Phthalic Acid Bis(2-ethylhexyl) Ester,phthalic acid bis 2 ethylhexyl ester,name,pubchem_synonym,False
+CAS:117-81-7,Phthalic acid di(2-ethylhexyl) ester,phthalic acid di 2 ethylhexyl ester,name,pubchem_synonym,False
+CAS:117-81-7,bis(2-ethylhexyl) phthalate,bis 2 ethylhexyl phthalate,name,seed,False
+CAS:117-81-7,di(2-ethylhexyl) phthalate,di 2 ethylhexyl phthalate,name,seed,False
+CAS:117-81-7,diethylhexyl phthalate,diethylhexyl phthalate,name,seed,False
+CAS:118-74-1,HCB,hcb,abbrev_strict,seed,False
+CAS:118-74-1,"1,2,3,4,5,6-Hexachlorobenzene",1 2 3 4 5 6 hexachlorobenzene,name,pubchem_synonym,False
+CAS:118-74-1,"1,2,3,4,5,6-hexachloro-benzene",1 2 3 4 5 6 hexachloro benzene,name,pubchem_synonym,False
+CAS:118-74-1,"Benzene, 1,2,3,4,5,6-hexachloro-",benzene 1 2 3 4 5 6 hexachloro,name,pubchem_synonym,False
+CAS:118-74-1,"Benzene, hexachloro-",benzene hexachloro,name,pubchem_synonym,False
+CAS:118-74-1,Hexachlorbenzol,hexachlorbenzol,name,pubchem_synonym,False
+CAS:118-74-1,Hexachlorbenzol [German],hexachlorbenzol german,name,pubchem_synonym,False
+CAS:118-74-1,Hexachlorobenzene [BSI:ISO],hexachlorobenzene bsi iso,name,pubchem_synonym,False
+CAS:118-74-1,Hexcachlorbenzen,hexcachlorbenzen,name,pubchem_synonym,False
+CAS:118-74-1,Julin's carbon chloride,julin s carbon chloride,name,pubchem_synonym,False
+CAS:118-74-1,Julin's chloride,julin s chloride,name,pubchem_synonym,False
+CAS:118-74-1,Pentachlorophenyl chloride,pentachlorophenyl chloride,name,pubchem_synonym,False
+CAS:118-74-1,Pentachlorophenylchloride,pentachlorophenylchloride,name,pubchem_synonym,False
+CAS:118-74-1,Perchlorobenzene,perchlorobenzene,name,pubchem_synonym,False
+CAS:118-74-1,Phenyl perchloryl,phenyl perchloryl,name,pubchem_synonym,False
+CAS:118-74-1,hexachlorobenzene,hexachlorobenzene,name,seed,False
+CAS:120068-37-3,Fipronil (ema epar: veterinary),fipronil ema epar veterinary,name,pubchem_synonym,False
+CAS:120068-37-3,Fipronil CRS,fipronil crs,name,pubchem_synonym,False
+CAS:120068-37-3,Fluocyanobenpyrazole;Termidor,fluocyanobenpyrazole termidor,name,pubchem_synonym,False
+CAS:120068-37-3,fipronil,fipronil,name,seed,False
+CAS:121-75-5,Carbethoxy malathion,carbethoxy malathion,name,pubchem_synonym,False
+CAS:121-75-5,Malathion E50,malathion e50,name,pubchem_synonym,False
+CAS:121-75-5,Oleophosphothion,oleophosphothion,name,pubchem_synonym,False
+CAS:121-75-5,Ortho Malathion,ortho malathion,name,pubchem_synonym,False
+CAS:121-75-5,Phosphothion,phosphothion,name,pubchem_synonym,False
+CAS:121-75-5,malathion,malathion,name,seed,False
+CAS:122-34-9,"1,3,5-Triazine-2,4-diamine, 6-chloro-N,N'-diethyl-",1 3 5 triazine 2 4 diamine 6 chloro n n diethyl,name,pubchem_synonym,False
+CAS:122-34-9,"2,4-Bis(ethylamino)-6-chloro-1,3,5-triazine",2 4 bis ethylamino 6 chloro 1 3 5 triazine,name,pubchem_synonym,False
+CAS:122-34-9,"2,4-Bis(ethylamino)-6-chloro-s-triazine",2 4 bis ethylamino 6 chloro s triazine,name,pubchem_synonym,False
+CAS:122-34-9,"2-Chloro-4,6-bis(ethylamino)-1,3,5-triazine",2 chloro 4 6 bis ethylamino 1 3 5 triazine,name,pubchem_synonym,False
+CAS:122-34-9,"2-Chloro-4,6-bis(ethylamino)-s-triazine",2 chloro 4 6 bis ethylamino s triazine,name,pubchem_synonym,False
+CAS:122-34-9,"6-Chloro-N,N'-diethyl-1,3,5-triazine-2,4-diamine",6 chloro n n diethyl 1 3 5 triazine 2 4 diamine,name,pubchem_synonym,False
+CAS:122-34-9,"6-Chloro-N2,N4-diethyl-1,3,5-triazine-2,4-diamine",6 chloro n2 n4 diethyl 1 3 5 triazine 2 4 diamine,name,pubchem_synonym,False
+CAS:122-34-9,Simazine 80W,simazine 80w,name,pubchem_synonym,False
+CAS:122-34-9,Tafazine 50-W,tafazine 50 w,name,pubchem_synonym,False
+CAS:122-34-9,"s-Triazine, 2-chloro-4,6-bis(ethylamino)-",s triazine 2 chloro 4 6 bis ethylamino,name,pubchem_synonym,False
+CAS:122-34-9,simazine,simazine,name,seed,False
+CAS:131860-33-8,Azoxystrobine x,azoxystrobine x,name,pubchem_synonym,False
+CAS:131860-33-8,Methyl (E)-2-(2-(6-(2-cyanopheoxy)pyrimidin-4-yloxy)phenyl)-3-methoxypropenoate,methyl e 2 2 6 2 cyanopheoxy pyrimidin 4 yloxy phenyl 3 methoxypropenoate,name,pubchem_synonym,False
+CAS:131860-33-8,azoxystrobin,azoxystrobin,name,seed,False
+CAS:131860-33-8,methyl (2E)-2-(2-(6-(2-cyanophenoxy)pyrimidin-4-yloxy)phenyl)-3-methoxyacrylate,methyl 2e 2 2 6 2 cyanophenoxy pyrimidin 4 yloxy phenyl 3 methoxyacrylate,name,pubchem_synonym,False
+CAS:131860-33-8,methyl (E)-2-(2-((6-(2-cyanophenoxy)pyrimidin-4-yl)oxy)phenyl)-3-methoxyacrylate,methyl e 2 2 6 2 cyanophenoxy pyrimidin 4 yl oxy phenyl 3 methoxyacrylate,name,pubchem_synonym,False
+CAS:131860-33-8,methyl (E)-2-[2-[6-(2-cyanophenoxy)pyrimidin-4-yloxy]phenyl]-3-methoxyacrylate,methyl e 2 2 6 2 cyanophenoxy pyrimidin 4 yloxy phenyl 3 methoxyacrylate,name,pubchem_synonym,False
+CAS:133-06-2,"1,2,3,6-Tetrahydro-N-(trichloromethylthio)phthalimide",1 2 3 6 tetrahydro n trichloromethylthio phthalimide,name,pubchem_synonym,False
+CAS:133-06-2,Captan 50W,captan 50w,name,pubchem_synonym,False
+CAS:133-06-2,N-(Trichlor-methylthio)-phthalimid,n trichlor methylthio phthalimid,name,pubchem_synonym,False
+CAS:133-06-2,"N-Trichloromethylthio-3a,4,7,7a-tetrahydrophthalimide",n trichloromethylthio 3a 4 7 7a tetrahydrophthalimide,name,pubchem_synonym,False
+CAS:133-06-2,N-[(Trichloromethyl)thio]tetrahydrophthalimide,n trichloromethyl thio tetrahydrophthalimide,name,pubchem_synonym,False
+CAS:133-06-2,Stauffer captan,stauffer captan,name,pubchem_synonym,False
+CAS:133-06-2,"Trichloromethylthio-1,2,5,6-tetrahydrophthalamide",trichloromethylthio 1 2 5 6 tetrahydrophthalamide,name,pubchem_synonym,False
+CAS:133-06-2,Vancide P-75,vancide p 75,name,pubchem_synonym,False
+CAS:133-06-2,captan,captan,name,seed,False
+CAS:13463-67-7,E171,e171,abbrev,seed,False
+CAS:13463-67-7,TiO2,tio2,abbrev,seed,False
+CAS:13463-67-7,Calcotone White T,calcotone white t,name,pubchem_synonym,False
+CAS:13463-67-7,titanium dioxide,titanium dioxide,name,seed,False
+CAS:136379-59-4,FB3,fb3,abbrev,seed,False
+CAS:136379-59-4,fumonisin b3,fumonisin b3,name,seed,False
+CAS:138261-41-3,(2E)-1-((6-chloropyridin-3-yl)methyl)-N-nitroimidazolidin-2-imine,2e 1 6 chloropyridin 3 yl methyl n nitroimidazolidin 2 imine,name,pubchem_synonym,False
+CAS:138261-41-3,(NE)-N-(1-((6-chloropyridin-3-yl)methyl)imidazolidin-2-ylidene)nitramide,ne n 1 6 chloropyridin 3 yl methyl imidazolidin 2 ylidene nitramide,name,pubchem_synonym,False
+CAS:138261-41-3,1-((6-Chloro-3-pyridinyl)methyl)-N-nitro-2-imidazolidinimine,1 6 chloro 3 pyridinyl methyl n nitro 2 imidazolidinimine,name,pubchem_synonym,False
+CAS:138261-41-3,1-((6-Chloro-3-pyridyl)methyl)-N-nitro-2-imidazolidinimine,1 6 chloro 3 pyridyl methyl n nitro 2 imidazolidinimine,name,pubchem_synonym,False
+CAS:138261-41-3,1-(2-Chloro-5-pyridylmethyl)-2-(nitroimino)imidazolidine,1 2 chloro 5 pyridylmethyl 2 nitroimino imidazolidine,name,pubchem_synonym,False
+CAS:138261-41-3,1-(6-chloro-3-pyridylmethyl)-N-nitroimidazolidin-2-ylideneamine,1 6 chloro 3 pyridylmethyl n nitroimidazolidin 2 ylideneamine,name,pubchem_synonym,False
+CAS:138261-41-3,"2-Imidazolidinimine, 1-((6-chloro-3-pyridinyl)methyl)-N-nitro-",2 imidazolidinimine 1 6 chloro 3 pyridinyl methyl n nitro,name,pubchem_synonym,False
+CAS:138261-41-3,2-chloro-5-(((2Z)-2-(nitroimino)imidazolidin-1-yl)methyl)pyridine,2 chloro 5 2z 2 nitroimino imidazolidin 1 yl methyl pyridine,name,pubchem_synonym,False
+CAS:138261-41-3,N-(1-((6-chloropyridin-3-yl)methyl)imidazolidin-2-ylidene)nitramide,n 1 6 chloropyridin 3 yl methyl imidazolidin 2 ylidene nitramide,name,pubchem_synonym,False
+CAS:138261-41-3,imidacloprid,imidacloprid,name,seed,False
+CAS:14277-97-5,DA,da,abbrev_strict,seed,False
+CAS:14277-97-5,"(3S,4S)-4-((2Z,4E,6R)-6-carboxyhepta-2,4-dien-2-yl)-3-(carboxymethyl)-L-proline",3s 4s 4 2z 4e 6r 6 carboxyhepta 2 4 dien 2 yl 3 carboxymethyl l proline,name,pubchem_synonym,False
+CAS:14277-97-5,"4-(6-carboxyhepta-2,4-dien-2-yl)-3-(carboxymethyl)pyrrolidine-2-carboxylic acid",4 6 carboxyhepta 2 4 dien 2 yl 3 carboxymethyl pyrrolidine 2 carboxylic acid,name,pubchem_synonym,False
+CAS:14277-97-5,"Domoic Acid, Mytilus edulis",domoic acid mytilus edulis,name,pubchem_synonym,False
+CAS:14277-97-5,L-Domoic acid,l domoic acid,name,pubchem_synonym,False
+CAS:14277-97-5,domoic acid,domoic acid,name,seed,False
+CAS:143-50-0,"1,2,3,4,6,7,8,9,10,10-decachloropentacyclo[5.3.0.02,6.03,9.04,8]decan-5-one",1 2 3 4 6 7 8 9 10 10 decachloropentacyclo 5 3 0 02 6 03 9 04 8 decan 5 one,name,pubchem_synonym,False
+CAS:143-50-0,Chlordecone (kepone),chlordecone kepone,name,pubchem_synonym,False
+CAS:143-50-0,Chlorodecone,chlorodecone,name,pubchem_synonym,False
+CAS:143-50-0,"Decachloro-1,3,4-metheno-2H-cyclobuta(cd)pentalen-2-one",decachloro 1 3 4 metheno 2h cyclobuta cd pentalen 2 one,name,pubchem_synonym,False
+CAS:143-50-0,Decachloroketone,decachloroketone,name,pubchem_synonym,False
+CAS:143-50-0,"Decachlorooctahydro-1,3,4-metheno-2H-cyclobuta(cd)-pentalen-2-one",decachlorooctahydro 1 3 4 metheno 2h cyclobuta cd pentalen 2 one,name,pubchem_synonym,False
+CAS:143-50-0,Decachlorooctahydro-kepone-2-one,decachlorooctahydro kepone 2 one,name,pubchem_synonym,False
+CAS:143-50-0,"Decachloropentacyclo(5.2.1.0(2,6).0(3,9).0(5,8))decan-4-one",decachloropentacyclo 5 2 1 0 2 6 0 3 9 0 5 8 decan 4 one,name,pubchem_synonym,False
+CAS:143-50-0,"Decachloropentacyclo(5.2.1.0(sup 2,6).0(sup 3,9).0(sup 5,8))decan-4-one",decachloropentacyclo 5 2 1 0 sup 2 6 0 sup 3 9 0 sup 5 8 decan 4 one,name,pubchem_synonym,False
+CAS:143-50-0,"Decachloropentacyclo(5.3.0.0(sup 2,6).0(sup 4,10).0(sup 5,9))decan-3-one",decachloropentacyclo 5 3 0 0 sup 2 6 0 sup 4 10 0 sup 5 9 decan 3 one,name,pubchem_synonym,False
+CAS:143-50-0,Decachlorotetracyclodecanone,decachlorotetracyclodecanone,name,pubchem_synonym,False
+CAS:143-50-0,"Decachlorotetrahydro-4,7-methanoindeneone",decachlorotetrahydro 4 7 methanoindeneone,name,pubchem_synonym,False
+CAS:143-50-0,"Kepone-2-one, decachlorooctahydro-",kepone 2 one decachlorooctahydro,name,pubchem_synonym,False
+CAS:143-50-0,"Perchloropentacyclo(5.3.0.0(2,6).0(3,9).0(4,8))decan-5-one",perchloropentacyclo 5 3 0 0 2 6 0 3 9 0 4 8 decan 5 one,name,pubchem_synonym,False
+CAS:143-50-0,chlordecone,chlordecone,name,seed,False
+CAS:143-50-0,decachlorooctahydrokepone-2-one,decachlorooctahydrokepone 2 one,name,pubchem_synonym,False
+CAS:143-50-0,"decachloropentacyclo(5.3.0.02,6.03,9.04,8)decan-5-one",decachloropentacyclo 5 3 0 02 6 03 9 04 8 decan 5 one,name,pubchem_synonym,False
+CAS:143-50-0,kepone,kepone,name,seed,False
+CAS:14797-55-8,65 -Nitrate & Nitrite in milk powder,65 nitrate nitrite in milk powder,name,pubchem_synonym,False
+CAS:14797-55-8,"ISOSORBIDE DINITRATE, DILUTED IMPURITY A [EP IMPURITY]",isosorbide dinitrate diluted impurity a ep impurity,name,pubchem_synonym,False
+CAS:14797-55-8,"ISOSORBIDE MONONITRATE, DILUTED IMPURITY A [EP IMPURITY]",isosorbide mononitrate diluted impurity a ep impurity,name,pubchem_synonym,False
+CAS:14797-55-8,"NITRIC ACID, ION(1-)",nitric acid ion 1,name,pubchem_synonym,False
+CAS:14797-55-8,"Nitrate (6CI,7CI,8CI,9CI)",nitrate 6ci 7ci 8ci 9ci,name,pubchem_synonym,False
+CAS:14797-55-8,Nitrate (No3-),nitrate no3,name,pubchem_synonym,False
+CAS:14797-55-8,Nitrate(1-),nitrate 1,name,pubchem_synonym,False
+CAS:14797-55-8,"Nitrate(1-); Nitrato; Nitric acid, ion(1-)",nitrate 1 nitrato nitric acid ion 1,name,pubchem_synonym,False
+CAS:14797-55-8,nitrate,nitrate,name,seed,False
+CAS:14797-55-8,nitrates,nitrates,name,seed,False
+CAS:14797-55-8,trioxidonitrate(1-),trioxidonitrate 1,name,pubchem_synonym,False
+CAS:14797-55-8,trioxonitrate(1-),trioxonitrate 1,name,pubchem_synonym,False
+CAS:14797-65-0,Nitrite Ion,nitrite ion,name,pubchem_synonym,False
+CAS:14797-65-0,Nitrite anion,nitrite anion,name,pubchem_synonym,False
+CAS:14797-65-0,Nitrite(1-),nitrite 1,name,pubchem_synonym,False
+CAS:14797-65-0,Nitrogen dioxide ion(1-),nitrogen dioxide ion 1,name,pubchem_synonym,False
+CAS:14797-65-0,Nitrogen peroxide ion(1-),nitrogen peroxide ion 1,name,pubchem_synonym,False
+CAS:14797-65-0,"Nitrous acid, ion(1-)",nitrous acid ion 1,name,pubchem_synonym,False
+CAS:14797-65-0,dioxidonitrate(1-),dioxidonitrate 1,name,pubchem_synonym,False
+CAS:14797-65-0,dioxonitrate(1-),dioxonitrate 1,name,pubchem_synonym,False
+CAS:14797-65-0,nitrite,nitrite,name,seed,False
+CAS:14797-65-0,nitrites,nitrites,name,seed,False
+CAS:14797-65-0,potassium nitrite,potassium nitrite,name,seed,False
+CAS:14797-65-0,sodium nitrite,sodium nitrite,name,seed,False
+CAS:14797-73-0,"PERCHLORIC ACID, ION(1-)",perchloric acid ion 1,name,pubchem_synonym,False
+CAS:14797-73-0,Perchlorate ion (ClO41-),perchlorate ion clo41,name,pubchem_synonym,False
+CAS:14797-73-0,Perchlorate ion(1-),perchlorate ion 1,name,pubchem_synonym,False
+CAS:14797-73-0,Perchlorate ions,perchlorate ions,name,pubchem_synonym,False
+CAS:14797-73-0,Perchlorate(1-),perchlorate 1,name,pubchem_synonym,False
+CAS:14797-73-0,perchlorate,perchlorate,name,seed,False
+CAS:14797-73-0,perchlorates,perchlorates,name,seed,False
+CAS:14797-73-0,tetraoxidochlorate(1-),tetraoxidochlorate 1,name,pubchem_synonym,False
+CAS:14797-73-0,tetraoxochlorate(1-),tetraoxochlorate 1,name,pubchem_synonym,False
+CAS:14797-73-0,tetraoxochlorate(VII),tetraoxochlorate vii,name,pubchem_synonym,False
+CAS:14866-68-3,"CHLORIC ACID, ION(1-)",chloric acid ion 1,name,pubchem_synonym,False
+CAS:14866-68-3,Chlorate ion,chlorate ion,name,pubchem_synonym,False
+CAS:14866-68-3,Chlorate(1-),chlorate 1,name,pubchem_synonym,False
+CAS:14866-68-3,Chlorine oxide (ClO3(1-)),chlorine oxide clo3 1,name,pubchem_synonym,False
+CAS:14866-68-3,chlorate,chlorate,name,seed,False
+CAS:14866-68-3,chlorates,chlorates,name,seed,False
+CAS:14866-68-3,trioxidochlorate(1-),trioxidochlorate 1,name,pubchem_synonym,False
+CAS:149-29-1,PAT,pat,abbrev_strict,seed,False
+CAS:149-29-1,"(2, 3,4-lactone",2 3 4 lactone,name,pubchem_synonym,False
+CAS:149-29-1,"(2,4-Dihydroxy-2H-pyran-3(6H)-ylidene)acetic acid, 3,4-lactone",2 4 dihydroxy 2h pyran 3 6h ylidene acetic acid 3 4 lactone,name,pubchem_synonym,False
+CAS:149-29-1,"2,4-Dihydroxy-2H-pyran-delta-3(6H),alpha-acetic acid-3,4-lactone",2 4 dihydroxy 2h pyran delta 3 6h alpha acetic acid 3 4 lactone,name,pubchem_synonym,False
+CAS:149-29-1,"2H-Pyran-delta(sup 3(6H),alpha)-acetic acid, 2,4-dihydroxy-, 3,4-lactone",2h pyran delta sup 3 6h alpha acetic acid 2 4 dihydroxy 3 4 lactone,name,pubchem_synonym,False
+CAS:149-29-1,"4,6-Dihydro-4-hydroxy-2H-furo(3,2-c)pyran-2-one",4 6 dihydro 4 hydroxy 2h furo 3 2 c pyran 2 one,name,pubchem_synonym,False
+CAS:149-29-1,"4-Hydroxy-4,6-dihydrofuro[4,5-c]pyran-2-one",4 hydroxy 4 6 dihydrofuro 4 5 c pyran 2 one,name,pubchem_synonym,False
+CAS:149-29-1,"4-Hydroxy-4H-furo(3,2-C)pyran-2(6H)-one",4 hydroxy 4h furo 3 2 c pyran 2 6h one,name,pubchem_synonym,False
+CAS:149-29-1,"4-hydroxy-2H,4H,6H-furo(3,2-c)pyran-2-one",4 hydroxy 2h 4h 6h furo 3 2 c pyran 2 one,name,pubchem_synonym,False
+CAS:149-29-1,"4-hydroxy-4,6-dihydrofuro(3,2-c)pyran-2-one",4 hydroxy 4 6 dihydrofuro 3 2 c pyran 2 one,name,pubchem_synonym,False
+CAS:149-29-1,"4H-Furo(3,2-c)pyran-2(6H)-one, 4-hydroxy-",4h furo 3 2 c pyran 2 6h one 4 hydroxy,name,pubchem_synonym,False
+CAS:149-29-1,"4H-Furo(3,3-c)pyran-2(6H)-one, 4-hydroxy-",4h furo 3 3 c pyran 2 6h one 4 hydroxy,name,pubchem_synonym,False
+CAS:149-29-1,"4H-Furo[3, 4-hydroxy-",4h furo 3 4 hydroxy,name,pubchem_synonym,False
+CAS:149-29-1,"Acetic acid, (2,4-dihydroxy-2H-pyran-3(6H)-ylidene)-, 3,4-lactone",acetic acid 2 4 dihydroxy 2h pyran 3 6h ylidene 3 4 lactone,name,pubchem_synonym,False
+CAS:149-29-1,patulin,patulin,name,seed,False
+CAS:153719-23-4,(E)-thiamethoxam,e thiamethoxam,name,pubchem_synonym,False
+CAS:153719-23-4,"3-((2-chloro-1,3-thiazol-5-yl)methyl)-5-methyl-N-nitro-1,3,5-oxadiazinan-4-imine",3 2 chloro 1 3 thiazol 5 yl methyl 5 methyl n nitro 1 3 5 oxadiazinan 4 imine,name,pubchem_synonym,False
+CAS:153719-23-4,thiamethoxam,thiamethoxam,name,seed,False
+CAS:15541-45-4,"Bromate (8CI,9CI)",bromate 8ci 9ci,name,pubchem_synonym,False
+CAS:15541-45-4,Bromate (BrO3(1-)),bromate bro3 1,name,pubchem_synonym,False
+CAS:15541-45-4,Bromate ion (BrO31-),bromate ion bro31,name,pubchem_synonym,False
+CAS:15541-45-4,"Bromic acid, ion(1-)",bromic acid ion 1,name,pubchem_synonym,False
+CAS:15541-45-4,bromate,bromate,name,seed,False
+CAS:15541-45-4,trioxidobromate(1-),trioxidobromate 1,name,pubchem_synonym,False
+CAS:160430-64-8,(1E)-N-((6-chloro-3-pyridinyl)methyl)-N'-cyano-N-methylethanimidamide,1e n 6 chloro 3 pyridinyl methyl n cyano n methylethanimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,(1E)-N-[(6-chloropyridin-3-yl)methyl]-N'-cyano-N-methylethanimidamide,1e n 6 chloropyridin 3 yl methyl n cyano n methylethanimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,(E)-N-((6-Chloropyridin-3-yl)methyl)-N'-cyano-N-methylacetimidamide,e n 6 chloropyridin 3 yl methyl n cyano n methylacetimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,(E)-N-(6-Chloro-3-pyridyl)methyl-N'-cyano-N-methylacetamidine,e n 6 chloro 3 pyridyl methyl n cyano n methylacetamidine,name,pubchem_synonym,False
+CAS:160430-64-8,(E)-acetamiprid,e acetamiprid,name,pubchem_synonym,False
+CAS:160430-64-8,(E/Z)-Acetamiprid,e z acetamiprid,name,pubchem_synonym,False
+CAS:160430-64-8,(Z)-acetamiprid,z acetamiprid,name,pubchem_synonym,False
+CAS:160430-64-8,Acetamiprid 10 microg/mL in Ethyl acetate,acetamiprid 10 microg ml in ethyl acetate,name,pubchem_synonym,False
+CAS:160430-64-8,Acetamipride,acetamipride,name,pubchem_synonym,False
+CAS:160430-64-8,"Ethanimidamide, N-((6-chloro-3-pyridinyl)methyl)-N'-cyano-N-methyl-, (1E)-",ethanimidamide n 6 chloro 3 pyridinyl methyl n cyano n methyl 1e,name,pubchem_synonym,False
+CAS:160430-64-8,"Ethanimidamide, N-((6-chloro-3-pyridinyl)methyl)-N'-cyano-N-methyl-, (E)-",ethanimidamide n 6 chloro 3 pyridinyl methyl n cyano n methyl e,name,pubchem_synonym,False
+CAS:160430-64-8,N-((6-Chloro-3-pyridinyl)methyl)-N'-cyano-N-methylethanimidamide,n 6 chloro 3 pyridinyl methyl n cyano n methylethanimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,N-((6-Chloropyridin-3-yl)methyl)-N'-cyano-N-methylacetimidamide,n 6 chloropyridin 3 yl methyl n cyano n methylacetimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,N-[(6-chloro-3-pyridyl)methyl]-N'-cyano-N-methyl-acetamidine,n 6 chloro 3 pyridyl methyl n cyano n methyl acetamidine,name,pubchem_synonym,False
+CAS:160430-64-8,N-[(6-chloropyridin-3-yl)methyl]-N'-cyano-N-methylethanimidamide,n 6 chloropyridin 3 yl methyl n cyano n methylethanimidamide,name,pubchem_synonym,False
+CAS:160430-64-8,acetamiprid,acetamiprid,name,seed,False
+CAS:16056-34-1,MeHg,mehg,abbrev,seed,False
+CAS:16056-34-1,"Mercury, methyl-",mercury methyl,name,pubchem_synonym,False
+CAS:16056-34-1,Monomethyl mercury,monomethyl mercury,name,pubchem_synonym,False
+CAS:16056-34-1,Monomethylmercury,monomethylmercury,name,pubchem_synonym,False
+CAS:16056-34-1,methyl mercury,methyl mercury,name,seed,False
+CAS:16056-34-1,methylemercury,methylemercury,name,pubchem_synonym,False
+CAS:16056-34-1,methylmercury,methylmercury,name,seed,False
+CAS:16056-34-1,methylmercury hydride,methylmercury hydride,name,pubchem_synonym,False
+CAS:16984-48-8,"Drinking water, fluoride treated",drinking water fluoride treated,name,pubchem_synonym,False
+CAS:16984-48-8,FLUORINE ION(F1-),fluorine ion f1,name,pubchem_synonym,False
+CAS:16984-48-8,Fluoride as dust,fluoride as dust,name,pubchem_synonym,False
+CAS:16984-48-8,Fluoride dust,fluoride dust,name,pubchem_synonym,False
+CAS:16984-48-8,Fluoride ion(1-),fluoride ion 1,name,pubchem_synonym,False
+CAS:16984-48-8,Fluoride ion(F-),fluoride ion f,name,pubchem_synonym,False
+CAS:16984-48-8,Fluoride(1-),fluoride 1,name,pubchem_synonym,False
+CAS:16984-48-8,Fluorine ion,fluorine ion,name,pubchem_synonym,False
+CAS:16984-48-8,Fluorine ion(1-),fluorine ion 1,name,pubchem_synonym,False
+CAS:16984-48-8,Fluorine-,fluorine,name,pubchem_synonym,False
+CAS:16984-48-8,Perfluoride,perfluoride,name,pubchem_synonym,False
+CAS:16984-48-8,Topex Neutral pH Fluoride Gel,topex neutral ph fluoride gel,name,pubchem_synonym,False
+CAS:16984-48-8,Topex Neutral pH Fluoride GelMint,topex neutral ph fluoride gelmint,name,pubchem_synonym,False
+CAS:16984-48-8,Topex Neutral pH Fluoride GelStrawberry,topex neutral ph fluoride gelstrawberry,name,pubchem_synonym,False
+CAS:16984-48-8,fluoride,fluoride,name,seed,False
+CAS:16984-48-8,fluoride ion,fluoride ion,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-TCDD",2 3 7 8 tcdd,abbrev,seed,False
+CAS:1746-01-6,TCDD,tcdd,abbrev,seed,False
+CAS:1746-01-6,"2,3,7,8-Czterochlorodwubenzo-p-dwuoksyny",2 3 7 8 czterochlorodwubenzo p dwuoksyny,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Czterochlorodwubenzo-p-dwuoksyny [Polish]",2 3 7 8 czterochlorodwubenzo p dwuoksyny polish,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachloro-p-dioxin",2 3 7 8 tetrachloro p dioxin,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachlorodibenzo(b,e)(1,4)dioxan",2 3 7 8 tetrachlorodibenzo b e 1 4 dioxan,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachlorodibenzo(b,e)(1,4)dioxin",2 3 7 8 tetrachlorodibenzo b e 1 4 dioxin,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachlorodibenzo-1,4-dioxin",2 3 7 8 tetrachlorodibenzo 1 4 dioxin,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachlorodibenzodioxin",2 3 7 8 tetrachlorodibenzodioxin,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-Tetrachlorooxanthrene",2 3 7 8 tetrachlorooxanthrene,name,pubchem_synonym,False
+CAS:1746-01-6,"2,3,7,8-tetrachlorodibenzo-p-dioxin",2 3 7 8 tetrachlorodibenzo p dioxin,name,seed,False
+CAS:1746-01-6,"2,3,7,8-tetrachlorodibenzodioxine",2 3 7 8 tetrachlorodibenzodioxine,name,pubchem_synonym,False
+CAS:1746-01-6,"Dibenzo(b,e)(1,4)dioxin, 2,3,7,8-tetrachloro-",dibenzo b e 1 4 dioxin 2 3 7 8 tetrachloro,name,pubchem_synonym,False
+CAS:1746-01-6,"Dibenzo-p-dioxin, 2,3,7,8-tetrachloro-",dibenzo p dioxin 2 3 7 8 tetrachloro,name,pubchem_synonym,False
+CAS:1746-01-6,Dioxin (herbicide contaminant),dioxin herbicide contaminant,name,pubchem_synonym,False
+CAS:1746-01-6,Tetrachlorodibenzodioxin,tetrachlorodibenzodioxin,name,pubchem_synonym,False
+CAS:175013-18-0,methyl 2-(1-(4-chlorophenyl)pyrazol-3-yloxymethyl)-N-methoxycarbanilate,methyl 2 1 4 chlorophenyl pyrazol 3 yloxymethyl n methoxycarbanilate,name,pubchem_synonym,False
+CAS:175013-18-0,pyraclostrobin,pyraclostrobin,name,seed,False
+CAS:1763-23-1,PFOS,pfos,abbrev,seed,False
+CAS:1763-23-1,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-Heptadecafluoro-1-octanesulfonic acid",1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 8 heptadecafluoro 1 octanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane-1-sulfonic acid",1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 8 heptadecafluorooctane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,"1-Octanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-",1 octanesulfonic acid 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 8 heptadecafluoro,name,pubchem_synonym,False
+CAS:1763-23-1,1-Perfluorooctanesulfonic acid,1 perfluorooctanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,Heptadecafluoro-1-octanesulfonic acid,heptadecafluoro 1 octanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,Heptadecafluoroctan-1-sulfonsyre,heptadecafluoroctan 1 sulfonsyre,name,pubchem_synonym,False
+CAS:1763-23-1,Heptadecafluorooctane-1-sulphonic acid,heptadecafluorooctane 1 sulphonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,Heptadecafluorooctanesulfonic acid,heptadecafluorooctanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,"Heptadecafluorooctanesulfonic acid, potassium salt",heptadecafluorooctanesulfonic acid potassium salt,name,pubchem_synonym,False
+CAS:1763-23-1,PFOS perfluorooctanesulfonic acid,pfos perfluorooctanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,"Perfluorooctanesulfonic acid, potassium salt",perfluorooctanesulfonic acid potassium salt,name,pubchem_synonym,False
+CAS:1763-23-1,Perfluorooctylsulfonic acid,perfluorooctylsulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,heptadecafluoro-1-octane sulfonic acid,heptadecafluoro 1 octane sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,heptadecafluorooctane sulfonic acid,heptadecafluorooctane sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,heptadecafluorooctane sulphonic acid,heptadecafluorooctane sulphonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,heptadecafluorooctane-1-sulfonic acid,heptadecafluorooctane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,heptadecafluorooctanesulphonic acid,heptadecafluorooctanesulphonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,n-perfluorooctane sulfonic acid,n perfluorooctane sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluoro-n-octane sulfonic acid,perfluoro n octane sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluoro-n-octanesulfonic acid,perfluoro n octanesulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluoro-octylsulphonic acid,perfluoro octylsulphonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluorooctane sulfonate,perfluorooctane sulfonate,name,seed,False
+CAS:1763-23-1,perfluorooctane sulfonic acid,perfluorooctane sulfonic acid,name,seed,False
+CAS:1763-23-1,perfluorooctane sulphonic acid,perfluorooctane sulphonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluorooctane-1-sulfonic acid,perfluorooctane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:1763-23-1,perfluorooctanesulfonic acid,perfluorooctanesulfonic acid,name,seed,False
+CAS:17924-92-4,ZEA,zea,abbrev_strict,seed,False
+CAS:17924-92-4,ZEN,zen,abbrev_strict,seed,False
+CAS:17924-92-4,(10S)-Zearalenone,10s zearalenone,name,pubchem_synonym,False
+CAS:17924-92-4,(S)-(-)-Zearalenone,s zearalenone,name,pubchem_synonym,False
+CAS:17924-92-4,6-(10-Hydroxy-6-oxo-trans-1-undecenyl)-beta-resorcylic acid lactone,6 10 hydroxy 6 oxo trans 1 undecenyl beta resorcylic acid lactone,name,pubchem_synonym,False
+CAS:17924-92-4,6-(10-Hydroxy-6-oxo-trans-1-undecenyl)-beta-resorcylic acid-N-lactone,6 10 hydroxy 6 oxo trans 1 undecenyl beta resorcylic acid n lactone,name,pubchem_synonym,False
+CAS:17924-92-4,"Benzoxacyclotetradec-11-en-1-one, 14,16-dihydroxy-3-methyl-7-oxo-, trans-",benzoxacyclotetradec 11 en 1 one 14 16 dihydroxy 3 methyl 7 oxo trans,name,pubchem_synonym,False
+CAS:17924-92-4,"Resorcylic acid, 6-(10-hydroxy-6-oxo-1-undecenyl)-, mu-lactone, trans-",resorcylic acid 6 10 hydroxy 6 oxo 1 undecenyl mu lactone trans,name,pubchem_synonym,False
+CAS:17924-92-4,Zearalenone from Fusarium graminearum,zearalenone from fusarium graminearum,name,pubchem_synonym,False
+CAS:17924-92-4,Zearalenone from Giberella zeae,zearalenone from giberella zeae,name,pubchem_synonym,False
+CAS:17924-92-4,"Zearalenone, reference material",zearalenone reference material,name,pubchem_synonym,False
+CAS:17924-92-4,trans-Zearalenone,trans zearalenone,name,pubchem_synonym,False
+CAS:17924-92-4,zearalenone,zearalenone,name,seed,False
+CAS:188425-85-6,"2-CHLORO-N-(4'-CHLORO(1,1'-BIPHENYL)-2-YL)-3-PYRIDINECARBOXAMIDE",2 chloro n 4 chloro 1 1 biphenyl 2 yl 3 pyridinecarboxamide,name,pubchem_synonym,False
+CAS:188425-85-6,2-Chloro-N-(4'-chloro,2 chloro n 4 chloro,name,pubchem_synonym,False
+CAS:188425-85-6,"2-Chloro-N-(4'-chloro-[1,1'-biphenyl]-2-yl)nicotinamide",2 chloro n 4 chloro 1 1 biphenyl 2 yl nicotinamide,name,pubchem_synonym,False
+CAS:188425-85-6,"2-chloro-N-(4'-chloro(1,1'-biphenyl)-2-yl)pyridine-3-carboxamide",2 chloro n 4 chloro 1 1 biphenyl 2 yl pyridine 3 carboxamide,name,pubchem_synonym,False
+CAS:188425-85-6,2-chloro-N-(4'-chlorobiphenyl-2-yl)nicotinamide,2 chloro n 4 chlorobiphenyl 2 yl nicotinamide,name,pubchem_synonym,False
+CAS:188425-85-6,2-chloro-N-[2-(4-chlorophenyl)phenyl]pyridine-3-carboxamide,2 chloro n 2 4 chlorophenyl phenyl pyridine 3 carboxamide,name,pubchem_synonym,False
+CAS:188425-85-6,"3-Pyridinecarboxamide, 2-chloro-N-(4'-chloro(1,1'-biphenyl)-2-yl)-",3 pyridinecarboxamide 2 chloro n 4 chloro 1 1 biphenyl 2 yl,name,pubchem_synonym,False
+CAS:188425-85-6,"3-Pyridinecarboxamide, 2-chloro-N-(4'chloro",3 pyridinecarboxamide 2 chloro n 4 chloro,name,pubchem_synonym,False
+CAS:188425-85-6,boscalid,boscalid,name,seed,False
+CAS:1897-45-6,"1,3-Benzenedicarbonitrile, 2,4,5,6-tetrachloro-",1 3 benzenedicarbonitrile 2 4 5 6 tetrachloro,name,pubchem_synonym,False
+CAS:1897-45-6,"1,3-Dicyano-2,4,5,6-tetrachlorobenzene",1 3 dicyano 2 4 5 6 tetrachlorobenzene,name,pubchem_synonym,False
+CAS:1897-45-6,"1,3-Dicyanotetrachlorobenzene",1 3 dicyanotetrachlorobenzene,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-Tetrachloro-1,3-benzenedicarbonitrile",2 4 5 6 tetrachloro 1 3 benzenedicarbonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-Tetrachloro-1,3-benzenedicarbonitrile (8CI)",2 4 5 6 tetrachloro 1 3 benzenedicarbonitrile 8ci,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-Tetrachloro-1,3-dicyanobenzene",2 4 5 6 tetrachloro 1 3 dicyanobenzene,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-Tetrachloro-3-cyanobenzonitrile",2 4 5 6 tetrachloro 3 cyanobenzonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-Tetrachloroisophthalonitrile",2 4 5 6 tetrachloroisophthalonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,"2,4,5,6-tetrachlorobenzene-1,3-dicarbonitrile",2 4 5 6 tetrachlorobenzene 1 3 dicarbonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,"Isophthalonitrile, 2,4,5,6-tetrachloro-",isophthalonitrile 2 4 5 6 tetrachloro,name,pubchem_synonym,False
+CAS:1897-45-6,"Isophthalonitrile, tetrachloro-",isophthalonitrile tetrachloro,name,pubchem_synonym,False
+CAS:1897-45-6,Nopcocide N-96,nopcocide n 96,name,pubchem_synonym,False
+CAS:1897-45-6,Tetrachlorisoftalonitril,tetrachlorisoftalonitril,name,pubchem_synonym,False
+CAS:1897-45-6,"Tetrachlorobenzene-1,3-dicarbonitrile",tetrachlorobenzene 1 3 dicarbonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,Tetrachloroisophthalonitrile,tetrachloroisophthalonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,chlorothalonil,chlorothalonil,name,seed,False
+CAS:1897-45-6,m-Tetrachlorophthalodinitrile,m tetrachlorophthalodinitrile,name,pubchem_synonym,False
+CAS:1897-45-6,m-Tetrachlorophthalonitrile,m tetrachlorophthalonitrile,name,pubchem_synonym,False
+CAS:1897-45-6,meta-Tetrachlorophthalodinitrile,meta tetrachlorophthalodinitrile,name,pubchem_synonym,False
+CAS:1912-24-9,Farmco atrazine,farmco atrazine,name,pubchem_synonym,False
+CAS:1912-24-9,atrazine,atrazine,name,seed,False
+CAS:20562-03-2,a-Chaconine,a chaconine,name,pubchem_synonym,False
+CAS:20562-03-2,alpha-chaconine,alpha chaconine,name,seed,False
+CAS:20562-03-2,chaconine,chaconine,name,seed,False
+CAS:210880-92-5,(E)-1-((2-chlorothiazol-5-yl)methyl)-3-methyl-2-nitroguanidine,e 1 2 chlorothiazol 5 yl methyl 3 methyl 2 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,(E)-1-(2-Chloro-5-thiazolylmethyl)-3-methyl-2-nitroguanidine,e 1 2 chloro 5 thiazolylmethyl 3 methyl 2 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,"(E)-1-[(2-chloro-1,3-thiazol-5-yl)methyl]-3-methyl-2-nitroguanidine",e 1 2 chloro 1 3 thiazol 5 yl methyl 3 methyl 2 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,(E)-N-(2-chloro-5-thiazolyl)methyl-N'-methyl-N''-nitroguanidine,e n 2 chloro 5 thiazolyl methyl n methyl n nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,(E)-clothianidin,e clothianidin,name,pubchem_synonym,False
+CAS:210880-92-5,"1-((2-chloro-1,3-thiazol-5-yl)methyl)-2-methyl-3-nitroguanidine",1 2 chloro 1 3 thiazol 5 yl methyl 2 methyl 3 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,"1-((2-chloro-1,3-thiazol-5-yl)methyl)-3-methyl-2-nitroguanidine",1 2 chloro 1 3 thiazol 5 yl methyl 3 methyl 2 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,1-(2-chloro-5-thiazolylmethyl)-3-methyl-2-nitroguanidine,1 2 chloro 5 thiazolylmethyl 3 methyl 2 nitroguanidine,name,pubchem_synonym,False
+CAS:210880-92-5,"Guanidine, N-((2-chloro-5-thiazolyl)methyl)-N'-methyl-N''-nitro-, (C(E))-",guanidine n 2 chloro 5 thiazolyl methyl n methyl n nitro c e,name,pubchem_synonym,False
+CAS:210880-92-5,"Guanidine, N-(2-chloro-5-thiazolyl)methyl-N'-methyl-N''-nitro-, (E)-",guanidine n 2 chloro 5 thiazolyl methyl n methyl n nitro e,name,pubchem_synonym,False
+CAS:210880-92-5,clothianidin,clothianidin,name,seed,False
+CAS:21259-20-1,T-2,t 2,abbrev,seed,False
+CAS:21259-20-1,"4,15-Diacetoxy-8-(3-methylbutyryloxy)-12,13-epoxy-delta-9-trichothecen-3-ol",4 15 diacetoxy 8 3 methylbutyryloxy 12 13 epoxy delta 9 trichothecen 3 ol,name,pubchem_synonym,False
+CAS:21259-20-1,8-(3-Methylbutyryloxy)-diacetoxyscirpenol,8 3 methylbutyryloxy diacetoxyscirpenol,name,pubchem_synonym,False
+CAS:21259-20-1,"8alpha-(3-Methylbutyryloxy)-4beta,15-diacetoxyscirp-9-en-3alpha-ol",8alpha 3 methylbutyryloxy 4beta 15 diacetoxyscirp 9 en 3alpha ol,name,pubchem_synonym,False
+CAS:21259-20-1,"Scirpenol, 8-(3-methylbutyryloxy)-diacetoxy-",scirpenol 8 3 methylbutyryloxy diacetoxy,name,pubchem_synonym,False
+CAS:21259-20-1,t-2 toxin,t 2 toxin,name,seed,False
+CAS:21259-20-1,t2 toxin,t2 toxin,name,seed,False
+CAS:22839-47-0,1-Methyl N-L-alpha-aspartyl-L-phenylalanate,1 methyl n l alpha aspartyl l phenylalanate,name,pubchem_synonym,False
+CAS:22839-47-0,3-Amino-N-(alpha-carboxyphenethyl)succinamic acid N-methyl ester,3 amino n alpha carboxyphenethyl succinamic acid n methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,3-Amino-N-(alpha-methoxycarbonylphenethyl) succinamic acid,3 amino n alpha methoxycarbonylphenethyl succinamic acid,name,pubchem_synonym,False
+CAS:22839-47-0,Asp-Phe methyl ester,asp phe methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,Aspartame (e951),aspartame e951,name,pubchem_synonym,False
+CAS:22839-47-0,"Aspartame, L,L-alpha-",aspartame l l alpha,name,pubchem_synonym,False
+CAS:22839-47-0,Aspartylphenylalanine methyl ester,aspartylphenylalanine methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,"Aspartylphenylalanine, Methyl",aspartylphenylalanine methyl,name,pubchem_synonym,False
+CAS:22839-47-0,L-Aspartyl-L-phenylalanine methyl ester,l aspartyl l phenylalanine methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,L-Aspartyl-L-phenylalanyl methyl ester,l aspartyl l phenylalanyl methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,"L-Phenylalanine, L-alpha-aspartyl-, 2-methyl ester",l phenylalanine l alpha aspartyl 2 methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,"L-Phenylalanine, N-L-alpha-aspartyl-, 1-methyl ester",l phenylalanine n l alpha aspartyl 1 methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,Methyl Aspartylphenylalanine,methyl aspartylphenylalanine,name,pubchem_synonym,False
+CAS:22839-47-0,"Methyl Ester, Aspartylphenylalanine",methyl ester aspartylphenylalanine,name,pubchem_synonym,False
+CAS:22839-47-0,Methyl N-L-alpha-aspartyl-L-phenylalaninate,methyl n l alpha aspartyl l phenylalaninate,name,pubchem_synonym,False
+CAS:22839-47-0,Methyl aspartylphenylalanate,methyl aspartylphenylalanate,name,pubchem_synonym,False
+CAS:22839-47-0,N-L-alpha-Aspartyl-L-phenylalanine 1-methyl ester,n l alpha aspartyl l phenylalanine 1 methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,N-L-alpha-Aspartyl-L-phenylalanine methyl ester,n l alpha aspartyl l phenylalanine methyl ester,name,pubchem_synonym,False
+CAS:22839-47-0,aspartame,aspartame,name,seed,False
+CAS:22839-47-0,methyl L-alpha-aspartyl-L-phenylalaninate,methyl l alpha aspartyl l phenylalaninate,name,pubchem_synonym,False
+CAS:23282-20-4,NIV,niv,abbrev_strict,seed,False
+CAS:23282-20-4,"(3alpha,4beta,7alpha)-3,4,7,15-tetrahydroxy-12,13-epoxytrichothec-9-en-8-one\",3alpha 4beta 7alpha 3 4 7 15 tetrahydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:23282-20-4,"12,13-Epoxy-3,4,7,15-tetrahydroxytrichothec-9-en-8-one",12 13 epoxy 3 4 7 15 tetrahydroxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:23282-20-4,"3-.alpha.,4-.beta.,7-.alpha.,15-Tetrahydroxyscirp-9-en-8-one",3 alpha 4 beta 7 alpha 15 tetrahydroxyscirp 9 en 8 one,name,pubchem_synonym,False
+CAS:23282-20-4,"3-alpha,4-beta,7-alpha,15-Tetrahydroxy-12,13-epoxytrichothec-9-en-8-one",3 alpha 4 beta 7 alpha 15 tetrahydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:23282-20-4,"3alpha,4beta,7alpha,15-tetrahydroxy-12,13-epoxytrichothec-9-en-8-one",3alpha 4beta 7alpha 15 tetrahydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:23282-20-4,Nivalenol from Fusarium nivale,nivalenol from fusarium nivale,name,pubchem_synonym,False
+CAS:23282-20-4,"Trichothec-9-en-8-one, 12,13-epoxy-3alpha,4beta,7alpha,15-tetrahydroxy-",trichothec 9 en 8 one 12 13 epoxy 3alpha 4beta 7alpha 15 tetrahydroxy,name,pubchem_synonym,False
+CAS:23282-20-4,nivalenol,nivalenol,name,seed,False
+CAS:2385-85-5,"1,2,3,4,5,5-Hexachloro-1,3-cyclopentadiene dimer",1 2 3 4 5 5 hexachloro 1 3 cyclopentadiene dimer,name,pubchem_synonym,False
+CAS:2385-85-5,"1,3,4-Metheno-1H-cyclobuta(cd)pentalene, dodecachlorooctahydro-",1 3 4 metheno 1h cyclobuta cd pentalene dodecachlorooctahydro,name,pubchem_synonym,False
+CAS:2385-85-5,"1,3-Cyclopentadiene, 1,2,3,4,5,5-hexachloro-, dimer",1 3 cyclopentadiene 1 2 3 4 5 5 hexachloro dimer,name,pubchem_synonym,False
+CAS:2385-85-5,"Cyclopentadiene, hexachloro-, dimer",cyclopentadiene hexachloro dimer,name,pubchem_synonym,False
+CAS:2385-85-5,"Dodecachlorooctahydro-1,3,4-metheno-1H-cyclobuta(cd)pentalene",dodecachlorooctahydro 1 3 4 metheno 1h cyclobuta cd pentalene,name,pubchem_synonym,False
+CAS:2385-85-5,"Dodecachlorooctahydro-1,3,4-metheno-2H-cyclobuta[cd]pentalene",dodecachlorooctahydro 1 3 4 metheno 2h cyclobuta cd pentalene,name,pubchem_synonym,False
+CAS:2385-85-5,"Dodecachloropentacyclo(3.2.2.0(sup 2,6),0(sup 3,9),0(sup 5,10))decane",dodecachloropentacyclo 3 2 2 0 sup 2 6 0 sup 3 9 0 sup 5 10 decane,name,pubchem_synonym,False
+CAS:2385-85-5,"Dodecachloropentacyclo(5.2.1.0(2,6).0(3,9).0(5,8))decane",dodecachloropentacyclo 5 2 1 0 2 6 0 3 9 0 5 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,Dodecachloropentacyclodecane,dodecachloropentacyclodecane,name,pubchem_synonym,False
+CAS:2385-85-5,Hexachlorocyclopentadiene dimer,hexachlorocyclopentadiene dimer,name,pubchem_synonym,False
+CAS:2385-85-5,Hexachloropentadiene dimer,hexachloropentadiene dimer,name,pubchem_synonym,False
+CAS:2385-85-5,"Pentacyclodecane, dodecachloro-",pentacyclodecane dodecachloro,name,pubchem_synonym,False
+CAS:2385-85-5,Perchlordecone,perchlordecone,name,pubchem_synonym,False
+CAS:2385-85-5,"Perchloropentacyclo(5.2.1.0(2,6).0(3,9).0(5,8))decane",perchloropentacyclo 5 2 1 0 2 6 0 3 9 0 5 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,"Perchloropentacyclo(5.2.1.0(sup 2,6).0(sup 3,9).0(sup 5,8))decane",perchloropentacyclo 5 2 1 0 sup 2 6 0 sup 3 9 0 sup 5 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,"Perchloropentacyclo(5.2.1.02,6.03,9.05,8)decane",perchloropentacyclo 5 2 1 02 6 03 9 05 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,"Perchloropentacyclo(5.3.0.0(2,6).0(3,9).0(4,8))decane",perchloropentacyclo 5 3 0 0 2 6 0 3 9 0 4 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,Perchloropentacyclodecane,perchloropentacyclodecane,name,pubchem_synonym,False
+CAS:2385-85-5,"dodecachlorooctahydro-1,3,4-metheno-2H-cyclobuta(c,d)pentalene",dodecachlorooctahydro 1 3 4 metheno 2h cyclobuta c d pentalene,name,pubchem_synonym,False
+CAS:2385-85-5,"dodecachloropentacyclo(5.3.0.02,6.03,9.04,8)decane",dodecachloropentacyclo 5 3 0 02 6 03 9 04 8 decane,name,pubchem_synonym,False
+CAS:2385-85-5,mirex,mirex,name,seed,False
+CAS:24959-67-9,Bromide (Br-),bromide br,name,pubchem_synonym,False
+CAS:24959-67-9,Bromide - Br(-) @1000microg/mL,bromide br 1000microg ml,name,pubchem_synonym,False
+CAS:24959-67-9,Bromide Anion,bromide anion,name,pubchem_synonym,False
+CAS:24959-67-9,Bromide ions,bromide ions,name,pubchem_synonym,False
+CAS:24959-67-9,Bromine ion,bromine ion,name,pubchem_synonym,False
+CAS:24959-67-9,Ground water - Bromide (low level),ground water bromide low level,name,pubchem_synonym,False
+CAS:24959-67-9,"HYDROBROMIC ACID, ION(1-)",hydrobromic acid ion 1,name,pubchem_synonym,False
+CAS:24959-67-9,bromide,bromide,name,seed,False
+CAS:24959-67-9,bromide ion,bromide ion,name,pubchem_synonym,False
+CAS:24959-67-9,bromide(1-),bromide 1,name,pubchem_synonym,False
+CAS:24959-67-9,bromine anion,bromine anion,name,pubchem_synonym,False
+CAS:26761-40-0,DIDP,didp,abbrev,seed,False
+CAS:26761-40-0,"1,2-Benzenedicarboxylic Acid 1,2-Bis(8-methylnonyl) Ester",1 2 benzenedicarboxylic acid 1 2 bis 8 methylnonyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"1,2-Benzenedicarboxylic Acid Bis(8-methylnonyl) Ester",1 2 benzenedicarboxylic acid bis 8 methylnonyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"1,2-Benzenedicarboxylic acid diisodecyl ester",1 2 benzenedicarboxylic acid diisodecyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"1,2-Benzenedicarboxylic acid, 1,2-diisodecyl ester",1 2 benzenedicarboxylic acid 1 2 diisodecyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"1,2-Benzenedicarboxylicacid,di-C9-11-branchedalkylesters,C10-rich",1 2 benzenedicarboxylicacid di c9 11 branchedalkylesters c10 rich,name,pubchem_synonym,False
+CAS:26761-40-0,"1,2-bis(8-methylnonyl) benzene-1,2-dicarboxylate",1 2 bis 8 methylnonyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:26761-40-0,Bis(8-methylnonyl) phthalate,bis 8 methylnonyl phthalate,name,pubchem_synonym,False
+CAS:26761-40-0,Bis(isodecyl) phthalate,bis isodecyl phthalate,name,pubchem_synonym,False
+CAS:26761-40-0,Di(i-decyl) phthalate,di i decyl phthalate,name,pubchem_synonym,False
+CAS:26761-40-0,Di-iso-decyl phthalate,di iso decyl phthalate,name,pubchem_synonym,False
+CAS:26761-40-0,Diisodecyl phthalate/DIDP,diisodecyl phthalate didp,name,pubchem_synonym,False
+CAS:26761-40-0,Isodecyl phthalate,isodecyl phthalate,name,pubchem_synonym,False
+CAS:26761-40-0,Phthalic Acid Diisodecyl Ester,phthalic acid diisodecyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"Phthalic acid, bis(8-methylnonyl) ester",phthalic acid bis 8 methylnonyl ester,name,pubchem_synonym,False
+CAS:26761-40-0,"bis(8-methylnonyl) benzene-1,2-dicarboxylate",bis 8 methylnonyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:26761-40-0,di-isodecyl phthalate,di isodecyl phthalate,name,seed,False
+CAS:26761-40-0,diisodecyl phthalate,diisodecyl phthalate,name,seed,False
+CAS:26934-87-2,HT-2,ht 2,abbrev,seed,False
+CAS:26934-87-2,"15-Acetoxy-3,4-dihydroxy-8-(3-methylbutyryloxy)-12,13-epoxy delta9-trichothecene",15 acetoxy 3 4 dihydroxy 8 3 methylbutyryloxy 12 13 epoxy delta9 trichothecene,name,pubchem_synonym,False
+CAS:26934-87-2,"3,4-dihydroxy-15-acetoxy-8-(3-methylbutyryloxy)-12,13-epoxy-delta9-trichothecene",3 4 dihydroxy 15 acetoxy 8 3 methylbutyryloxy 12 13 epoxy delta9 trichothecene,name,pubchem_synonym,False
+CAS:26934-87-2,ht-2 toxin,ht 2 toxin,name,seed,False
+CAS:26934-87-2,ht2 toxin,ht2 toxin,name,seed,False
+CAS:27154-44-5,γ-HCH,gamma hch,abbrev_strict,seed,False
+CAS:27154-44-5,"1,2,3,4,5,6-Hexachlorocyclohexane",1 2 3 4 5 6 hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,ALPHA-HEXACHLOROCYCLOHEXANE,alpha hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,BETA-HEXACHLOROCYCLOHEXANE,beta hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,Benzene hexachloride,benzene hexachloride,name,pubchem_synonym,False
+CAS:27154-44-5,Epsilon hexachlorocyclohexane,epsilon hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,Eta hexachlorocyclohexane,eta hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,"Hexachloride, Benzene",hexachloride benzene,name,pubchem_synonym,False
+CAS:27154-44-5,Zeta hexachlorocyclohexane,zeta hexachlorocyclohexane,name,pubchem_synonym,False
+CAS:27154-44-5,beta-Lindane,beta lindane,name,pubchem_synonym,False
+CAS:27154-44-5,gamma-hch,gamma hch,name,seed,False
+CAS:27154-44-5,gamma-hexachlorocyclohexane,gamma hexachlorocyclohexane,name,seed,False
+CAS:27154-44-5,lindane,lindane,name,seed,False
+CAS:2764-72-9,"1,1'-Ethylene-2,2'-bipyridyldylium ion",1 1 ethylene 2 2 bipyridyldylium ion,name,pubchem_synonym,False
+CAS:2764-72-9,"1,1'-Ethylene-2,2'-bipyridylium ion",1 1 ethylene 2 2 bipyridylium ion,name,pubchem_synonym,False
+CAS:2764-72-9,"1,1'-Ethylene-2,2'-dipyridylium dibromide",1 1 ethylene 2 2 dipyridylium dibromide,name,pubchem_synonym,False
+CAS:2764-72-9,"6,7-Dihydrodipyrido(1,2-a:2',1'-c)pyrazine-5,8-di-ium",6 7 dihydrodipyrido 1 2 a 2 1 c pyrazine 5 8 di ium,name,pubchem_synonym,False
+CAS:2764-72-9,"6,7-Dihydrodipyrido(1,2-a:2',1'-c)pyrazinediium",6 7 dihydrodipyrido 1 2 a 2 1 c pyrazinediium,name,pubchem_synonym,False
+CAS:2764-72-9,"6,7-Dihydrodipyrido(1,2-a:2',1'-c)pyrazinediylium",6 7 dihydrodipyrido 1 2 a 2 1 c pyrazinediylium,name,pubchem_synonym,False
+CAS:2764-72-9,"6,7-Dihydrodipyrido[1,2-a:2',1'-c]pyrazine-5,8-diium",6 7 dihydrodipyrido 1 2 a 2 1 c pyrazine 5 8 diium,name,pubchem_synonym,False
+CAS:2764-72-9,"7,10-diazoniatricyclo[8.4.0.02,7]tetradeca-1(14),2,4,6,10,12-hexaene",7 10 diazoniatricyclo 8 4 0 02 7 tetradeca 1 14 2 4 6 10 12 hexaene,name,pubchem_synonym,False
+CAS:2764-72-9,"9,10-Dihydro-8a,10a-diazoniaphenanthrene",9 10 dihydro 8a 10a diazoniaphenanthrene,name,pubchem_synonym,False
+CAS:2764-72-9,"9,10-Dihydro-8a,10a-diazoniaphenanthrene ion",9 10 dihydro 8a 10a diazoniaphenanthrene ion,name,pubchem_synonym,False
+CAS:2764-72-9,"Dipyrido(1,2-a:2',1'-c)pyrazinediium, 6,7-dihydro-",dipyrido 1 2 a 2 1 c pyrazinediium 6 7 dihydro,name,pubchem_synonym,False
+CAS:2764-72-9,"Dipyrido(1,2-a:2',1'-c)pyrazinediium, 6,7-dihydro- (8CI)(9CI)",dipyrido 1 2 a 2 1 c pyrazinediium 6 7 dihydro 8ci 9ci,name,pubchem_synonym,False
+CAS:2764-72-9,"Dipyrido[1,2-a:2',1'-c]pyrazinediium, 6,7-dihydro-, dibromide,monohydrate",dipyrido 1 2 a 2 1 c pyrazinediium 6 7 dihydro dibromide monohydrate,name,pubchem_synonym,False
+CAS:2764-72-9,Diquat [ANSI:BSI:ISO],diquat ansi bsi iso,name,pubchem_synonym,False
+CAS:2764-72-9,Diquat dication,diquat dication,name,pubchem_synonym,False
+CAS:2764-72-9,Quaternary ammonium chloride combination,quaternary ammonium chloride combination,name,pubchem_synonym,False
+CAS:2764-72-9,diquat,diquat,name,seed,False
+CAS:27778-66-1,TeA,tea,abbrev_strict,seed,False
+CAS:27778-66-1,"(2R)-4-acetyl-2-[(2S)-butan-2-yl]-3-hydroxy-1,2-dihydropyrrol-5-one",2r 4 acetyl 2 2s butan 2 yl 3 hydroxy 1 2 dihydropyrrol 5 one,name,pubchem_synonym,False
+CAS:27778-66-1,"(2S)-4-acetyl-2-((2S)-butan-2-yl)-3-hydroxy-1,2-dihydropyrrol-5-one",2s 4 acetyl 2 2s butan 2 yl 3 hydroxy 1 2 dihydropyrrol 5 one,name,pubchem_synonym,False
+CAS:27778-66-1,"(5S)-3-acetyl-5-[(2S)-butan-2-yl]-4-hydroxy-2,5-dihydro-1H-pyrrol-2-one",5s 3 acetyl 5 2s butan 2 yl 4 hydroxy 2 5 dihydro 1h pyrrol 2 one,name,pubchem_synonym,False
+CAS:27778-66-1,(S)-3-Acetyl-5-((S)-sec-butyl)-4-hydroxy-1H-pyrrol-2(5H)-one,s 3 acetyl 5 s sec butyl 4 hydroxy 1h pyrrol 2 5h one,name,pubchem_synonym,False
+CAS:27778-66-1,"(S-(R*,R*))-3-Acetyl-1,5-dihydro-4-hydroxy-5-(1-methylpropyl)-2H-pyrrol-2-one",s r r 3 acetyl 1 5 dihydro 4 hydroxy 5 1 methylpropyl 2h pyrrol 2 one,name,pubchem_synonym,False
+CAS:27778-66-1,"2,4-Pyrrolidinedione, 3-(1-hydroxyethylidene)-5-[(1S)-1-methylpropyl]-, (3Z,5S)-",2 4 pyrrolidinedione 3 1 hydroxyethylidene 5 1s 1 methylpropyl 3z 5s,name,pubchem_synonym,False
+CAS:27778-66-1,"2,4-Pyrrolidinedione, 3-acetyl-5-((1S)-1-methylpropyl)-, (5S)-",2 4 pyrrolidinedione 3 acetyl 5 1s 1 methylpropyl 5s,name,pubchem_synonym,False
+CAS:27778-66-1,"2H-Pyrrol-2-one, 3-acetyl-1,5-dihydro-4-hydroxy-5-((1S)-1-methylpropyl)-, (5S)-",2h pyrrol 2 one 3 acetyl 1 5 dihydro 4 hydroxy 5 1s 1 methylpropyl 5s,name,pubchem_synonym,False
+CAS:27778-66-1,3-Acetyl-5-sec-butyl-4-hydroxy-3-pyrrolin-2-one,3 acetyl 5 sec butyl 4 hydroxy 3 pyrrolin 2 one,name,pubchem_synonym,False
+CAS:27778-66-1,"3-acetyl-5-(butan-2-yl)-4-hydroxy-2,5-dihydro-1H-pyrrol-2-one",3 acetyl 5 butan 2 yl 4 hydroxy 2 5 dihydro 1h pyrrol 2 one,name,pubchem_synonym,False
+CAS:27778-66-1,"4-acetyl-2-butan-2-yl-3-hydroxy-1,2-dihydropyrrol-5-one",4 acetyl 2 butan 2 yl 3 hydroxy 1 2 dihydropyrrol 5 one,name,pubchem_synonym,False
+CAS:27778-66-1,L-Tenuazonic acid,l tenuazonic acid,name,pubchem_synonym,False
+CAS:27778-66-1,tenuazonic acid,tenuazonic acid,name,seed,False
+CAS:28553-12-0,DINP,dinp,abbrev,seed,False
+CAS:28553-12-0,"1,2-Benzenedicarboxylic acid 1,2-diisononyl ester",1 2 benzenedicarboxylic acid 1 2 diisononyl ester,name,pubchem_synonym,False
+CAS:28553-12-0,"1,2-Benzenedicarboxylic acid, diisononyl ester",1 2 benzenedicarboxylic acid diisononyl ester,name,pubchem_synonym,False
+CAS:28553-12-0,"1,2-bis(3,5,5-trimethylhexyl) benzene-1,2-dicarboxylate",1 2 bis 3 5 5 trimethylhexyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:28553-12-0,"1,2-bis(7-methyloctyl) benzene-1,2-dicarboxylate",1 2 bis 7 methyloctyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:28553-12-0,Bis(7-methyloctyl) phthalate,bis 7 methyloctyl phthalate,name,pubchem_synonym,False
+CAS:28553-12-0,Diisononyl phthalate/DINP,diisononyl phthalate dinp,name,pubchem_synonym,False
+CAS:28553-12-0,Diisononylphthalate,diisononylphthalate,name,pubchem_synonym,False
+CAS:28553-12-0,"Isononyl alcohol, phthalate (2:1)",isononyl alcohol phthalate 2 1,name,pubchem_synonym,False
+CAS:28553-12-0,"Phthalic acid, bis(7-methyloctyl) ester",phthalic acid bis 7 methyloctyl ester,name,pubchem_synonym,False
+CAS:28553-12-0,"Phthalic acid, diisononyl ester",phthalic acid diisononyl ester,name,pubchem_synonym,False
+CAS:28553-12-0,"bis(7-methyloctyl) benzene-1,2-dicarboxylate",bis 7 methyloctyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:28553-12-0,di-isononyl phthalate,di isononyl phthalate,name,seed,False
+CAS:28553-12-0,di-isononylphthalate,di isononylphthalate,name,pubchem_synonym,False
+CAS:28553-12-0,diisononyl phthalate,diisononyl phthalate,name,seed,False
+CAS:2921-88-2,CPF,cpf,abbrev_strict,seed,False
+CAS:2921-88-2,Chlorpyrifos ethyl,chlorpyrifos ethyl,name,pubchem_synonym,False
+CAS:2921-88-2,Chlorpyriphos-ethyl,chlorpyriphos ethyl,name,pubchem_synonym,False
+CAS:2921-88-2,Ethyl chlorpyriphos,ethyl chlorpyriphos,name,pubchem_synonym,False
+CAS:2921-88-2,"O,O-Diethyl O-(3,5,6-trichloro-2-pyridinyl)phosphorothioate",o o diethyl o 3 5 6 trichloro 2 pyridinyl phosphorothioate,name,pubchem_synonym,False
+CAS:2921-88-2,"O,O-Diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate",o o diethyl o 3 5 6 trichloro 2 pyridyl phosphorothioate,name,pubchem_synonym,False
+CAS:2921-88-2,"Phosphorothioic acid, O,O-diethyl O-(3,5,6-trichloro-2-pyridinyl) ester",phosphorothioic acid o o diethyl o 3 5 6 trichloro 2 pyridinyl ester,name,pubchem_synonym,False
+CAS:2921-88-2,"Phosphorothioic acid, O,O-diethyl O-(3,5,6-trichloro-2-pyridyl) ester",phosphorothioic acid o o diethyl o 3 5 6 trichloro 2 pyridyl ester,name,pubchem_synonym,False
+CAS:2921-88-2,chlorpyrifos,chlorpyrifos,name,seed,False
+CAS:2921-88-2,m-Chlorpyrifos,m chlorpyrifos,name,pubchem_synonym,False
+CAS:29883-15-6,((6-O-beta-D-glucopyranosyl-beta-D-glucopyranosyl)oxy)(phenyl)acetonitrile,6 o beta d glucopyranosyl beta d glucopyranosyl oxy phenyl acetonitrile,name,pubchem_synonym,False
+CAS:29883-15-6,(-)-D-mandelonitrile beta-D-gentiobioside,d mandelonitrile beta d gentiobioside,name,pubchem_synonym,False
+CAS:29883-15-6,(2R)-((6-O-beta-D-glucopyranosyl-beta-D-glucopyranosyl)oxy)(phenyl)acetonitrile,2r 6 o beta d glucopyranosyl beta d glucopyranosyl oxy phenyl acetonitrile,name,pubchem_synonym,False
+CAS:29883-15-6,(R)-Amygdalin,r amygdalin,name,pubchem_synonym,False
+CAS:29883-15-6,Amygdalin/Vitamin B17,amygdalin vitamin b17,name,pubchem_synonym,False
+CAS:29883-15-6,"Benzeneacetonitrile,a-[(6-O-b-D-glucopyranosyl-b-D-glucopyranosyl)oxy]-, (aR)-",benzeneacetonitrile a 6 o b d glucopyranosyl b d glucopyranosyl oxy ar,name,pubchem_synonym,False
+CAS:29883-15-6,D-Amygdalin,d amygdalin,name,pubchem_synonym,False
+CAS:29883-15-6,D-Mandelonitrile-beta-D-glucosido-6-beta-D-glucoside,d mandelonitrile beta d glucosido 6 beta d glucoside,name,pubchem_synonym,False
+CAS:29883-15-6,D-Mandelonitrile-beta-gentiobioside,d mandelonitrile beta gentiobioside,name,pubchem_synonym,False
+CAS:29883-15-6,Mandelonitrile beta Gentiobioside,mandelonitrile beta gentiobioside,name,pubchem_synonym,False
+CAS:29883-15-6,amygdalin,amygdalin,name,seed,False
+CAS:303-45-7,(R)-(-)-Gossypol,r gossypol,name,pubchem_synonym,False
+CAS:303-45-7,(S)-Gossypol,s gossypol,name,pubchem_synonym,False
+CAS:303-45-7,"2,2'-Bis(1,6,7-trihydroxy-3-methyl-5-isopropyl-8-aldehydonaphthalene)",2 2 bis 1 6 7 trihydroxy 3 methyl 5 isopropyl 8 aldehydonaphthalene,name,pubchem_synonym,False
+CAS:303-45-7,"2,2'-bis(1,6,7-trihydroxy-4-methyl-5-isopropyl-8-aldehydonaphthalene)",2 2 bis 1 6 7 trihydroxy 4 methyl 5 isopropyl 8 aldehydonaphthalene,name,pubchem_synonym,False
+CAS:303-45-7,"2,2'-bis(8-Formyl-1,6,7-trihydroxy-5-isopropyl-3-methylnaphthalene)",2 2 bis 8 formyl 1 6 7 trihydroxy 5 isopropyl 3 methylnaphthalene,name,pubchem_synonym,False
+CAS:303-45-7,"8-Formyl-1,6,7-trihydroxy-5-isopropyl-3-methyl-2,2'-bisnaphthalene",8 formyl 1 6 7 trihydroxy 5 isopropyl 3 methyl 2 2 bisnaphthalene,name,pubchem_synonym,False
+CAS:303-45-7,"Gossypol, (R)-",gossypol r,name,pubchem_synonym,False
+CAS:303-45-7,"Gossypol, (S)-",gossypol s,name,pubchem_synonym,False
+CAS:303-45-7,R-(-)-gossypol acetic acid,r gossypol acetic acid,name,pubchem_synonym,False
+CAS:303-45-7,gossypol,gossypol,name,seed,False
+CAS:303-47-9,OTA,ota,abbrev_strict,seed,False
+CAS:303-47-9,((R)-5-chloro-8-hydroxy-3-methyl-1-oxoisochromane-7-carbonyl)-L-phenylalanine,r 5 chloro 8 hydroxy 3 methyl 1 oxoisochromane 7 carbonyl l phenylalanine,name,pubchem_synonym,False
+CAS:303-47-9,3R14S-Ochratoxin A,3r14s ochratoxin a,name,pubchem_synonym,False
+CAS:303-47-9,OCHRATOXIN A [IARC],ochratoxin a iarc,name,pubchem_synonym,False
+CAS:303-47-9,Ochratoxin A(OTA),ochratoxin a ota,name,pubchem_synonym,False
+CAS:303-47-9,Phenylalanine - ochratoxin A,phenylalanine ochratoxin a,name,pubchem_synonym,False
+CAS:303-47-9,ochratoxin a,ochratoxin a,name,seed,False
+CAS:30560-19-1,Acephate [ANSI:BSI:ISO],acephate ansi bsi iso,name,pubchem_synonym,False
+CAS:30560-19-1,Acetamidophos,acetamidophos,name,pubchem_synonym,False
+CAS:30560-19-1,"Acetylphosphoramidothioic acid O,S-dimethyl ester",acetylphosphoramidothioic acid o s dimethyl ester,name,pubchem_synonym,False
+CAS:30560-19-1,N-(Methoxy(methylthio)phosphinoyl)acetamide,n methoxy methylthio phosphinoyl acetamide,name,pubchem_synonym,False
+CAS:30560-19-1,N-(Methoxy(methylthio)phosphoryl)acetamide,n methoxy methylthio phosphoryl acetamide,name,pubchem_synonym,False
+CAS:30560-19-1,N-(methoxy(methylsulfanyl)phosphoryl)acetamide,n methoxy methylsulfanyl phosphoryl acetamide,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-Dimethyl N-acetylphosphoramidothioate",o s dimethyl n acetylphosphoramidothioate,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-Dimethyl N-acetylphosphoramidothiolate",o s dimethyl n acetylphosphoramidothiolate,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-Dimethyl acetylphosphoramidothioate",o s dimethyl acetylphosphoramidothioate,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-Dimethylacetylphosphoroamidothioate",o s dimethylacetylphosphoroamidothioate,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-dimethyl N-acetyl phosphoramidothioate",o s dimethyl n acetyl phosphoramidothioate,name,pubchem_synonym,False
+CAS:30560-19-1,"O,S-dimethyl acetylphosphoroamidothioate",o s dimethyl acetylphosphoroamidothioate,name,pubchem_synonym,False
+CAS:30560-19-1,"Phosphoramidothioic acid, N-acetyl-, O,S-dimethyl ester",phosphoramidothioic acid n acetyl o s dimethyl ester,name,pubchem_synonym,False
+CAS:30560-19-1,"Phosphoramidothioic acid, acetyl-, O,S-dimethyl ester",phosphoramidothioic acid acetyl o s dimethyl ester,name,pubchem_synonym,False
+CAS:30560-19-1,acephate,acephate,name,seed,False
+CAS:30560-19-1,"o,S-Dimethyl acetylamidothiophosphate",o s dimethyl acetylamidothiophosphate,name,pubchem_synonym,False
+CAS:309-00-2,"(1R,8S)-1,8,9,10,11,11-hexachlorotetracyclo(6.2.1.13,6.02,7)dodeca-4,9-diene",1r 8s 1 8 9 10 11 11 hexachlorotetracyclo 6 2 1 13 6 02 7 dodeca 4 9 diene,name,pubchem_synonym,False
+CAS:309-00-2,Aldrin Dust,aldrin dust,name,pubchem_synonym,False
+CAS:309-00-2,"Aldrin, liquid",aldrin liquid,name,pubchem_synonym,False
+CAS:309-00-2,"Aldrin, solid",aldrin solid,name,pubchem_synonym,False
+CAS:309-00-2,Aldrin-R,aldrin r,name,pubchem_synonym,False
+CAS:309-00-2,Hexachlorohexahydro-endo-exo-dimethanonaphthalene,hexachlorohexahydro endo exo dimethanonaphthalene,name,pubchem_synonym,False
+CAS:309-00-2,aldrin,aldrin,name,seed,False
+CAS:333-41-5,diazinon,diazinon,name,seed,False
+CAS:335-67-1,PFOA,pfoa,abbrev,seed,False
+CAS:335-67-1,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-Pentadecafluorooctanoic acid",2 2 3 3 4 4 5 5 6 6 7 7 8 8 8 pentadecafluorooctanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,"Hexanoyl fluoride, 3,3,4,4,5,5,6,6,6-nonafluoro-2-oxo-",hexanoyl fluoride 3 3 4 4 5 5 6 6 6 nonafluoro 2 oxo,name,pubchem_synonym,False
+CAS:335-67-1,"OCTANOIC ACID, PENTADECAFLUORO",octanoic acid pentadecafluoro,name,pubchem_synonym,False
+CAS:335-67-1,"Octanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-pentadecafluoro-",octanoic acid 2 2 3 3 4 4 5 5 6 6 7 7 8 8 8 pentadecafluoro,name,pubchem_synonym,False
+CAS:335-67-1,PFOA perfluorooctanoic acid,pfoa perfluorooctanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Pentadecafluoro-1-octanoic acid,pentadecafluoro 1 octanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Pentadecafluoro-n-octanoic acid,pentadecafluoro n octanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Pentadecafluorooctanoic acid,pentadecafluorooctanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Pentadecafluorooctanoic acid pound PFOA pound(c),pentadecafluorooctanoic acid pound pfoa pound c,name,pubchem_synonym,False
+CAS:335-67-1,Perfluoro-n-octanoic acid,perfluoro n octanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Perfluorocaprylic acid,perfluorocaprylic acid,name,pubchem_synonym,False
+CAS:335-67-1,Perfluoroctanoic acid,perfluoroctanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,Perfluoroheptanecarboxylic acid,perfluoroheptanecarboxylic acid,name,pubchem_synonym,False
+CAS:335-67-1,Perfluorooctanoic acid (PFOA),perfluorooctanoic acid pfoa,name,pubchem_synonym,False
+CAS:335-67-1,ammonium-perfluorocaprylate,ammonium perfluorocaprylate,name,pubchem_synonym,False
+CAS:335-67-1,n-perfluorooctanoic acid,n perfluorooctanoic acid,name,pubchem_synonym,False
+CAS:335-67-1,perfluorooctanoate,perfluorooctanoate,name,seed,False
+CAS:335-67-1,perfluorooctanoic acid,perfluorooctanoic acid,name,seed,False
+CAS:335-67-1,perfluorooctylcarboxylic acid,perfluorooctylcarboxylic acid,name,pubchem_synonym,False
+CAS:33665-90-6,"1,2,3-Oxathiazin-4(3H)-one, 6-methyl-, 2,2-dioxide",1 2 3 oxathiazin 4 3h one 6 methyl 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,"3,4-Dihydro-6-methyl-1,2,3-oxathiazin-4-one 2,2-dioxide",3 4 dihydro 6 methyl 1 2 3 oxathiazin 4 one 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,"6-Methyl-1,2,3-oxathiazin-4(3H)-on 2,2-dioxid",6 methyl 1 2 3 oxathiazin 4 3h on 2 2 dioxid,name,pubchem_synonym,False
+CAS:33665-90-6,"6-Methyl-1,2,3-oxathiazin-4(3H)-one 2,2-dioxide",6 methyl 1 2 3 oxathiazin 4 3h one 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,"6-Methyl-3,4-dihydro-1,2,3-oxathiazin-4-one 2,2-dioxide",6 methyl 3 4 dihydro 1 2 3 oxathiazin 4 one 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-2,2-dioxo-oxathiazin-4-one",6 methyl 2 2 dioxo oxathiazin 4 one,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-2,2-dioxooxathiazin-4-one",6 methyl 2 2 dioxooxathiazin 4 one,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-2H-1,2lambda~6~,3-oxathiazine-2,2,4(3H)-trione",6 methyl 2h 1 2lambda 6 3 oxathiazine 2 2 4 3h trione,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-3,4-dihydro-1,2$l^(6),3-oxathiazine-2,2,4-trione",6 methyl 3 4 dihydro 1 2 l 6 3 oxathiazine 2 2 4 trione,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-3,4-dihydro-1,2??,3-oxathiazine-2,2,4-trione",6 methyl 3 4 dihydro 1 2 3 oxathiazine 2 2 4 trione,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-3,4-dihydro-1,2lambda6,3-oxathiazine-2,2,4-trione",6 methyl 3 4 dihydro 1 2lambda6 3 oxathiazine 2 2 4 trione,name,pubchem_synonym,False
+CAS:33665-90-6,"6-methyl-4-oxo-4H-1,2,3-oxathiazin-3-ide 2,2-dioxide",6 methyl 4 oxo 4h 1 2 3 oxathiazin 3 ide 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,Acesulfame Form II,acesulfame form ii,name,pubchem_synonym,False
+CAS:33665-90-6,Acetosulfam,acetosulfam,name,pubchem_synonym,False
+CAS:33665-90-6,"Potassium 6-methyl-1,2,3-oxathiazin-4(3H)-one 2,2-dioxide",potassium 6 methyl 1 2 3 oxathiazin 4 3h one 2 2 dioxide,name,pubchem_synonym,False
+CAS:33665-90-6,acesulfame,acesulfame,name,seed,False
+CAS:33665-90-6,acesulfame potassium,acesulfame potassium,name,seed,False
+CAS:33665-90-6,acesulfame-k,acesulfame k,name,seed,False
+CAS:33665-90-6,acetosulfame,acetosulfame,name,pubchem_synonym,False
+CAS:355-46-4,PFHxS,pfhxs,abbrev,seed,False
+CAS:355-46-4,"1,1,2,2,3,3,4,4,5,5,6,6,6-Tridecafluorohexane-1-sulfonic acid",1 1 2 2 3 3 4 4 5 5 6 6 6 tridecafluorohexane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:355-46-4,"1,1,2,2,3,3,4,4,5,5,6,6,6-Tridecafluorohexane-1-sulfonicacid",1 1 2 2 3 3 4 4 5 5 6 6 6 tridecafluorohexane 1 sulfonicacid,name,pubchem_synonym,False
+CAS:355-46-4,"1-HEXANESULFONIC ACID, TRIDECAFLUORO-",1 hexanesulfonic acid tridecafluoro,name,pubchem_synonym,False
+CAS:355-46-4,"1-Hexanesulfonic acid, 1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-",1 hexanesulfonic acid 1 1 2 2 3 3 4 4 5 5 6 6 6 tridecafluoro,name,pubchem_synonym,False
+CAS:355-46-4,1-PERFLUOROHEXANESULFONIC ACID,1 perfluorohexanesulfonic acid,name,pubchem_synonym,False
+CAS:355-46-4,PFHxS perfluorohexanesulfonic acid,pfhxs perfluorohexanesulfonic acid,name,pubchem_synonym,False
+CAS:355-46-4,Perfluorohexane-1-sulfonic acid,perfluorohexane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:355-46-4,Perfluorohexane-1-sulphonic acid,perfluorohexane 1 sulphonic acid,name,pubchem_synonym,False
+CAS:355-46-4,perfluorohexane sulfonate,perfluorohexane sulfonate,name,seed,False
+CAS:355-46-4,perfluorohexane sulfonate potassium salt,perfluorohexane sulfonate potassium salt,name,pubchem_synonym,False
+CAS:355-46-4,perfluorohexane sulfonic acid,perfluorohexane sulfonic acid,name,seed,False
+CAS:355-46-4,perfluorohexane-1-sulphonic acid-potassium salt,perfluorohexane 1 sulphonic acid potassium salt,name,pubchem_synonym,False
+CAS:355-46-4,perfluorohexanesulfonic acid,perfluorohexanesulfonic acid,name,seed,False
+CAS:355-46-4,perfluorohexanesulphonic acid,perfluorohexanesulphonic acid,name,pubchem_synonym,False
+CAS:355-46-4,tridecafluorohexane-1-sulfonic acid,tridecafluorohexane 1 sulfonic acid,name,pubchem_synonym,False
+CAS:355-46-4,tridecafluorohexanesulfonic acid,tridecafluorohexanesulfonic acid,name,pubchem_synonym,False
+CAS:35523-89-8,STX,stx,abbrev_strict,seed,False
+CAS:35523-89-8,SAXITOXIN (HYDRATE),saxitoxin hydrate,name,pubchem_synonym,False
+CAS:35523-89-8,Saxitoxin (8CI),saxitoxin 8ci,name,pubchem_synonym,False
+CAS:35523-89-8,Saxitoxin-3H,saxitoxin 3h,name,pubchem_synonym,False
+CAS:35523-89-8,Saxitoxin-t,saxitoxin t,name,pubchem_synonym,False
+CAS:35523-89-8,saxitoxin,saxitoxin,name,seed,False
+CAS:35523-89-8,saxitoxins,saxitoxins,name,seed,False
+CAS:375-95-1,PFNA,pfna,abbrev,seed,False
+CAS:375-95-1,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-Heptadecafluorononanoic acid",2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 9 heptadecafluorononanoic acid,name,pubchem_synonym,False
+CAS:375-95-1,Heptadecafluoropelargonic Acid,heptadecafluoropelargonic acid,name,pubchem_synonym,False
+CAS:375-95-1,"Nonanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-heptadecafluoro-",nonanoic acid 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 9 heptadecafluoro,name,pubchem_synonym,False
+CAS:375-95-1,"Nonanoic acid, heptadecafluoro-",nonanoic acid heptadecafluoro,name,pubchem_synonym,False
+CAS:375-95-1,PFNA perfluorononanoic acid,pfna perfluorononanoic acid,name,pubchem_synonym,False
+CAS:375-95-1,Perfluoro-n-nonanoic acid,perfluoro n nonanoic acid,name,pubchem_synonym,False
+CAS:375-95-1,Perfluorononan-1-oic acid,perfluorononan 1 oic acid,name,pubchem_synonym,False
+CAS:375-95-1,Perfluorononanoic acid (PFNA),perfluorononanoic acid pfna,name,pubchem_synonym,False
+CAS:375-95-1,Perfluoropelargonic Acid,perfluoropelargonic acid,name,pubchem_synonym,False
+CAS:375-95-1,heptadecafluorononanoic acid,heptadecafluorononanoic acid,name,pubchem_synonym,False
+CAS:375-95-1,n-Heptadecafluorononanoic acid,n heptadecafluorononanoic acid,name,pubchem_synonym,False
+CAS:375-95-1,perfluorononanoic acid,perfluorononanoic acid,name,seed,False
+CAS:4368-28-9,TTX,ttx,abbrev_strict,seed,False
+CAS:4368-28-9,Tetrodotoxin - citrate free,tetrodotoxin citrate free,name,pubchem_synonym,False
+CAS:4368-28-9,Tetrodotoxin(with Citrate),tetrodotoxin with citrate,name,pubchem_synonym,False
+CAS:4368-28-9,tetrodotoxin,tetrodotoxin,name,seed,False
+CAS:4685-14-7,"1,1'-Dimethyl-4,4'-bipyridinium",1 1 dimethyl 4 4 bipyridinium,name,pubchem_synonym,False
+CAS:4685-14-7,"1,1'-Dimethyl-4,4'-bipyridinium cation",1 1 dimethyl 4 4 bipyridinium cation,name,pubchem_synonym,False
+CAS:4685-14-7,"1,1'-Dimethyl-4,4'-bipyridinium salt",1 1 dimethyl 4 4 bipyridinium salt,name,pubchem_synonym,False
+CAS:4685-14-7,"1,1'-Dimethyl-4,4'-bipyridyldiylium",1 1 dimethyl 4 4 bipyridyldiylium,name,pubchem_synonym,False
+CAS:4685-14-7,"1,1'-dimethyl-4,4'-bipyridin-1-ium",1 1 dimethyl 4 4 bipyridin 1 ium,name,pubchem_synonym,False
+CAS:4685-14-7,"1,1'-dimethyl-4,4'-bipyridium",1 1 dimethyl 4 4 bipyridium,name,pubchem_synonym,False
+CAS:4685-14-7,1-methyl-4-(1-methyl(4-pyridyl))pyridine,1 methyl 4 1 methyl 4 pyridyl pyridine,name,pubchem_synonym,False
+CAS:4685-14-7,1-methyl-4-(1-methylpyridin-1-ium-4-yl)pyridin-1-ium,1 methyl 4 1 methylpyridin 1 ium 4 yl pyridin 1 ium,name,pubchem_synonym,False
+CAS:4685-14-7,"4,4'-Bipyridinium, 1,1'-dimethyl-",4 4 bipyridinium 1 1 dimethyl,name,pubchem_synonym,False
+CAS:4685-14-7,METHYLVIOLOGEN(2),methylviologen 2,name,pubchem_synonym,False
+CAS:4685-14-7,METHYLVIOLOGENION(2),methylviologenion 2,name,pubchem_synonym,False
+CAS:4685-14-7,Methyl viologen (2+),methyl viologen 2,name,pubchem_synonym,False
+CAS:4685-14-7,Methyl viologen ion(2+),methyl viologen ion 2,name,pubchem_synonym,False
+CAS:4685-14-7,"N,N'-Dimethyl-4,4'-bipyridinium",n n dimethyl 4 4 bipyridinium,name,pubchem_synonym,False
+CAS:4685-14-7,"N,N'-Dimethyl-4,4'-bipyridinium dication",n n dimethyl 4 4 bipyridinium dication,name,pubchem_synonym,False
+CAS:4685-14-7,"N,N'-Dimethyl-gamma,gamma'-dipyridylium",n n dimethyl gamma gamma dipyridylium,name,pubchem_synonym,False
+CAS:4685-14-7,Paraquat [ANSI:BSI:ISO],paraquat ansi bsi iso,name,pubchem_synonym,False
+CAS:4685-14-7,Paraquat dication,paraquat dication,name,pubchem_synonym,False
+CAS:4685-14-7,Paraquat ion,paraquat ion,name,pubchem_synonym,False
+CAS:4685-14-7,paraquat,paraquat,name,seed,False
+CAS:50-00-0,Formaldehyde (gas),formaldehyde gas,name,pubchem_synonym,False
+CAS:50-00-0,Methylene oxide,methylene oxide,name,pubchem_synonym,False
+CAS:50-00-0,Oxymethylene,oxymethylene,name,pubchem_synonym,False
+CAS:50-00-0,formaldehyde,formaldehyde,name,seed,False
+CAS:50-29-3,DDT,ddt,abbrev_strict,seed,False
+CAS:50-29-3,"1,1,1-Trichloro-2,2-bis(4-chlorophenyl)ethane",1 1 1 trichloro 2 2 bis 4 chlorophenyl ethane,name,pubchem_synonym,False
+CAS:50-29-3,"1,1,1-Trichloro-2,2-bis(p-chlorophenyl)ethane",1 1 1 trichloro 2 2 bis p chlorophenyl ethane,name,pubchem_synonym,False
+CAS:50-29-3,"1-Chloro-4-(2,2,2-trichloro-1-(4-chlorophenyl)ethyl)benzene",1 chloro 4 2 2 2 trichloro 1 4 chlorophenyl ethyl benzene,name,pubchem_synonym,False
+CAS:50-29-3,"4,4'-Dichlorodiphenyltrichloroethane",4 4 dichlorodiphenyltrichloroethane,name,pubchem_synonym,False
+CAS:50-29-3,Benzochloryl,benzochloryl,name,pubchem_synonym,False
+CAS:50-29-3,Chlorophenothan,chlorophenothan,name,pubchem_synonym,False
+CAS:50-29-3,Chlorophenothane,chlorophenothane,name,pubchem_synonym,False
+CAS:50-29-3,Chlorophenotoxum,chlorophenotoxum,name,pubchem_synonym,False
+CAS:50-29-3,Chlorphenothan,chlorphenothan,name,pubchem_synonym,False
+CAS:50-29-3,Chlorphenotoxum,chlorphenotoxum,name,pubchem_synonym,False
+CAS:50-29-3,dichlorodiphenyltrichloroethane,dichlorodiphenyltrichloroethane,name,seed,False
+CAS:50-29-3,"p,p'-Dichlorodiphenyltrichloroethane",p p dichlorodiphenyltrichloroethane,name,pubchem_synonym,False
+CAS:50-29-3,"p,p'-ddt",p p ddt,name,seed,False
+CAS:50-32-8,BAP,bap,abbrev_strict,seed,False
+CAS:50-32-8,B[a]P,b a p,abbrev_strict,seed,False
+CAS:50-32-8,"3,4 Benzopyrene",3 4 benzopyrene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4 Benzpyrene",3 4 benzpyrene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benz(a)pyrene",3 4 benz a pyrene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzo(a)pyrene",3 4 benzo a pyrene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzopirene",3 4 benzopirene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzopirene [Italian]",3 4 benzopirene italian,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzpyren",3 4 benzpyren,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzpyren [German]",3 4 benzpyren german,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-Benzypyrene",3 4 benzypyrene,name,pubchem_synonym,False
+CAS:50-32-8,"3,4-benzylpyrene",3 4 benzylpyrene,name,pubchem_synonym,False
+CAS:50-32-8,"6,7-Benzopyrene",6 7 benzopyrene,name,pubchem_synonym,False
+CAS:50-32-8,"Benzo(3,4)pyrene, radical ion(1+)",benzo 3 4 pyrene radical ion 1,name,pubchem_synonym,False
+CAS:50-32-8,"Benzo(a)pyrene, radical ion(1+)",benzo a pyrene radical ion 1,name,pubchem_synonym,False
+CAS:50-32-8,benzo a pyrene,benzo a pyrene,name,seed,False
+CAS:50-32-8,benzo(pqr)tetraphene,benzo pqr tetraphene,name,pubchem_synonym,False
+CAS:500008-45-7,chlorantraniliprole,chlorantraniliprole,name,seed,False
+CAS:51-34-3,(-)-Hyoscine hydrobromide,hyoscine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,(-)-Scopolamine bromide,scopolamine bromide,name,pubchem_synonym,False
+CAS:51-34-3,"(1S,3S,5R,6R,7S)-6,7-epoxytropan-3-yl (2S)-3-hydroxy-2-phenylpropanoate",1s 3s 5r 6r 7s 6 7 epoxytropan 3 yl 2s 3 hydroxy 2 phenylpropanoate,name,pubchem_synonym,False
+CAS:51-34-3,"1alphaH,5alphaH-Tropan-3alpha-ol, 6beta,7beta-epoxy-, (-)-tropate (ester)",1alphah 5alphah tropan 3alpha ol 6beta 7beta epoxy tropate ester,name,pubchem_synonym,False
+CAS:51-34-3,"6,7-Epoxytropine tropate",6 7 epoxytropine tropate,name,pubchem_synonym,False
+CAS:51-34-3,Epoxytropine tropate,epoxytropine tropate,name,pubchem_synonym,False
+CAS:51-34-3,Hydroscine hydrobromide,hydroscine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,Hyoscine bromide,hyoscine bromide,name,pubchem_synonym,False
+CAS:51-34-3,Hyoscyine hydrobromide,hyoscyine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,Scopine (-)-tropate,scopine tropate,name,pubchem_synonym,False
+CAS:51-34-3,Scopolamine HCl,scopolamine hcl,name,pubchem_synonym,False
+CAS:51-34-3,Scopolamine hydrobromide,scopolamine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,Scopolaminium bromide,scopolaminium bromide,name,pubchem_synonym,False
+CAS:51-34-3,Scopolammonium bromide,scopolammonium bromide,name,pubchem_synonym,False
+CAS:51-34-3,"Tropic acid, ester with scopine",tropic acid ester with scopine,name,pubchem_synonym,False
+CAS:51-34-3,l-Hyoscine hydrobromide,l hyoscine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,l-Scopolamine,l scopolamine,name,pubchem_synonym,False
+CAS:51-34-3,l-Scopolamine-hydrobromide,l scopolamine hydrobromide,name,pubchem_synonym,False
+CAS:51-34-3,scopolamine,scopolamine,name,seed,False
+CAS:51-45-6,.beta.-Aminoethylglyoxaline,beta aminoethylglyoxaline,name,pubchem_synonym,False
+CAS:51-45-6,.beta.-Aminoethylimidazole,beta aminoethylimidazole,name,pubchem_synonym,False
+CAS:51-45-6,.beta.-Imidazolyl-4-ethylamine,beta imidazolyl 4 ethylamine,name,pubchem_synonym,False
+CAS:51-45-6,1H-Imidazole-4-ethanamine,1h imidazole 4 ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,1H-Imidazole-5-ethanamine,1h imidazole 5 ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(1H-Imidazol-4-yl)ethanamine,2 1h imidazol 4 yl ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(1H-Imidazol-4-yl)ethylamine,2 1h imidazol 4 yl ethylamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(1H-imidazol-4-yl)ethan-1-amine,2 1h imidazol 4 yl ethan 1 amine,name,pubchem_synonym,False
+CAS:51-45-6,2-(1H-imidazol-5-yl)ethan-1-amine,2 1h imidazol 5 yl ethan 1 amine,name,pubchem_synonym,False
+CAS:51-45-6,2-(1H-imidazol-5-yl)ethanamine,2 1h imidazol 5 yl ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(3H-Imidazol-4-yl)-ethylamine,2 3h imidazol 4 yl ethylamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(3H-imidazol-4-yl)ethanamine,2 3h imidazol 4 yl ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(4-Imidazolyl)ethanamine,2 4 imidazolyl ethanamine,name,pubchem_synonym,False
+CAS:51-45-6,2-(4-Imidazolyl)ethylamine,2 4 imidazolyl ethylamine,name,pubchem_synonym,False
+CAS:51-45-6,2-Imidazol-4-ylethylamine,2 imidazol 4 ylethylamine,name,pubchem_synonym,False
+CAS:51-45-6,2-imidazol-5-ylethylamine,2 imidazol 5 ylethylamine,name,pubchem_synonym,False
+CAS:51-45-6,4-(2-Aminoethyl)-1H-imidazole,4 2 aminoethyl 1h imidazole,name,pubchem_synonym,False
+CAS:51-45-6,4-(2-Aminoethyl)imidazole,4 2 aminoethyl imidazole,name,pubchem_synonym,False
+CAS:51-45-6,4-(2-aminoethyl)-imidazol,4 2 aminoethyl imidazol,name,pubchem_synonym,False
+CAS:51-45-6,4-Imidazoleethylamine,4 imidazoleethylamine,name,pubchem_synonym,False
+CAS:51-45-6,5-Imidazoleethylamine,5 imidazoleethylamine,name,pubchem_synonym,False
+CAS:51-45-6,"Ethylamine, 2-imidazol-4-yl-",ethylamine 2 imidazol 4 yl,name,pubchem_synonym,False
+CAS:51-45-6,Free histamine,free histamine,name,pubchem_synonym,False
+CAS:51-45-6,Histamine Base,histamine base,name,pubchem_synonym,False
+CAS:51-45-6,"Histamine, Free Base",histamine free base,name,pubchem_synonym,False
+CAS:51-45-6,"Imidazole, 4-(2-aminoethyl)-",imidazole 4 2 aminoethyl,name,pubchem_synonym,False
+CAS:51-45-6,Imidazole-4-ethylamine,imidazole 4 ethylamine,name,pubchem_synonym,False
+CAS:51-45-6,L-histamine,l histamine,name,pubchem_synonym,False
+CAS:51-45-6,[3H]histamine,3h histamine,name,pubchem_synonym,False
+CAS:51-45-6,beta-aminothethylglyoxaline,beta aminothethylglyoxaline,name,pubchem_synonym,False
+CAS:51-45-6,histamine,histamine,name,seed,False
+CAS:51-55-8,(3-endo)-8-methyl-8-azabicyclo[3.2.1]oct-3-yl tropate,3 endo 8 methyl 8 azabicyclo 3 2 1 oct 3 yl tropate,name,pubchem_synonym,False
+CAS:51-55-8,"1-alpha-H,5-alpha-H-Tropan-3-alpha-ol (+-)-tropate (ester)",1 alpha h 5 alpha h tropan 3 alpha ol tropate ester,name,pubchem_synonym,False
+CAS:51-55-8,"1alphaH,5alphaH-Tropan-3alpha-ol (+-)-tropate (ester)",1alphah 5alphah tropan 3alpha ol tropate ester,name,pubchem_synonym,False
+CAS:51-55-8,2-Phenylhydracrylic acid 3-alpha-tropanyl ester,2 phenylhydracrylic acid 3 alpha tropanyl ester,name,pubchem_synonym,False
+CAS:51-55-8,8-Methyl-8-azabicyclo[3.2.1]oct-3-yl 3-hydroxy-2-phenylpropanoate,8 methyl 8 azabicyclo 3 2 1 oct 3 yl 3 hydroxy 2 phenylpropanoate,name,pubchem_synonym,False
+CAS:51-55-8,8-Methyl-8-azabicyclo[3.2.1]oct-3-yl tropate,8 methyl 8 azabicyclo 3 2 1 oct 3 yl tropate,name,pubchem_synonym,False
+CAS:51-55-8,ATROPINE [EP IMPURITY],atropine ep impurity,name,pubchem_synonym,False
+CAS:51-55-8,Atropine ((+/-)-Hyoscyamin),atropine hyoscyamin,name,pubchem_synonym,False
+CAS:51-55-8,DL-Tropanyl 2-hydroxy-1-phenylpropionate,dl tropanyl 2 hydroxy 1 phenylpropionate,name,pubchem_synonym,False
+CAS:51-55-8,Isopto-atropine,isopto atropine,name,pubchem_synonym,False
+CAS:51-55-8,"Tropic acid, 3-alpha-tropanyl ester",tropic acid 3 alpha tropanyl ester,name,pubchem_synonym,False
+CAS:51-55-8,"Tropic acid, ester with tropine",tropic acid ester with tropine,name,pubchem_synonym,False
+CAS:51-55-8,Tropine tropate,tropine tropate,name,pubchem_synonym,False
+CAS:51-55-8,"Tropine, tropate (ester)",tropine tropate ester,name,pubchem_synonym,False
+CAS:51-55-8,"[(1R,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenyl-propanoate",1r 5s 8 methyl 8 azabicyclo 3 2 1 octan 3 yl 3 hydroxy 2 phenyl propanoate,name,pubchem_synonym,False
+CAS:51-55-8,"[(1R,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate",1r 5s 8 methyl 8 azabicyclo 3 2 1 octan 3 yl 3 hydroxy 2 phenylpropanoate,name,pubchem_synonym,False
+CAS:51-55-8,"[(1S,5R)-8-methyl-8-azabicyclo[3.2.1]oct-3-yl] 3-hydroxy-2-phenyl-propanoate",1s 5r 8 methyl 8 azabicyclo 3 2 1 oct 3 yl 3 hydroxy 2 phenyl propanoate,name,pubchem_synonym,False
+CAS:51-55-8,atropine,atropine,name,seed,False
+CAS:51-55-8,beta-Phenyl-gamma-oxypropionsaeure-tropyl-ester,beta phenyl gamma oxypropionsaeure tropyl ester,name,pubchem_synonym,False
+CAS:51-55-8,beta-Phenyl-gamma-oxypropionsaure-tropyl-ester,beta phenyl gamma oxypropionsaure tropyl ester,name,pubchem_synonym,False
+CAS:51-55-8,tropan-3alpha-yl 3-hydroxy-2-phenylpropanoate,tropan 3alpha yl 3 hydroxy 2 phenylpropanoate,name,pubchem_synonym,False
+CAS:51-67-2,(3H)TYRAMINE,3h tyramine,name,pubchem_synonym,False
+CAS:51-67-2,.alpha.-(4-Hydroxyphenyl)-.beta.-aminoethane,alpha 4 hydroxyphenyl beta aminoethane,name,pubchem_synonym,False
+CAS:51-67-2,.beta.-(4-Hydroxyphenyl)ethylamine,beta 4 hydroxyphenyl ethylamine,name,pubchem_synonym,False
+CAS:51-67-2,2-(4'-Hydroxyphenyl)ethylamine,2 4 hydroxyphenyl ethylamine,name,pubchem_synonym,False
+CAS:51-67-2,2-(p-Hydroxyphenyl)ethylamine,2 p hydroxyphenyl ethylamine,name,pubchem_synonym,False
+CAS:51-67-2,2-p-hydroxyphenylethylamine,2 p hydroxyphenylethylamine,name,pubchem_synonym,False
+CAS:51-67-2,4 Hydroxyphenethylamine,4 hydroxyphenethylamine,name,pubchem_synonym,False
+CAS:51-67-2,4-(2-Aminoethyl)phenol,4 2 aminoethyl phenol,name,pubchem_synonym,False
+CAS:51-67-2,4-(2-aminoethyl)-pheno,4 2 aminoethyl pheno,name,pubchem_synonym,False
+CAS:51-67-2,4-Hydroxy-.beta.-phenylethylamine,4 hydroxy beta phenylethylamine,name,pubchem_synonym,False
+CAS:51-67-2,4-Hydroxyphenylethylamine,4 hydroxyphenylethylamine,name,pubchem_synonym,False
+CAS:51-67-2,"Benzeneethanamine, 4-hydroxy-",benzeneethanamine 4 hydroxy,name,pubchem_synonym,False
+CAS:51-67-2,"Phenethylamine, p-hydroxy-",phenethylamine p hydroxy,name,pubchem_synonym,False
+CAS:51-67-2,"Phenol, 4-(2-aminoethyl)-",phenol 4 2 aminoethyl,name,pubchem_synonym,False
+CAS:51-67-2,"Phenol, p-(2-aminoethyl)-",phenol p 2 aminoethyl,name,pubchem_synonym,False
+CAS:51-67-2,Tyramine base,tyramine base,name,pubchem_synonym,False
+CAS:51-67-2,"Tyramine, free base",tyramine free base,name,pubchem_synonym,False
+CAS:51-67-2,beta-Hydroxyphenylethylamine,beta hydroxyphenylethylamine,name,pubchem_synonym,False
+CAS:51-67-2,p-(2-Aminoethyl)phenol,p 2 aminoethyl phenol,name,pubchem_synonym,False
+CAS:51-67-2,p-.beta.-Aminoethylphenol,p beta aminoethylphenol,name,pubchem_synonym,False
+CAS:51-67-2,p-Hydroxy-.beta.-phenethylamine,p hydroxy beta phenethylamine,name,pubchem_synonym,False
+CAS:51-67-2,p-Hydroxyphenethylamine,p hydroxyphenethylamine,name,pubchem_synonym,False
+CAS:51-67-2,p-Hydroxyphenylethylamine,p hydroxyphenylethylamine,name,pubchem_synonym,False
+CAS:51-67-2,tyramine,tyramine,name,seed,False
+CAS:51-79-6,EC,ec,abbrev_strict,seed,False
+CAS:51-79-6,Aethylcarbamat,aethylcarbamat,name,pubchem_synonym,False
+CAS:51-79-6,Aethylcarbamat (german),aethylcarbamat german,name,pubchem_synonym,False
+CAS:51-79-6,"Carbamate, Ethyl",carbamate ethyl,name,pubchem_synonym,False
+CAS:51-79-6,Carbamic acid ethyl ester,carbamic acid ethyl ester,name,pubchem_synonym,False
+CAS:51-79-6,Carbamidsaeure-aethylester,carbamidsaeure aethylester,name,pubchem_synonym,False
+CAS:51-79-6,Carbamidsaeure-aethylester [German],carbamidsaeure aethylester german,name,pubchem_synonym,False
+CAS:51-79-6,Ethyl carbamate;Carbamic acid ethyl ester;Ethylurethane,ethyl carbamate carbamic acid ethyl ester ethylurethane,name,pubchem_synonym,False
+CAS:51-79-6,Ethyl ester of carbamic acid,ethyl ester of carbamic acid,name,pubchem_synonym,False
+CAS:51-79-6,Ethylcarbamate,ethylcarbamate,name,pubchem_synonym,False
+CAS:51-79-6,Ethylester kyseliny karbaminove,ethylester kyseliny karbaminove,name,pubchem_synonym,False
+CAS:51-79-6,O-Ethyl urethane,o ethyl urethane,name,pubchem_synonym,False
+CAS:51-79-6,O-Ethylurethane,o ethylurethane,name,pubchem_synonym,False
+CAS:51-79-6,Pracarbamine,pracarbamine,name,pubchem_synonym,False
+CAS:51-79-6,ethyl aminoformate,ethyl aminoformate,name,pubchem_synonym,False
+CAS:51-79-6,ethyl carbamate,ethyl carbamate,name,seed,False
+CAS:51-79-6,o-Ethyl carbamate,o ethyl carbamate,name,pubchem_synonym,False
+CAS:51481-10-8,DON,don,abbrev_strict,seed,False
+CAS:51481-10-8,"(3alpha,7alpha)-3,7,15-trihydroxy-12,13-epoxytrichothec-9-en-8-one",3alpha 7alpha 3 7 15 trihydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:51481-10-8,"(3beta,7alpha)-3,7,15-Trihydroxy-12,13-Epoxytrichothec-9-En-8-One",3beta 7alpha 3 7 15 trihydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:51481-10-8,"12,13-Epoxy-3-alpha,7-alpha,15-trihydroxy-9-trichothecen-8-one",12 13 epoxy 3 alpha 7 alpha 15 trihydroxy 9 trichothecen 8 one,name,pubchem_synonym,False
+CAS:51481-10-8,"3 alpha,7 alpha,15-trihydroxy-12,13-epoxytrichothec-9-en-8-one",3 alpha 7 alpha 15 trihydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:51481-10-8,"3alpha,7alpha,15-Trihydroxy-12,13-epoxytrichothec-9-en-8-one",3alpha 7alpha 15 trihydroxy 12 13 epoxytrichothec 9 en 8 one,name,pubchem_synonym,False
+CAS:51481-10-8,4-Deoxynivalenol,4 deoxynivalenol,name,pubchem_synonym,False
+CAS:51481-10-8,4-Desoxynivalenol,4 desoxynivalenol,name,pubchem_synonym,False
+CAS:51481-10-8,"Deoxynivalenol Quality Control Sample,From wheat",deoxynivalenol quality control sample from wheat,name,pubchem_synonym,False
+CAS:51481-10-8,"Deoxynivalenol, reference material",deoxynivalenol reference material,name,pubchem_synonym,False
+CAS:51481-10-8,Desoxynivalenol,desoxynivalenol,name,pubchem_synonym,False
+CAS:51481-10-8,Maize flour - Deoxynivalenol (blank),maize flour deoxynivalenol blank,name,pubchem_synonym,False
+CAS:51481-10-8,"Trichothec-9-en-8-one, 12,13-epoxy-3,7,15-trihydroxy-, (3-alpha,7-alpha)-",trichothec 9 en 8 one 12 13 epoxy 3 7 15 trihydroxy 3 alpha 7 alpha,name,pubchem_synonym,False
+CAS:51481-10-8,"Trichothec-9-en-8-one, 12,13-epoxy-3,7,15-trihydroxy-, (3a,7a)-",trichothec 9 en 8 one 12 13 epoxy 3 7 15 trihydroxy 3a 7a,name,pubchem_synonym,False
+CAS:51481-10-8,Wheat flour - Deoxynivalenol (DON) blank,wheat flour deoxynivalenol don blank,name,pubchem_synonym,False
+CAS:51481-10-8,deoxynivalenol,deoxynivalenol,name,seed,False
+CAS:51481-10-8,vomitoxin,vomitoxin,name,seed,False
+CAS:518-75-2,CIT,cit,abbrev_strict,seed,False
+CAS:518-75-2,"(3R,4S)-6-hydroxy-3,4,5-trimethyl-8-oxo-3,4-dihydroisochromene-7-carboxylic acid",3r 4s 6 hydroxy 3 4 5 trimethyl 8 oxo 3 4 dihydroisochromene 7 carboxylic acid,name,pubchem_synonym,False
+CAS:518-75-2,"3,4-Dihydro-8-hydroxy-3,4,5-trimethyl-6H-6-oxobenzo(c)pyran-7-carboxylic acid",3 4 dihydro 8 hydroxy 3 4 5 trimethyl 6h 6 oxobenzo c pyran 7 carboxylic acid,name,pubchem_synonym,False
+CAS:518-75-2,"4,6-Dihydro-8-hydroxy-3,4,5-trimethyl-6-oxo-3H-2-benzopyran-7-carboxylic acid",4 6 dihydro 8 hydroxy 3 4 5 trimethyl 6 oxo 3h 2 benzopyran 7 carboxylic acid,name,pubchem_synonym,False
+CAS:518-75-2,CITRININ [IARC],citrinin iarc,name,pubchem_synonym,False
+CAS:518-75-2,citrinin,citrinin,name,seed,False
+CAS:534-22-5,2-MF,2 mf,abbrev,seed,False
+CAS:534-22-5,.alpha.-Methylfuran,alpha methylfuran,name,pubchem_synonym,False
+CAS:534-22-5,2-METHYL-FURAN,2 methyl furan,name,pubchem_synonym,False
+CAS:534-22-5,2-METHYLFURAN [FHFI],2 methylfuran fhfi,name,pubchem_synonym,False
+CAS:534-22-5,2-Methylfuran (ACD/Name 4.0),2 methylfuran acd name 4 0,name,pubchem_synonym,False
+CAS:534-22-5,2-methylfuran,2 methylfuran,name,seed,False
+CAS:534-22-5,2-methylfurane,2 methylfurane,name,pubchem_synonym,False
+CAS:534-22-5,2methylfuran,2methylfuran,name,pubchem_synonym,False
+CAS:534-22-5,5-Methylfuran,5 methylfuran,name,pubchem_synonym,False
+CAS:534-22-5,"Furan, 2-methyl-",furan 2 methyl,name,pubchem_synonym,False
+CAS:534-22-5,"Furan, methyl-",furan methyl,name,pubchem_synonym,False
+CAS:534-22-5,Methyl furan,methyl furan,name,pubchem_synonym,False
+CAS:534-22-5,Methylfuran,methylfuran,name,pubchem_synonym,False
+CAS:534-22-5,Methylfuran (DOT),methylfuran dot,name,pubchem_synonym,False
+CAS:554-35-8,1-cyano-1-methylethyl beta-D-glucoside,1 cyano 1 methylethyl beta d glucoside,name,pubchem_synonym,False
+CAS:554-35-8,2-(beta-D-Glucopyranosyloxy)-2-methylpropanenitrile,2 beta d glucopyranosyloxy 2 methylpropanenitrile,name,pubchem_synonym,False
+CAS:554-35-8,2-(beta-D-Glucopyranosyloxy)isobutyronitrile,2 beta d glucopyranosyloxy isobutyronitrile,name,pubchem_synonym,False
+CAS:554-35-8,"Propanenitrile, 2-(beta-D-glucopyranosyloxy)-2-methyl-",propanenitrile 2 beta d glucopyranosyloxy 2 methyl,name,pubchem_synonym,False
+CAS:554-35-8,a-Hydroxyisobutyronitrile ?-D-glucose,a hydroxyisobutyronitrile d glucose,name,pubchem_synonym,False
+CAS:554-35-8,alpha-Hydroxyisobutyronitrile-beta-D-glucose,alpha hydroxyisobutyronitrile beta d glucose,name,pubchem_synonym,False
+CAS:554-35-8,linamarin,linamarin,name,seed,False
+CAS:556-52-5,(+/-)-Oxirane-2-methanol,oxirane 2 methanol,name,pubchem_synonym,False
+CAS:556-52-5,"(RS)-3-hydroxy-1,2-epoxypropane",rs 3 hydroxy 1 2 epoxypropane,name,pubchem_synonym,False
+CAS:556-52-5,(RS)-Glycidol,rs glycidol,name,pubchem_synonym,False
+CAS:556-52-5,(oxiran-2-yl)methanol,oxiran 2 yl methanol,name,pubchem_synonym,False
+CAS:556-52-5,"1,2-Epoxy-3-hydroxypropane",1 2 epoxy 3 hydroxypropane,name,pubchem_synonym,False
+CAS:556-52-5,"1-Hydroxy-2,3-epoxypropane",1 hydroxy 2 3 epoxypropane,name,pubchem_synonym,False
+CAS:556-52-5,"1-Propanol, 2,3-epoxy-",1 propanol 2 3 epoxy,name,pubchem_synonym,False
+CAS:556-52-5,"2,3-Epoxy-1-propanol",2 3 epoxy 1 propanol,name,pubchem_synonym,False
+CAS:556-52-5,"2,3-Epoxypropan-1-ol",2 3 epoxypropan 1 ol,name,pubchem_synonym,False
+CAS:556-52-5,"2,3-Epoxypropanol",2 3 epoxypropanol,name,pubchem_synonym,False
+CAS:556-52-5,"2,3-Epoxypropanol-1",2 3 epoxypropanol 1,name,pubchem_synonym,False
+CAS:556-52-5,2-(Hydroxymethyl)oxirane,2 hydroxymethyl oxirane,name,pubchem_synonym,False
+CAS:556-52-5,2-Hydroxymethyl oxiran,2 hydroxymethyl oxiran,name,pubchem_synonym,False
+CAS:556-52-5,2-Hydroxymethyloxiran,2 hydroxymethyloxiran,name,pubchem_synonym,False
+CAS:556-52-5,2-Oxiranemethanol,2 oxiranemethanol,name,pubchem_synonym,False
+CAS:556-52-5,2-Oxiranylmethanol,2 oxiranylmethanol,name,pubchem_synonym,False
+CAS:556-52-5,"3-Hydroxy-1,2-epoxypropane",3 hydroxy 1 2 epoxypropane,name,pubchem_synonym,False
+CAS:556-52-5,3-Hydroxypropylene oxide,3 hydroxypropylene oxide,name,pubchem_synonym,False
+CAS:556-52-5,Allyl alcohol oxide,allyl alcohol oxide,name,pubchem_synonym,False
+CAS:556-52-5,Epoxypropyl alcohol,epoxypropyl alcohol,name,pubchem_synonym,False
+CAS:556-52-5,Glycerol glycid,glycerol glycid,name,pubchem_synonym,False
+CAS:556-52-5,Glycerolglycide,glycerolglycide,name,pubchem_synonym,False
+CAS:556-52-5,Glycide,glycide,name,pubchem_synonym,False
+CAS:556-52-5,Glycidyl alcohol,glycidyl alcohol,name,pubchem_synonym,False
+CAS:556-52-5,Hydroxymethyl ethylene oxide,hydroxymethyl ethylene oxide,name,pubchem_synonym,False
+CAS:556-52-5,Monoepoxide glycidol,monoepoxide glycidol,name,pubchem_synonym,False
+CAS:556-52-5,Oxyranyl Methyl Alcohol,oxyranyl methyl alcohol,name,pubchem_synonym,False
+CAS:556-52-5,glycerol glycide,glycerol glycide,name,pubchem_synonym,False
+CAS:556-52-5,glycidol,glycidol,name,seed,False
+CAS:556-52-5,oxiran-2-ylmethanol,oxiran 2 ylmethanol,name,pubchem_synonym,False
+CAS:5598-13-0,Chloropyrifos-methyl,chloropyrifos methyl,name,pubchem_synonym,False
+CAS:5598-13-0,Chloropyriphos-methyl,chloropyriphos methyl,name,pubchem_synonym,False
+CAS:5598-13-0,Chlorpyrifos-methyl [ANSI:BSI:ISO],chlorpyrifos methyl ansi bsi iso,name,pubchem_synonym,False
+CAS:5598-13-0,Chlorpyriphos-methyl,chlorpyriphos methyl,name,pubchem_synonym,False
+CAS:5598-13-0,Methyl chlorpyrifos,methyl chlorpyrifos,name,pubchem_synonym,False
+CAS:5598-13-0,Methyl chlorpyriphos,methyl chlorpyriphos,name,pubchem_synonym,False
+CAS:5598-13-0,Methylchlorpyrifos,methylchlorpyrifos,name,pubchem_synonym,False
+CAS:5598-13-0,"O,O-Dimethyl O-(3,5,6-trichloro-2-pyridyl) phosphorothioate",o o dimethyl o 3 5 6 trichloro 2 pyridyl phosphorothioate,name,pubchem_synonym,False
+CAS:5598-13-0,"O,O-dimethyl O-(3,5,6-trichloro-2-pyridinyl) phosphorothioate",o o dimethyl o 3 5 6 trichloro 2 pyridinyl phosphorothioate,name,pubchem_synonym,False
+CAS:5598-13-0,"O,O-dimethyl O-(3,5,6-trichloropyridin-2-yl) phosphorothioate",o o dimethyl o 3 5 6 trichloropyridin 2 yl phosphorothioate,name,pubchem_synonym,False
+CAS:5598-13-0,"O,O-dimethyl O-(3,5,6-trichloropyridin-2-yl) thiophosphate",o o dimethyl o 3 5 6 trichloropyridin 2 yl thiophosphate,name,pubchem_synonym,False
+CAS:5598-13-0,"Phosphorothioic acid, O,O-dimethyl O-(3,5,6-trichloro-2-pyridinyl) ester",phosphorothioic acid o o dimethyl o 3 5 6 trichloro 2 pyridinyl ester,name,pubchem_synonym,False
+CAS:5598-13-0,"Phosphorothioic acid, O,O-dimethyl O-(3,5,6-trichloro-2-pyridyl) ester",phosphorothioic acid o o dimethyl o 3 5 6 trichloro 2 pyridyl ester,name,pubchem_synonym,False
+CAS:5598-13-0,Trichlormethylfos,trichlormethylfos,name,pubchem_synonym,False
+CAS:5598-13-0,chlorpyrifos methyl,chlorpyrifos methyl,name,seed,False
+CAS:56038-13-2,"1',4',6'-trichloro-1',4,6'-trideoxygalactosucrose",1 4 6 trichloro 1 4 6 trideoxygalactosucrose,name,pubchem_synonym,False
+CAS:56038-13-2,"1',4,6'-Trichlorogalactosucrose",1 4 6 trichlorogalactosucrose,name,pubchem_synonym,False
+CAS:56038-13-2,"4,1',6'-Trichloro-4,1',6'-trideoxy-galacto-sucrose",4 1 6 trichloro 4 1 6 trideoxy galacto sucrose,name,pubchem_synonym,False
+CAS:56038-13-2,"4,1',6'-trichlorogalactosucrose",4 1 6 trichlorogalactosucrose,name,pubchem_synonym,False
+CAS:56038-13-2,SUCRALOSE [FCC],sucralose fcc,name,pubchem_synonym,False
+CAS:56038-13-2,Sucralose (GMP Like),sucralose gmp like,name,pubchem_synonym,False
+CAS:56038-13-2,Sucralose - USP CRS,sucralose usp crs,name,pubchem_synonym,False
+CAS:56038-13-2,Sucralose CRS,sucralose crs,name,pubchem_synonym,False
+CAS:56038-13-2,sucralose,sucralose,name,seed,False
+CAS:5694-00-8,(+--)-oxiranecarboxamide,oxiranecarboxamide,name,pubchem_synonym,False
+CAS:5694-00-8,"2,3-Epoxypropanamide",2 3 epoxypropanamide,name,pubchem_synonym,False
+CAS:5694-00-8,2-oxiranecarboxamide,2 oxiranecarboxamide,name,pubchem_synonym,False
+CAS:5694-00-8,Glycidic acid amide,glycidic acid amide,name,pubchem_synonym,False
+CAS:5694-00-8,Oxirane-2-carboxamide,oxirane 2 carboxamide,name,pubchem_synonym,False
+CAS:5694-00-8,glycidamide,glycidamide,name,seed,False
+CAS:57-74-9,"1,2,4,5,6,7,8,8-Octachlor-3a,4,7,7a-tetrahydro-4,7-endo-methano-indan",1 2 4 5 6 7 8 8 octachlor 3a 4 7 7a tetrahydro 4 7 endo methano indan,name,pubchem_synonym,False
+CAS:57-74-9,"1,2,4,5,6,7,8,8-Octachlor-3a,4,7,7a-tetrahydro-4,7-endo-methano-indan [German]",1 2 4 5 6 7 8 8 octachlor 3a 4 7 7a tetrahydro 4 7 endo methano indan german,name,pubchem_synonym,False
+CAS:57-74-9,"1,2,4,5,6,7,8,8-Octachloro-2,3,3a,4,7,7a-hexahydro-4,7-methanoindene",1 2 4 5 6 7 8 8 octachloro 2 3 3a 4 7 7a hexahydro 4 7 methanoindene,name,pubchem_synonym,False
+CAS:57-74-9,"1,2,4,5,6,7,8,8-Octachloro-4,7-methano-3a,4,7,7a-tetrahydroindane",1 2 4 5 6 7 8 8 octachloro 4 7 methano 3a 4 7 7a tetrahydroindane,name,pubchem_synonym,False
+CAS:57-74-9,"1,2,4,5,6,7,8,8-Ottochloro-3a,4,7,7a-tetraidro-4,7-endo-metano-indano",1 2 4 5 6 7 8 8 ottochloro 3a 4 7 7a tetraidro 4 7 endo metano indano,name,pubchem_synonym,False
+CAS:57-74-9,Aspon-chlordane,aspon chlordane,name,pubchem_synonym,False
+CAS:57-74-9,CHLORDANE (IARC),chlordane iarc,name,pubchem_synonym,False
+CAS:57-74-9,"Octachloro-4,7-methanotetrahydroindane",octachloro 4 7 methanotetrahydroindane,name,pubchem_synonym,False
+CAS:57-74-9,Octachlorodihydrodicyclopentadiene,octachlorodihydrodicyclopentadiene,name,pubchem_synonym,False
+CAS:57-74-9,chlordane,chlordane,name,seed,False
+CAS:60-51-5,2-Dimethoxyphosphinothioylthio-N-methylacetamide,2 dimethoxyphosphinothioylthio n methylacetamide,name,pubchem_synonym,False
+CAS:60-51-5,Dimethoate 30 EC,dimethoate 30 ec,name,pubchem_synonym,False
+CAS:60-51-5,Phosphamide,phosphamide,name,pubchem_synonym,False
+CAS:60-51-5,dimethoate,dimethoate,name,seed,False
+CAS:60-57-1,"Hexachloroepoxyoctahydro-endo,exo-dimethanonaphthalene",hexachloroepoxyoctahydro endo exo dimethanonaphthalene,name,pubchem_synonym,False
+CAS:60-57-1,dieldrin,dieldrin,name,seed,False
+CAS:60-57-1,exo-Dieldrin,exo dieldrin,name,pubchem_synonym,False
+CAS:60207-90-1,"1-((2-(2,4-Dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl)methyl)-1H-1,2,4-triazole",1 2 2 4 dichlorophenyl 4 propyl 1 3 dioxolan 2 yl methyl 1h 1 2 4 triazole,name,pubchem_synonym,False
+CAS:60207-90-1,"1-(2-(2,4-Dichlorophenyl)-4-propyl-1,3-dioxolan-2-ylmethyl)-1H-1,2,4-triazole",1 2 2 4 dichlorophenyl 4 propyl 1 3 dioxolan 2 ylmethyl 1h 1 2 4 triazole,name,pubchem_synonym,False
+CAS:60207-90-1,"1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl]methyl]-1,2,4-triazole",1 2 2 4 dichlorophenyl 4 propyl 1 3 dioxolan 2 yl methyl 1 2 4 triazole,name,pubchem_synonym,False
+CAS:60207-90-1,"2-(2,4-dichlorophenyl)-4-propyl-2-(1,2,4-triazolylmethyl)-1,3-dioxolane",2 2 4 dichlorophenyl 4 propyl 2 1 2 4 triazolylmethyl 1 3 dioxolane,name,pubchem_synonym,False
+CAS:60207-90-1,Propiconazole (NIST),propiconazole nist,name,pubchem_synonym,False
+CAS:60207-90-1,Propiconazole [BSI:ISO],propiconazole bsi iso,name,pubchem_synonym,False
+CAS:60207-90-1,propiconazole,propiconazole,name,seed,False
+CAS:62-75-9,NDMA,ndma,abbrev,seed,False
+CAS:62-75-9,"1,1-Dimethyl-2-oxohydrazine",1 1 dimethyl 2 oxohydrazine,name,pubchem_synonym,False
+CAS:62-75-9,"Dimethylamine, N-nitroso-",dimethylamine n nitroso,name,pubchem_synonym,False
+CAS:62-75-9,"Dimethylamine, n-nitroso-, d6",dimethylamine n nitroso d6,name,pubchem_synonym,False
+CAS:62-75-9,Dimethylnitrosamin,dimethylnitrosamin,name,pubchem_synonym,False
+CAS:62-75-9,Dimethylnitrosamin (german),dimethylnitrosamin german,name,pubchem_synonym,False
+CAS:62-75-9,Dimethylnitrosamine,dimethylnitrosamine,name,pubchem_synonym,False
+CAS:62-75-9,Dimethylnitrosoamine,dimethylnitrosoamine,name,pubchem_synonym,False
+CAS:62-75-9,"Methamine, N-methyl-N-nitroso-",methamine n methyl n nitroso,name,pubchem_synonym,False
+CAS:62-75-9,"Methanamine, N-methyl-N-nitroso-",methanamine n methyl n nitroso,name,pubchem_synonym,False
+CAS:62-75-9,"N,N-Dimethylnitrosamine",n n dimethylnitrosamine,name,pubchem_synonym,False
+CAS:62-75-9,"N,N-dimethylnitrous amide",n n dimethylnitrous amide,name,pubchem_synonym,False
+CAS:62-75-9,N-Dimethyl-nitrosamine,n dimethyl nitrosamine,name,pubchem_synonym,False
+CAS:62-75-9,N-Methyl-N-nitrosomethanamine,n methyl n nitrosomethanamine,name,pubchem_synonym,False
+CAS:62-75-9,N-Nitroaodimethylamine,n nitroaodimethylamine,name,pubchem_synonym,False
+CAS:62-75-9,"N-Nitroso-N,N-dimethylamine",n nitroso n n dimethylamine,name,pubchem_synonym,False
+CAS:62-75-9,N-Nitrosodimethylamine (NDMA),n nitrosodimethylamine ndma,name,pubchem_synonym,False
+CAS:62-75-9,N-methyl-N-nitroso-methanamine,n methyl n nitroso methanamine,name,pubchem_synonym,False
+CAS:62-75-9,NDMA Nitrosodimethylamine,ndma nitrosodimethylamine,name,pubchem_synonym,False
+CAS:62-75-9,"Nitrosamine, dimethyl-",nitrosamine dimethyl,name,pubchem_synonym,False
+CAS:62-75-9,"Nitrosodimethylamine, NDMA",nitrosodimethylamine ndma,name,pubchem_synonym,False
+CAS:62-75-9,dimethyl(nitroso)amine,dimethyl nitroso amine,name,pubchem_synonym,False
+CAS:62-75-9,n-nitroso-dimethylamine,n nitroso dimethylamine,name,pubchem_synonym,False
+CAS:62-75-9,n-nitrosodimethylamine,n nitrosodimethylamine,name,seed,False
+CAS:62-75-9,nitrosodimethylamine,nitrosodimethylamine,name,seed,False
+CAS:62-75-9,nitrous dimethylamide,nitrous dimethylamide,name,pubchem_synonym,False
+CAS:620-92-8,BPF,bpf,abbrev_strict,seed,False
+CAS:620-92-8,"4,4'-BIS-(HYDROXYPHENYL)METHANE",4 4 bis hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-Dihydroxydiphenylmethane",4 4 dihydroxydiphenylmethane,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-Methylene diphenol",4 4 methylene diphenol,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-Methylenebis(phenol)",4 4 methylenebis phenol,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-Methylenebisphenol",4 4 methylenebisphenol,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-Methylenediphenol",4 4 methylenediphenol,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-bisphenol F",4 4 bisphenol f,name,pubchem_synonym,False
+CAS:620-92-8,"4,4'-methanediyl-di-phenol",4 4 methanediyl di phenol,name,pubchem_synonym,False
+CAS:620-92-8,4-(4'-hydroxybenzyl)phenol,4 4 hydroxybenzyl phenol,name,pubchem_synonym,False
+CAS:620-92-8,4-[(4-hydroxyphenyl)methyl]phenol,4 4 hydroxyphenyl methyl phenol,name,pubchem_synonym,False
+CAS:620-92-8,BIS(P-HYDROXYPHENYL)METHANE,bis p hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:620-92-8,Bis(4-hydroxyphenyl)methane,bis 4 hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:620-92-8,"Phenol, 4,4'-methylenebis-",phenol 4 4 methylenebis,name,pubchem_synonym,False
+CAS:620-92-8,"Phenol, 4,4'-methylenedi-",phenol 4 4 methylenedi,name,pubchem_synonym,False
+CAS:620-92-8,"Phenol,4'-methylenebis-",phenol 4 methylenebis,name,pubchem_synonym,False
+CAS:620-92-8,bis(para-hydroxyphenyl)methane,bis para hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:620-92-8,bisphenol f,bisphenol f,name,seed,False
+CAS:620-92-8,"p,p'-Bis(hydroxyphenyl)methane",p p bis hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:620-92-8,"p,p'-Methylenediphenol",p p methylenediphenol,name,pubchem_synonym,False
+CAS:620-92-8,p-(p-Hydroxybenzyl)phenol,p p hydroxybenzyl phenol,name,pubchem_synonym,False
+CAS:620-92-8,p-Hydroxydiphenylmethane,p hydroxydiphenylmethane,name,pubchem_synonym,False
+CAS:63-25-2,"1-Naphthalenol, methylcarbamate",1 naphthalenol methylcarbamate,name,pubchem_synonym,False
+CAS:63-25-2,1-Naphthyl N-methylcarbamate,1 naphthyl n methylcarbamate,name,pubchem_synonym,False
+CAS:63-25-2,1-Naphthyl methylcarbamate,1 naphthyl methylcarbamate,name,pubchem_synonym,False
+CAS:63-25-2,Carbamine,carbamine,name,pubchem_synonym,False
+CAS:63-25-2,Carbomate,carbomate,name,pubchem_synonym,False
+CAS:63-25-2,N-Methyl-1-naphthyl carbamate,n methyl 1 naphthyl carbamate,name,pubchem_synonym,False
+CAS:63-25-2,carbaryl,carbaryl,name,seed,False
+CAS:63-25-2,naphthalen-1-yl N-methylcarbamate,naphthalen 1 yl n methylcarbamate,name,pubchem_synonym,False
+CAS:63-25-2,naphthalen-1-yl methylcarbamate,naphthalen 1 yl methylcarbamate,name,pubchem_synonym,False
+CAS:641-38-3,AOH,aoh,abbrev_strict,seed,False
+CAS:641-38-3,"3,4',5-Trihydroxy-6'-methyldibenzo-a-pyrone",3 4 5 trihydroxy 6 methyldibenzo a pyrone,name,pubchem_synonym,False
+CAS:641-38-3,"3,4,4'-Trihydroxy-6'-methyl-2-biphenylcarboxylic acid, gamma lactone",3 4 4 trihydroxy 6 methyl 2 biphenylcarboxylic acid gamma lactone,name,pubchem_synonym,False
+CAS:641-38-3,"3,7,9-Trihydroxy-1-methyl-6H-benzo(c)chromen-6-one",3 7 9 trihydroxy 1 methyl 6h benzo c chromen 6 one,name,pubchem_synonym,False
+CAS:641-38-3,"3,7,9-Trihydroxy-1-methyl-6H-dibenzo(b,d)pyran-6-one",3 7 9 trihydroxy 1 methyl 6h dibenzo b d pyran 6 one,name,pubchem_synonym,False
+CAS:641-38-3,"3,7,9-trihydroxy-1-methylbenzo(c)chromen-6-one",3 7 9 trihydroxy 1 methylbenzo c chromen 6 one,name,pubchem_synonym,False
+CAS:641-38-3,"6H-Dibenzo[b,d]pyran-6-one, 3,7,9-trihydroxy-1-methyl-",6h dibenzo b d pyran 6 one 3 7 9 trihydroxy 1 methyl,name,pubchem_synonym,False
+CAS:641-38-3,Alternariol from Alternaria sp.,alternariol from alternaria sp,name,pubchem_synonym,False
+CAS:641-38-3,Alternariol/AOH,alternariol aoh,name,pubchem_synonym,False
+CAS:641-38-3,alternariol,alternariol,name,seed,False
+CAS:65-85-0,"Acid, Benzoic",acid benzoic,name,pubchem_synonym,False
+CAS:65-85-0,Acide benzoique,acide benzoique,name,pubchem_synonym,False
+CAS:65-85-0,Acido benzoico,acido benzoico,name,pubchem_synonym,False
+CAS:65-85-0,Acidum benzoicum,acidum benzoicum,name,pubchem_synonym,False
+CAS:65-85-0,Benzeneformic acid,benzeneformic acid,name,pubchem_synonym,False
+CAS:65-85-0,Benzenemethanoic acid,benzenemethanoic acid,name,pubchem_synonym,False
+CAS:65-85-0,Benzenemethonic acid,benzenemethonic acid,name,pubchem_synonym,False
+CAS:65-85-0,Benzoate (VAN),benzoate van,name,pubchem_synonym,False
+CAS:65-85-0,"Benzoate, Potassium",benzoate potassium,name,pubchem_synonym,False
+CAS:65-85-0,Benzoic acid (natural),benzoic acid natural,name,pubchem_synonym,False
+CAS:65-85-0,"Benzoic acid, tech.",benzoic acid tech,name,pubchem_synonym,False
+CAS:65-85-0,Benzoicum acidum,benzoicum acidum,name,pubchem_synonym,False
+CAS:65-85-0,Carboxybenzene,carboxybenzene,name,pubchem_synonym,False
+CAS:65-85-0,Phenyl carboxylic acid,phenyl carboxylic acid,name,pubchem_synonym,False
+CAS:65-85-0,Phenylcarboxylic acid,phenylcarboxylic acid,name,pubchem_synonym,False
+CAS:65-85-0,Sodium benzoic acid,sodium benzoic acid,name,pubchem_synonym,False
+CAS:65-85-0,benzenecarboxylic acid,benzenecarboxylic acid,name,pubchem_synonym,False
+CAS:65-85-0,benzoates,benzoates,name,seed,False
+CAS:65-85-0,benzoic acid,benzoic acid,name,seed,False
+CAS:65-85-0,hydron;benzoate,hydron benzoate,name,pubchem_synonym,False
+CAS:65-85-0,phenylformic acid,phenylformic acid,name,pubchem_synonym,False
+CAS:65-85-0,sodium benzoate,sodium benzoate,name,seed,False
+CAS:67-47-0,5-HMF,5 hmf,abbrev,seed,False
+CAS:67-47-0,HMF,hmf,abbrev_strict,seed,False
+CAS:67-47-0,"2-Furaldehyde, 5-(hydroxymethyl)-",2 furaldehyde 5 hydroxymethyl,name,pubchem_synonym,False
+CAS:67-47-0,"2-Furancarboxaldehyde, 5-(hydroxymethyl)-",2 furancarboxaldehyde 5 hydroxymethyl,name,pubchem_synonym,False
+CAS:67-47-0,2-Hydroxymethyl-5-furfural,2 hydroxymethyl 5 furfural,name,pubchem_synonym,False
+CAS:67-47-0,2-formyl-5-hydroxymethylfuran,2 formyl 5 hydroxymethylfuran,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hyddroxymethyl)furfurole,5 hyddroxymethyl furfurole,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)-2-formylfuran,5 hydroxymethyl 2 formylfuran,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)-2-furancarbonal,5 hydroxymethyl 2 furancarbonal,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)-2-furancarboxaldehyde,5 hydroxymethyl 2 furancarboxaldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)-2-furfural,5 hydroxymethyl 2 furfural,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)-2-furfuraldehyde,5 hydroxymethyl 2 furfuraldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)furan-2-aldehyde,5 hydroxymethyl furan 2 aldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-(Hydroxymethyl)furfural,5 hydroxymethyl furfural,name,pubchem_synonym,False
+CAS:67-47-0,5-(hydroxymethyl)furan-2-carbaldehyde,5 hydroxymethyl furan 2 carbaldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethyl furaldehyde,5 hydroxymethyl furaldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethyl-2-fluraldehyde,5 hydroxymethyl 2 fluraldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethyl-2-furancarbaldehyde,5 hydroxymethyl 2 furancarbaldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethylfuraldehyde,5 hydroxymethylfuraldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethylfuran-2-aldehyde,5 hydroxymethylfuran 2 aldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydroxymethylfurfuraldehyde,5 hydroxymethylfurfuraldehyde,name,pubchem_synonym,False
+CAS:67-47-0,5-Hydrxoymethylfurfural,5 hydrxoymethylfurfural,name,pubchem_synonym,False
+CAS:67-47-0,5-Oxymethylfurfurole,5 oxymethylfurfurole,name,pubchem_synonym,False
+CAS:67-47-0,5-formylfurfuryl alcohol,5 formylfurfuryl alcohol,name,pubchem_synonym,False
+CAS:67-47-0,5-hydroxymethyl-2-furaldehyde,5 hydroxymethyl 2 furaldehyde,name,seed,False
+CAS:67-47-0,5-hydroxymethylfurfural,5 hydroxymethylfurfural,name,seed,False
+CAS:67-47-0,5-hydryoxymethyl-furfural,5 hydryoxymethyl furfural,name,pubchem_synonym,False
+CAS:67-47-0,5-methylolfurfural,5 methylolfurfural,name,pubchem_synonym,False
+CAS:67-47-0,Hydroxymethylfurfuralaldehyde,hydroxymethylfurfuralaldehyde,name,pubchem_synonym,False
+CAS:67-47-0,Hydroxymethylfurfuraldehyde,hydroxymethylfurfuraldehyde,name,pubchem_synonym,False
+CAS:67-47-0,Hydroxymethylfurfurole,hydroxymethylfurfurole,name,pubchem_synonym,False
+CAS:67-47-0,hydroxymethylfurfural,hydroxymethylfurfural,name,seed,False
+CAS:6795-23-9,AFM1,afm1,abbrev,seed,False
+CAS:6795-23-9,3-Hydroxy Dexamethasone,3 hydroxy dexamethasone,name,pubchem_synonym,False
+CAS:6795-23-9,4-Hydroxyaflatoxin B1,4 hydroxyaflatoxin b1,name,pubchem_synonym,False
+CAS:6795-23-9,Methyl 4-(4-Fluorophenyl)-6-isopropyl-2-[N-methyl-N-(methylsulfonyl)amino],methyl 4 4 fluorophenyl 6 isopropyl 2 n methyl n methylsulfonyl amino,name,pubchem_synonym,False
+CAS:6795-23-9,aflatoxin m1,aflatoxin m1,name,seed,False
+CAS:6795-23-9,pyrimidine-5-carboxylate,pyrimidine 5 carboxylate,name,pubchem_synonym,False
+CAS:71-43-2,"1,3,5-cyclohexatriene",1 3 5 cyclohexatriene,name,pubchem_synonym,False
+CAS:71-43-2,"Benzene, pure",benzene pure,name,pubchem_synonym,False
+CAS:71-43-2,Benzine,benzine,name,pubchem_synonym,False
+CAS:71-43-2,Benzine (Obs.),benzine obs,name,pubchem_synonym,False
+CAS:71-43-2,Benzol 90,benzol 90,name,pubchem_synonym,False
+CAS:71-43-2,Motor benzol,motor benzol,name,pubchem_synonym,False
+CAS:71-43-2,Nitration benzene,nitration benzene,name,pubchem_synonym,False
+CAS:71-43-2,Phenyl hydride,phenyl hydride,name,pubchem_synonym,False
+CAS:71-43-2,Pyrobenzol,pyrobenzol,name,pubchem_synonym,False
+CAS:71-43-2,benzene,benzene,name,seed,False
+CAS:71-43-2,benzol,benzol,name,pubchem_synonym,False
+CAS:71-43-2,phenylmanganese iodide,phenylmanganese iodide,name,pubchem_synonym,False
+CAS:72-55-9,DDE,dde,abbrev_strict,seed,False
+CAS:72-55-9,"1,1'-(2,2-dichloroethene-1,1-diyl)bis(4-chlorobenzene)",1 1 2 2 dichloroethene 1 1 diyl bis 4 chlorobenzene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1'-(Dichloroethenylidene)bis(4-chlorobenzene)",1 1 dichloroethenylidene bis 4 chlorobenzene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1'-Bis(chlorophenyl)-2,2-dichloroethylene",1 1 bis chlorophenyl 2 2 dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Bis(p-chlorophenyl)-2,2-dichloroethylene",1 1 bis p chlorophenyl 2 2 dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-bis(4'-chlorophenyl)ethylene",1 1 dichloro 2 2 bis 4 chlorophenyl ethylene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-bis(4'-chlorophenyl)ethylene (DDE)",1 1 dichloro 2 2 bis 4 chlorophenyl ethylene dde,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-bis(4-chlorophenyl)ethene",1 1 dichloro 2 2 bis 4 chlorophenyl ethene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-bis(p-chlorophenyl)ethene",1 1 dichloro 2 2 bis p chlorophenyl ethene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-bis(p-chlorophenyl)ethylene",1 1 dichloro 2 2 bis p chlorophenyl ethylene,name,pubchem_synonym,False
+CAS:72-55-9,"1,1-Dichloro-2,2-di(p-chlorophenyl)ethylene",1 1 dichloro 2 2 di p chlorophenyl ethylene,name,pubchem_synonym,False
+CAS:72-55-9,"1-Chloro-4-[2,2-dichloro-1-(4-chlorophenyl)vinyl]benzene",1 chloro 4 2 2 dichloro 1 4 chlorophenyl vinyl benzene,name,pubchem_synonym,False
+CAS:72-55-9,"1-[2,2-Bis(Chloranyl)-1-(4-Chlorophenyl)ethenyl]-4-Chloranyl-Benzene",1 2 2 bis chloranyl 1 4 chlorophenyl ethenyl 4 chloranyl benzene,name,pubchem_synonym,False
+CAS:72-55-9,"1-chloro-4-(2,2-dichloro-1-(4-chlorophenyl)ethenyl)benzene",1 chloro 4 2 2 dichloro 1 4 chlorophenyl ethenyl benzene,name,pubchem_synonym,False
+CAS:72-55-9,"2,2-Bis(4-chlorophenyl)-1,1-dichloroethene",2 2 bis 4 chlorophenyl 1 1 dichloroethene,name,pubchem_synonym,False
+CAS:72-55-9,"2,2-Bis(4-chlorophenyl)-1,1-dichloroethylene",2 2 bis 4 chlorophenyl 1 1 dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"2,2-Bis(p-chlorophenyl)-1,1-dichloroethylene",2 2 bis p chlorophenyl 1 1 dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"2,2-bis(p-chlorophenyl)-1,1-dichloroethene",2 2 bis p chlorophenyl 1 1 dichloroethene,name,pubchem_synonym,False
+CAS:72-55-9,"Benzene, 1,1'-(2,2-dichloroethenylidene)bis[4-chloro-",benzene 1 1 2 2 dichloroethenylidene bis 4 chloro,name,pubchem_synonym,False
+CAS:72-55-9,"Benzene, 1,1'-(dichloroethenylidene)bis(4-chloro-",benzene 1 1 dichloroethenylidene bis 4 chloro,name,pubchem_synonym,False
+CAS:72-55-9,DDT dehydrochloride,ddt dehydrochloride,name,pubchem_synonym,False
+CAS:72-55-9,Dichlorodiphenyl Dichloroethylene,dichlorodiphenyl dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,Dichlorodiphenyl dichloroethene,dichlorodiphenyl dichloroethene,name,pubchem_synonym,False
+CAS:72-55-9,"Dichloroethylene, Dichlorodiphenyl",dichloroethylene dichlorodiphenyl,name,pubchem_synonym,False
+CAS:72-55-9,"Ethylene, 1,1-dichloro-2,2-bis(p-chlorophenyl)-",ethylene 1 1 dichloro 2 2 bis p chlorophenyl,name,pubchem_synonym,False
+CAS:72-55-9,dichlorodiphenyldichloroethylene,dichlorodiphenyldichloroethylene,name,seed,False
+CAS:72-55-9,"p,p'-(Dichlorodiphenyl)-2,2-dichloroethylene",p p dichlorodiphenyl 2 2 dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"p,p'-DDE (p,p'-Dichlorodiphenyldichloroethylene)",p p dde p p dichlorodiphenyldichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"p,p'-Dichlorodiphenyl dichloroethylene",p p dichlorodiphenyl dichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"p,p'-Dichlorodiphenyldichloroethylene",p p dichlorodiphenyldichloroethylene,name,pubchem_synonym,False
+CAS:72-55-9,"p,p'-dde",p p dde,name,seed,False
+CAS:7220-81-7,AFB2,afb2,abbrev,seed,False
+CAS:7220-81-7,"(6aR-cis)-2,3,6a,8,9,9a-hexahydro-4-methoxycyclopenta[c]furo[3',2'",6ar cis 2 3 6a 8 9 9a hexahydro 4 methoxycyclopenta c furo 3 2,name,pubchem_synonym,False
+CAS:7220-81-7,"4,5]furo[2,3-h][1]benzopyran-1,11-dione",4 5 furo 2 3 h 1 benzopyran 1 11 dione,name,pubchem_synonym,False
+CAS:7220-81-7,"Aflatoxin B2, reference material",aflatoxin b2 reference material,name,pubchem_synonym,False
+CAS:7220-81-7,aflatoxin b2,aflatoxin b2,name,seed,False
+CAS:7241-98-7,AFG2,afg2,abbrev,seed,False
+CAS:7241-98-7,"3-(4-((3-chlorophenyl)methoxy)phenyl)-5-(methoxymethyl)-1,3-oxazolidin-2-one",3 4 3 chlorophenyl methoxy phenyl 5 methoxymethyl 1 3 oxazolidin 2 one,name,pubchem_synonym,False
+CAS:7241-98-7,"Aflatoxin G2, reference material",aflatoxin g2 reference material,name,pubchem_synonym,False
+CAS:7241-98-7,aflatoxin g2,aflatoxin g2,name,seed,False
+CAS:7429-90-5,ALUMINIUM POWDER (pyrophoric),aluminium powder pyrophoric,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminium 27,aluminium 27,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminium bronze,aluminium bronze,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminium flake,aluminium flake,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminium metallicum,aluminium metallicum,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum 27,aluminum 27,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum A00,aluminum a00,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum Metallicum,aluminum metallicum,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum dehydrated,aluminum dehydrated,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum metal,aluminum metal,name,pubchem_synonym,False
+CAS:7429-90-5,Aluminum powder,aluminum powder,name,pubchem_synonym,False
+CAS:7429-90-5,Dietary Aluminum,dietary aluminum,name,pubchem_synonym,False
+CAS:7429-90-5,Metallic aluminum,metallic aluminum,name,pubchem_synonym,False
+CAS:7429-90-5,Noral aluminum,noral aluminum,name,pubchem_synonym,False
+CAS:7429-90-5,Total Aluminum,total aluminum,name,pubchem_synonym,False
+CAS:7429-90-5,aluminium,aluminium,name,seed,False
+CAS:7429-90-5,aluminium(3+) ion,aluminium 3 ion,name,pubchem_synonym,False
+CAS:7429-90-5,aluminium(III) cation,aluminium iii cation,name,pubchem_synonym,False
+CAS:7429-90-5,aluminum,aluminum,name,seed,False
+CAS:7429-90-5,Al,al,symbol,seed,False
+CAS:7439-92-1,lead,lead,context_metal,seed,False
+CAS:7439-92-1,Dietary Lead,dietary lead,name,pubchem_synonym,False
+CAS:7439-92-1,Lead S 2,lead s 2,name,pubchem_synonym,False
+CAS:7439-92-1,Lead S2,lead s2,name,pubchem_synonym,False
+CAS:7439-92-1,Lead cation Pb4+,lead cation pb4,name,pubchem_synonym,False
+CAS:7439-92-1,Lead element,lead element,name,pubchem_synonym,False
+CAS:7439-92-1,Lead flake,lead flake,name,pubchem_synonym,False
+CAS:7439-92-1,Lead granules,lead granules,name,pubchem_synonym,False
+CAS:7439-92-1,Lead metal,lead metal,name,pubchem_synonym,False
+CAS:7439-92-1,Lead powder,lead powder,name,pubchem_synonym,False
+CAS:7439-92-1,"Lead, inorganic",lead inorganic,name,pubchem_synonym,False
+CAS:7439-92-1,"Lead, ion (Pb4+)",lead ion pb4,name,pubchem_synonym,False
+CAS:7439-92-1,lead atom,lead atom,name,pubchem_synonym,False
+CAS:7439-92-1,lead(0),lead 0,name,pubchem_synonym,False
+CAS:7439-92-1,Pb,pb,symbol,seed,False
+CAS:7439-96-5,Colloidal manganese,colloidal manganese,name,pubchem_synonym,False
+CAS:7439-96-5,Dietary Manganese,dietary manganese,name,pubchem_synonym,False
+CAS:7439-96-5,MANGANESE (II) ION,manganese ii ion,name,pubchem_synonym,False
+CAS:7439-96-5,MANGANESE METAL: COLLOIDAL MANGANESE,manganese metal colloidal manganese,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese element,manganese element,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese fume,manganese fume,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese ion(4 ),manganese ion 4,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese metal,manganese metal,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese powder,manganese powder,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese(1-),manganese 1,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese(2+) ion,manganese 2 ion,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese(4 ),manganese 4,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese(7+),manganese 7,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese(IV),manganese iv,name,pubchem_synonym,False
+CAS:7439-96-5,"Manganese, elemental",manganese elemental,name,pubchem_synonym,False
+CAS:7439-96-5,"Manganese, ion (Mn1-)",manganese ion mn1,name,pubchem_synonym,False
+CAS:7439-96-5,"Manganese, ion (Mn4 )",manganese ion mn4,name,pubchem_synonym,False
+CAS:7439-96-5,Manganese-55,manganese 55,name,pubchem_synonym,False
+CAS:7439-96-5,manganese,manganese,name,seed,False
+CAS:7439-96-5,manganese atom,manganese atom,name,pubchem_synonym,False
+CAS:7439-96-5,manganese(II) cation,manganese ii cation,name,pubchem_synonym,False
+CAS:7439-96-5,metallic manganese,metallic manganese,name,pubchem_synonym,False
+CAS:7439-96-5,Mn,mn,symbol,seed,False
+CAS:7439-97-6,Colloidal mercury,colloidal mercury,name,pubchem_synonym,False
+CAS:7439-97-6,Dietary Mercury,dietary mercury,name,pubchem_synonym,False
+CAS:7439-97-6,Mercury metal,mercury metal,name,pubchem_synonym,False
+CAS:7439-97-6,Mercury metal: Colloidal mercury,mercury metal colloidal mercury,name,pubchem_synonym,False
+CAS:7439-97-6,Mercury vapor,mercury vapor,name,pubchem_synonym,False
+CAS:7439-97-6,Mercury(II) ion,mercury ii ion,name,pubchem_synonym,False
+CAS:7439-97-6,"Mercury, elemental",mercury elemental,name,pubchem_synonym,False
+CAS:7439-97-6,"Mercury, metallic",mercury metallic,name,pubchem_synonym,False
+CAS:7439-97-6,Metallic mercury,metallic mercury,name,pubchem_synonym,False
+CAS:7439-97-6,elemental mercury,elemental mercury,name,pubchem_synonym,False
+CAS:7439-97-6,inorganic mercury,inorganic mercury,name,seed,False
+CAS:7439-97-6,mercury,mercury,name,seed,False
+CAS:7439-97-6,mercury atom,mercury atom,name,pubchem_synonym,False
+CAS:7439-97-6,mercury(II) cation,mercury ii cation,name,pubchem_synonym,False
+CAS:7439-97-6,Hg,hg,symbol,seed,False
+CAS:7439-98-7,Dietary Molybdenum,dietary molybdenum,name,pubchem_synonym,False
+CAS:7439-98-7,MOLYBDENUM(VI) ION,molybdenum vi ion,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum 98,molybdenum 98,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum element,molybdenum element,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum metal,molybdenum metal,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum metallicum,molybdenum metallicum,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum pellets,molybdenum pellets,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum powder,molybdenum powder,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum rod,molybdenum rod,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum sheet,molybdenum sheet,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum wire,molybdenum wire,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum(6+),molybdenum 6,name,pubchem_synonym,False
+CAS:7439-98-7,Molybdenum(6+) ion,molybdenum 6 ion,name,pubchem_synonym,False
+CAS:7439-98-7,"Molybdenum, elemental",molybdenum elemental,name,pubchem_synonym,False
+CAS:7439-98-7,"Molybdenum, ion (Mo(6+))",molybdenum ion mo 6,name,pubchem_synonym,False
+CAS:7439-98-7,"Molybdenum, ion (Mo5+)",molybdenum ion mo5,name,pubchem_synonym,False
+CAS:7439-98-7,"Molybdenum, metallic",molybdenum metallic,name,pubchem_synonym,False
+CAS:7439-98-7,molybdenum,molybdenum,name,seed,False
+CAS:7439-98-7,molybdenum(2+) ion,molybdenum 2 ion,name,pubchem_synonym,False
+CAS:7439-98-7,molybdenum(5+),molybdenum 5,name,pubchem_synonym,False
+CAS:7439-98-7,molybdenum(5+) ion,molybdenum 5 ion,name,pubchem_synonym,False
+CAS:7439-98-7,molybdenum(V) cation,molybdenum v cation,name,pubchem_synonym,False
+CAS:7439-98-7,molybdenum(VI) cation,molybdenum vi cation,name,pubchem_synonym,False
+CAS:7439-98-7,Mo,mo,symbol,seed,False
+CAS:7440-02-0,Dietary Nickel,dietary nickel,name,pubchem_synonym,False
+CAS:7440-02-0,Metallic nickel,metallic nickel,name,pubchem_synonym,False
+CAS:7440-02-0,NICKEL (III) ION,nickel iii ion,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel catalyst,nickel catalyst,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel foil,nickel foil,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel hydride,nickel hydride,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel ion,nickel ion,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel ion(1+),nickel ion 1,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel on silica/alumina,nickel on silica alumina,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel particles,nickel particles,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel powder,nickel powder,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel rod,nickel rod,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel sponge,nickel sponge,name,pubchem_synonym,False
+CAS:7440-02-0,Nickel wire,nickel wire,name,pubchem_synonym,False
+CAS:7440-02-0,"Nickel, elemental",nickel elemental,name,pubchem_synonym,False
+CAS:7440-02-0,"Nickel, ion (Ni1+)",nickel ion ni1,name,pubchem_synonym,False
+CAS:7440-02-0,"Nickel,Raney Nickel",nickel raney nickel,name,pubchem_synonym,False
+CAS:7440-02-0,Raney Nickel,raney nickel,name,pubchem_synonym,False
+CAS:7440-02-0,nickel,nickel,name,seed,False
+CAS:7440-02-0,nickel atom,nickel atom,name,pubchem_synonym,False
+CAS:7440-02-0,nickel(1+),nickel 1,name,pubchem_synonym,False
+CAS:7440-02-0,nickel(1+) ion,nickel 1 ion,name,pubchem_synonym,False
+CAS:7440-02-0,Ni,ni,symbol,seed,False
+CAS:7440-28-0,Atomic Thallium,atomic thallium,name,pubchem_synonym,False
+CAS:7440-28-0,Element Thallium,element thallium,name,pubchem_synonym,False
+CAS:7440-28-0,Thallium (atomic),thallium atomic,name,pubchem_synonym,False
+CAS:7440-28-0,Thallium (element),thallium element,name,pubchem_synonym,False
+CAS:7440-28-0,Thallium Nanoparticle Dispersion,thallium nanoparticle dispersion,name,pubchem_synonym,False
+CAS:7440-28-0,Thallium granules,thallium granules,name,pubchem_synonym,False
+CAS:7440-28-0,"Thallium, elemental",thallium elemental,name,pubchem_synonym,False
+CAS:7440-28-0,thallium,thallium,name,seed,False
+CAS:7440-28-0,thallium atom,thallium atom,name,pubchem_synonym,False
+CAS:7440-28-0,thallium metallic,thallium metallic,name,pubchem_synonym,False
+CAS:7440-28-0,Tl,tl,symbol,seed,False
+CAS:7440-31-5,tin,tin,context_metal,seed,False
+CAS:7440-31-5,Atomic Tin,atomic tin,name,pubchem_synonym,False
+CAS:7440-31-5,Element Tin,element tin,name,pubchem_synonym,False
+CAS:7440-31-5,Metallic tin,metallic tin,name,pubchem_synonym,False
+CAS:7440-31-5,Tin Nanoprisms,tin nanoprisms,name,pubchem_synonym,False
+CAS:7440-31-5,Tin Nanorods,tin nanorods,name,pubchem_synonym,False
+CAS:7440-31-5,"Tin Powder,Tin element",tin powder tin element,name,pubchem_synonym,False
+CAS:7440-31-5,Tin foil,tin foil,name,pubchem_synonym,False
+CAS:7440-31-5,Tin granules,tin granules,name,pubchem_synonym,False
+CAS:7440-31-5,Tin mossy,tin mossy,name,pubchem_synonym,False
+CAS:7440-31-5,Tin powder,tin powder,name,pubchem_synonym,False
+CAS:7440-31-5,Tin shot,tin shot,name,pubchem_synonym,False
+CAS:7440-31-5,"Tin, elemental",tin elemental,name,pubchem_synonym,False
+CAS:7440-31-5,"Tin, metal",tin metal,name,pubchem_synonym,False
+CAS:7440-31-5,inorganic tin,inorganic tin,name,seed,False
+CAS:7440-31-5,tin atom,tin atom,name,pubchem_synonym,False
+CAS:7440-31-5,Sn,sn,symbol,seed,False
+CAS:7440-36-0,Antimony Black,antimony black,name,pubchem_synonym,False
+CAS:7440-36-0,Antimony Metallicum,antimony metallicum,name,pubchem_synonym,False
+CAS:7440-36-0,Antimony element,antimony element,name,pubchem_synonym,False
+CAS:7440-36-0,Antimony metal,antimony metal,name,pubchem_synonym,False
+CAS:7440-36-0,Antimony powder,antimony powder,name,pubchem_synonym,False
+CAS:7440-36-0,Antimony shot,antimony shot,name,pubchem_synonym,False
+CAS:7440-36-0,"Antimony, elemental",antimony elemental,name,pubchem_synonym,False
+CAS:7440-36-0,"Antimony, ion (Sb(3-))",antimony ion sb 3,name,pubchem_synonym,False
+CAS:7440-36-0,"Antimony, metallic",antimony metallic,name,pubchem_synonym,False
+CAS:7440-36-0,"Antimony, regulus",antimony regulus,name,pubchem_synonym,False
+CAS:7440-36-0,Metallic antimony,metallic antimony,name,pubchem_synonym,False
+CAS:7440-36-0,Prepared metallic antimony,prepared metallic antimony,name,pubchem_synonym,False
+CAS:7440-36-0,Regulus of antimony,regulus of antimony,name,pubchem_synonym,False
+CAS:7440-36-0,antimony,antimony,name,seed,False
+CAS:7440-36-0,antimony atom,antimony atom,name,pubchem_synonym,False
+CAS:7440-36-0,antimony(3+) ion,antimony 3 ion,name,pubchem_synonym,False
+CAS:7440-36-0,Sb,sb,symbol,seed,False
+CAS:7440-38-2,Arsenic (atomic),arsenic atomic,name,pubchem_synonym,False
+CAS:7440-38-2,Arsenic (element),arsenic element,name,pubchem_synonym,False
+CAS:7440-38-2,Arsenic 75,arsenic 75,name,pubchem_synonym,False
+CAS:7440-38-2,Arsenic Black,arsenic black,name,pubchem_synonym,False
+CAS:7440-38-2,Arsenic ion,arsenic ion,name,pubchem_synonym,False
+CAS:7440-38-2,"Arsenic, elemental",arsenic elemental,name,pubchem_synonym,False
+CAS:7440-38-2,"Arsenic, lump",arsenic lump,name,pubchem_synonym,False
+CAS:7440-38-2,Arsenic-75 isotope,arsenic 75 isotope,name,pubchem_synonym,False
+CAS:7440-38-2,Atomic Arsenic,atomic arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Colloidal arsenic,colloidal arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Dietary Arsenic,dietary arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Element Arsenic,element arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Gray arsenic,gray arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Grey arsenic,grey arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,Metallic arsenic,metallic arsenic,name,pubchem_synonym,False
+CAS:7440-38-2,arsenic,arsenic,name,seed,False
+CAS:7440-38-2,arsenic atom,arsenic atom,name,pubchem_synonym,False
+CAS:7440-38-2,arsenic(III) cation,arsenic iii cation,name,pubchem_synonym,False
+CAS:7440-38-2,As,as,symbol,seed,False
+CAS:7440-39-3,Atomic Barium,atomic barium,name,pubchem_synonym,False
+CAS:7440-39-3,Barium (atomic),barium atomic,name,pubchem_synonym,False
+CAS:7440-39-3,Barium (element),barium element,name,pubchem_synonym,False
+CAS:7440-39-3,Barium crystalline dendritic solid,barium crystalline dendritic solid,name,pubchem_synonym,False
+CAS:7440-39-3,Barium metal,barium metal,name,pubchem_synonym,False
+CAS:7440-39-3,Barium metal rods,barium metal rods,name,pubchem_synonym,False
+CAS:7440-39-3,Barium pieces,barium pieces,name,pubchem_synonym,False
+CAS:7440-39-3,"Barium pieces (dendritic), 3N",barium pieces dendritic 3n,name,pubchem_synonym,False
+CAS:7440-39-3,Barium rod,barium rod,name,pubchem_synonym,False
+CAS:7440-39-3,"Barium, elemental",barium elemental,name,pubchem_synonym,False
+CAS:7440-39-3,Element Barium,element barium,name,pubchem_synonym,False
+CAS:7440-39-3,barium,barium,name,seed,False
+CAS:7440-39-3,barium atom,barium atom,name,pubchem_synonym,False
+CAS:7440-39-3,barium(0),barium 0,name,pubchem_synonym,False
+CAS:7440-39-3,barium(2+) ion,barium 2 ion,name,pubchem_synonym,False
+CAS:7440-39-3,barium(II) cation,barium ii cation,name,pubchem_synonym,False
+CAS:7440-39-3,Ba,ba,symbol,seed,False
+CAS:7440-41-7,Atomic Beryllium,atomic beryllium,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium (atomic),beryllium atomic,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium (element),beryllium element,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium Compound,beryllium compound,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium atom,beryllium atom,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium dust,beryllium dust,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium foil,beryllium foil,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium metal,beryllium metal,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium metal - flake,beryllium metal flake,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium metallic,beryllium metallic,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium metallicum,beryllium metallicum,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium pieces,beryllium pieces,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium powder,beryllium powder,name,pubchem_synonym,False
+CAS:7440-41-7,Beryllium(2+) ion,beryllium 2 ion,name,pubchem_synonym,False
+CAS:7440-41-7,"Beryllium, elemental",beryllium elemental,name,pubchem_synonym,False
+CAS:7440-41-7,"Beryllium, metal powder",beryllium metal powder,name,pubchem_synonym,False
+CAS:7440-41-7,Element Beryllium,element beryllium,name,pubchem_synonym,False
+CAS:7440-41-7,beryllium,beryllium,name,seed,False
+CAS:7440-41-7,beryllium monohydride,beryllium monohydride,name,pubchem_synonym,False
+CAS:7440-41-7,beryllium(0),beryllium 0,name,pubchem_synonym,False
+CAS:7440-42-8,Atomic Boron,atomic boron,name,pubchem_synonym,False
+CAS:7440-42-8,Boron (element),boron element,name,pubchem_synonym,False
+CAS:7440-42-8,Boron 11,boron 11,name,pubchem_synonym,False
+CAS:7440-42-8,Boron Nanoprisms,boron nanoprisms,name,pubchem_synonym,False
+CAS:7440-42-8,Boron Nanorods,boron nanorods,name,pubchem_synonym,False
+CAS:7440-42-8,Boron Proteinate,boron proteinate,name,pubchem_synonym,False
+CAS:7440-42-8,Boron powder,boron powder,name,pubchem_synonym,False
+CAS:7440-42-8,"Boron, Amorphous",boron amorphous,name,pubchem_synonym,False
+CAS:7440-42-8,"Boron, Amorphous Powder",boron amorphous powder,name,pubchem_synonym,False
+CAS:7440-42-8,"Boron, elemental",boron elemental,name,pubchem_synonym,False
+CAS:7440-42-8,"Boron, metallic",boron metallic,name,pubchem_synonym,False
+CAS:7440-42-8,Dietary Boron,dietary boron,name,pubchem_synonym,False
+CAS:7440-42-8,Element Boron,element boron,name,pubchem_synonym,False
+CAS:7440-42-8,boron,boron,name,seed,False
+CAS:7440-42-8,boron atom,boron atom,name,pubchem_synonym,False
+CAS:7440-42-8,monomer boron,monomer boron,name,pubchem_synonym,False
+CAS:7440-43-9,Atomic Cadmium,atomic cadmium,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium (atomic),cadmium atomic,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium (element),cadmium element,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium Atom,cadmium atom,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium granules,cadmium granules,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium metal,cadmium metal,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium metal-sticks,cadmium metal sticks,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium metallicum,cadmium metallicum,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium metalllicum,cadmium metalllicum,name,pubchem_synonym,False
+CAS:7440-43-9,Cadmium pieces,cadmium pieces,name,pubchem_synonym,False
+CAS:7440-43-9,"Cadmium shot, 3N5",cadmium shot 3n5,name,pubchem_synonym,False
+CAS:7440-43-9,"Cadmium, elemental",cadmium elemental,name,pubchem_synonym,False
+CAS:7440-43-9,"Cadmium, p.a.",cadmium p a,name,pubchem_synonym,False
+CAS:7440-43-9,Colloidal cadmium,colloidal cadmium,name,pubchem_synonym,False
+CAS:7440-43-9,Dietary Cadmium,dietary cadmium,name,pubchem_synonym,False
+CAS:7440-43-9,Element Cadmium,element cadmium,name,pubchem_synonym,False
+CAS:7440-43-9,Elemental cadmium,elemental cadmium,name,pubchem_synonym,False
+CAS:7440-43-9,cadmium,cadmium,name,seed,False
+CAS:7440-43-9,cadmium(II) cation,cadmium ii cation,name,pubchem_synonym,False
+CAS:7440-43-9,Cd,cd,symbol,seed,False
+CAS:7440-47-3,Atomic Chromium,atomic chromium,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium Metallicum,chromium metallicum,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium chips,chromium chips,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium flakes,chromium flakes,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium metal,chromium metal,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium pellets,chromium pellets,name,pubchem_synonym,False
+CAS:7440-47-3,Chromium powder,chromium powder,name,pubchem_synonym,False
+CAS:7440-47-3,"Chromium, elemental",chromium elemental,name,pubchem_synonym,False
+CAS:7440-47-3,Dietary Chromium,dietary chromium,name,pubchem_synonym,False
+CAS:7440-47-3,Element Chromium,element chromium,name,pubchem_synonym,False
+CAS:7440-47-3,Metallic chromium,metallic chromium,name,pubchem_synonym,False
+CAS:7440-47-3,chromide(1-),chromide 1,name,pubchem_synonym,False
+CAS:7440-47-3,chromium,chromium,name,seed,False
+CAS:7440-47-3,chromium anion,chromium anion,name,pubchem_synonym,False
+CAS:7440-47-3,chromium atom,chromium atom,name,pubchem_synonym,False
+CAS:7440-47-3,Cr,cr,symbol,seed,False
+CAS:7440-48-4,Atomic Cobalt,atomic cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt 59,cobalt 59,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt fume,cobalt fume,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt hydride,cobalt hydride,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt metal dust,cobalt metal dust,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt metal fume,cobalt metal fume,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt metal powder,cobalt metal powder,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt moncation,cobalt moncation,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt pieces,cobalt pieces,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt powder,cobalt powder,name,pubchem_synonym,False
+CAS:7440-48-4,Cobalt(2+) ion,cobalt 2 ion,name,pubchem_synonym,False
+CAS:7440-48-4,"Cobalt, elemental",cobalt elemental,name,pubchem_synonym,False
+CAS:7440-48-4,"Cobalt, ion (Co1+)",cobalt ion co1,name,pubchem_synonym,False
+CAS:7440-48-4,Dietary Cobalt,dietary cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,Element Cobalt,element cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,Super cobalt,super cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,cobalt,cobalt,name,seed,False
+CAS:7440-48-4,cobalt atom,cobalt atom,name,pubchem_synonym,False
+CAS:7440-48-4,cobalt metal,cobalt metal,name,pubchem_synonym,False
+CAS:7440-48-4,cobalt(1+),cobalt 1,name,pubchem_synonym,False
+CAS:7440-48-4,hydrido cobalt,hydrido cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,metallic cobalt,metallic cobalt,name,pubchem_synonym,False
+CAS:7440-48-4,Co,co,symbol,seed,False
+CAS:7440-50-8,Allbri Natural Copper,allbri natural copper,name,pubchem_synonym,False
+CAS:7440-50-8,Arwood copper,arwood copper,name,pubchem_synonym,False
+CAS:7440-50-8,Copper 63,copper 63,name,pubchem_synonym,False
+CAS:7440-50-8,Copper Footbath,copper footbath,name,pubchem_synonym,False
+CAS:7440-50-8,Copper M 1,copper m 1,name,pubchem_synonym,False
+CAS:7440-50-8,Copper bronze,copper bronze,name,pubchem_synonym,False
+CAS:7440-50-8,Copper metal dusts,copper metal dusts,name,pubchem_synonym,False
+CAS:7440-50-8,Copper metal fumes,copper metal fumes,name,pubchem_synonym,False
+CAS:7440-50-8,Copper powder,copper powder,name,pubchem_synonym,False
+CAS:7440-50-8,Copper slag-airborne,copper slag airborne,name,pubchem_synonym,False
+CAS:7440-50-8,Copper slag-milled,copper slag milled,name,pubchem_synonym,False
+CAS:7440-50-8,"Copper, elemental",copper elemental,name,pubchem_synonym,False
+CAS:7440-50-8,"Copper, metallic powder",copper metallic powder,name,pubchem_synonym,False
+CAS:7440-50-8,Copper-airborne,copper airborne,name,pubchem_synonym,False
+CAS:7440-50-8,Copper-milled,copper milled,name,pubchem_synonym,False
+CAS:7440-50-8,Dietary Copper,dietary copper,name,pubchem_synonym,False
+CAS:7440-50-8,Kafar copper,kafar copper,name,pubchem_synonym,False
+CAS:7440-50-8,M1 (Copper),m1 copper,name,pubchem_synonym,False
+CAS:7440-50-8,M2 (Copper),m2 copper,name,pubchem_synonym,False
+CAS:7440-50-8,M3 (Copper),m3 copper,name,pubchem_synonym,False
+CAS:7440-50-8,M4 (Copper),m4 copper,name,pubchem_synonym,False
+CAS:7440-50-8,Raney copper,raney copper,name,pubchem_synonym,False
+CAS:7440-50-8,copper,copper,name,seed,False
+CAS:7440-50-8,copper(2+) ion,copper 2 ion,name,pubchem_synonym,False
+CAS:7440-50-8,Cu,cu,symbol,seed,False
+CAS:7440-61-1,Atomic Uranium,atomic uranium,name,pubchem_synonym,False
+CAS:7440-61-1,Element Uranium,element uranium,name,pubchem_synonym,False
+CAS:7440-61-1,URANIUM (VI),uranium vi,name,pubchem_synonym,False
+CAS:7440-61-1,Uranium (atomic),uranium atomic,name,pubchem_synonym,False
+CAS:7440-61-1,Uranium (element),uranium element,name,pubchem_synonym,False
+CAS:7440-61-1,Uranium and compounds,uranium and compounds,name,pubchem_synonym,False
+CAS:7440-61-1,Uranium cation (6+),uranium cation 6,name,pubchem_synonym,False
+CAS:7440-61-1,"Uranium, elemental",uranium elemental,name,pubchem_synonym,False
+CAS:7440-61-1,"Uranium, ion (U6+)",uranium ion u6,name,pubchem_synonym,False
+CAS:7440-61-1,"Uranium, natural",uranium natural,name,pubchem_synonym,False
+CAS:7440-61-1,uranium,uranium,name,seed,False
+CAS:7440-61-1,uranium(0),uranium 0,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(5+),uranium 5,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(5+) ion,uranium 5 ion,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(6+),uranium 6,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(6+) ion,uranium 6 ion,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(V) cation,uranium v cation,name,pubchem_synonym,False
+CAS:7440-61-1,uranium(VI) cation,uranium vi cation,name,pubchem_synonym,False
+CAS:7440-62-2,Atomic Vanadium,atomic vanadium,name,pubchem_synonym,False
+CAS:7440-62-2,Dietary Vanadium,dietary vanadium,name,pubchem_synonym,False
+CAS:7440-62-2,Element Vanadium,element vanadium,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium (fume or dust),vanadium fume or dust,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium 5+,vanadium 5,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium 51,vanadium 51,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium dust,vanadium dust,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium element,vanadium element,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium foil,vanadium foil,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium ion(3+),vanadium ion 3,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium ion(5+),vanadium ion 5,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium metallicum,vanadium metallicum,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium powder,vanadium powder,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium rod,vanadium rod,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium slugs,vanadium slugs,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium(1+),vanadium 1,name,pubchem_synonym,False
+CAS:7440-62-2,"Vanadium(1+), ion",vanadium 1 ion,name,pubchem_synonym,False
+CAS:7440-62-2,Vanadium(3+),vanadium 3,name,pubchem_synonym,False
+CAS:7440-62-2,"Vanadium, elemental",vanadium elemental,name,pubchem_synonym,False
+CAS:7440-62-2,"Vanadium, ion (V5+)",vanadium ion v5,name,pubchem_synonym,False
+CAS:7440-62-2,"Vanadium, ion(V1+)",vanadium ion v1,name,pubchem_synonym,False
+CAS:7440-62-2,vanadium,vanadium,name,seed,False
+CAS:7440-62-2,vanadium atom,vanadium atom,name,pubchem_synonym,False
+CAS:7440-62-2,vanadium cation,vanadium cation,name,pubchem_synonym,False
+CAS:7440-62-2,vanadium(3+) ion,vanadium 3 ion,name,pubchem_synonym,False
+CAS:7440-66-6,Dietary Zinc,dietary zinc,name,pubchem_synonym,False
+CAS:7440-66-6,Granular zinc,granular zinc,name,pubchem_synonym,False
+CAS:7440-66-6,Lead refinery vacuum zinc,lead refinery vacuum zinc,name,pubchem_synonym,False
+CAS:7440-66-6,zinc,zinc,name,seed,False
+CAS:7440-66-6,Zn,zn,symbol,seed,False
+CAS:7553-56-2,Bio Iodine,bio iodine,name,pubchem_synonym,False
+CAS:7553-56-2,Dietary Iodine,dietary iodine,name,pubchem_synonym,False
+CAS:7553-56-2,Diiodine,diiodine,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine Complex,iodine complex,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine Tincture USP,iodine tincture usp,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine colloidal,iodine colloidal,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine crystals,iodine crystals,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine mild,iodine mild,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine strong,iodine strong,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine sublimed,iodine sublimed,name,pubchem_synonym,False
+CAS:7553-56-2,Iodine tincture,iodine tincture,name,pubchem_synonym,False
+CAS:7553-56-2,Molecular iodine,molecular iodine,name,pubchem_synonym,False
+CAS:7553-56-2,Tincture iodine,tincture iodine,name,pubchem_synonym,False
+CAS:7553-56-2,iodine,iodine,name,seed,False
+CAS:76-44-8,"1(3a),4,5,6,7,8,8-Heptachloro-3a(1),4,7,7a-tetrahydro-4,7-methanoindene",1 3a 4 5 6 7 8 8 heptachloro 3a 1 4 7 7a tetrahydro 4 7 methanoindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,10,10-Heptachloro-4,7,8,9-tetrahydro-4,7-endomethyleneindene",1 4 5 6 7 10 10 heptachloro 4 7 8 9 tetrahydro 4 7 endomethyleneindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,10,10-Heptachloro-4,7,8,9-tetrahydro-4,7-methyleneindene",1 4 5 6 7 10 10 heptachloro 4 7 8 9 tetrahydro 4 7 methyleneindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachlor-3a,4,7,7,7a-tetrahydro-4,7-endo-methano-inden",1 4 5 6 7 8 8 heptachlor 3a 4 7 7 7a tetrahydro 4 7 endo methano inden,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-endomethanoindene",1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro 4 7 endomethanoindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methano-1H-indene",1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro 4 7 methano 1h indene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methanoindene",1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro 4 7 methanoindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methanol-1H-indene",1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro 4 7 methanol 1h indene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-Heptachlorotetrahydro-4,7-methanoindene",1 4 5 6 7 8 8 heptachlorotetrahydro 4 7 methanoindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-1H-4,7-methanoindene",1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro 1h 4 7 methanoindene,name,pubchem_synonym,False
+CAS:76-44-8,"1,4,5,6,7,8,8a-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methanoindane",1 4 5 6 7 8 8a heptachloro 3a 4 7 7a tetrahydro 4 7 methanoindane,name,pubchem_synonym,False
+CAS:76-44-8,"1,5,7,8,9,10,10-Heptachlorotricyclo(5.2.1.0(2,6))deca-3,8-diene",1 5 7 8 9 10 10 heptachlorotricyclo 5 2 1 0 2 6 deca 3 8 diene,name,pubchem_synonym,False
+CAS:76-44-8,"1,5,7,8,9,10,10-heptachlorotricyclo(5.2.1.02,6)deca-3,8-diene",1 5 7 8 9 10 10 heptachlorotricyclo 5 2 1 02 6 deca 3 8 diene,name,pubchem_synonym,False
+CAS:76-44-8,"3,4,5,6,7,8,8a-Heptachlorodicyclopentadiene",3 4 5 6 7 8 8a heptachlorodicyclopentadiene,name,pubchem_synonym,False
+CAS:76-44-8,3-Chlorochlordene,3 chlorochlordene,name,pubchem_synonym,False
+CAS:76-44-8,"4,7-Methano-1H-indene, 1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-",4 7 methano 1h indene 1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro,name,pubchem_synonym,False
+CAS:76-44-8,"4,7-Methanoindene, 1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-",4 7 methanoindene 1 4 5 6 7 8 8 heptachloro 3a 4 7 7a tetrahydro,name,pubchem_synonym,False
+CAS:76-44-8,"Dicyclopentadiene, 3,4,5,6,7,8,8a-heptachloro-",dicyclopentadiene 3 4 5 6 7 8 8a heptachloro,name,pubchem_synonym,False
+CAS:76-44-8,"Heptachlorotetrahydro-4,7-methanoindene",heptachlorotetrahydro 4 7 methanoindene,name,pubchem_synonym,False
+CAS:76-44-8,Velsicol heptachlor,velsicol heptachlor,name,pubchem_synonym,False
+CAS:76-44-8,"alpha-Dicyclopentadiene, 3,4,5,6,7,8,8A-heptachloro-",alpha dicyclopentadiene 3 4 5 6 7 8 8a heptachloro,name,pubchem_synonym,False
+CAS:76-44-8,heptachlor,heptachlor,name,seed,False
+CAS:7631-86-9,E551,e551,abbrev,seed,False
+CAS:7631-86-9,SiO2,sio2,abbrev,seed,False
+CAS:7631-86-9,Silicon dioxide (amorphous),silicon dioxide amorphous,name,pubchem_synonym,False
+CAS:7631-86-9,"Silicon dioxide, fumed",silicon dioxide fumed,name,pubchem_synonym,False
+CAS:7631-86-9,Silicone dioxide,silicone dioxide,name,pubchem_synonym,False
+CAS:7631-86-9,White carbon,white carbon,name,pubchem_synonym,False
+CAS:7631-86-9,silicon dioxide,silicon dioxide,name,seed,False
+CAS:7782-49-2,Atomic Selenium,atomic selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Bestmade Natural Products Selenium,bestmade natural products selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Colloidal selenium,colloidal selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Dietary Selenium,dietary selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Element Selenium,element selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Elemental selenium,elemental selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Gray selenium,gray selenium,name,pubchem_synonym,False
+CAS:7782-49-2,Selenide(2-),selenide 2,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium 80,selenium 80,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium base,selenium base,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium dust,selenium dust,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium element,selenium element,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium elemental,selenium elemental,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium flake,selenium flake,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium metal,selenium metal,name,pubchem_synonym,False
+CAS:7782-49-2,Selenium metallicum,selenium metallicum,name,pubchem_synonym,False
+CAS:7782-49-2,"Selenium, colloidal",selenium colloidal,name,pubchem_synonym,False
+CAS:7782-49-2,"Selenium, metallic",selenium metallic,name,pubchem_synonym,False
+CAS:7782-49-2,selenium,selenium,name,seed,False
+CAS:7782-49-2,Se,se,symbol,seed,False
+CAS:78111-17-8,OA,oa,abbrev_strict,seed,False
+CAS:78111-17-8,"9,10-Deepithio-9,10-didehydroacanthifolicin",9 10 deepithio 9 10 didehydroacanthifolicin,name,pubchem_synonym,False
+CAS:78111-17-8,"Acanthifolicin, 9,10-deepithio-9,10-didehydro-",acanthifolicin 9 10 deepithio 9 10 didehydro,name,pubchem_synonym,False
+CAS:78111-17-8,okadaic acid,okadaic acid,name,seed,False
+CAS:79-06-1,AA,aa,abbrev_strict,seed,False
+CAS:79-06-1,2-Propeneamide,2 propeneamide,name,pubchem_synonym,False
+CAS:79-06-1,2-propenamide,2 propenamide,name,seed,False
+CAS:79-06-1,"ACRYLAMIDE, ULTRA PURE",acrylamide ultra pure,name,pubchem_synonym,False
+CAS:79-06-1,Acrylamide Monome,acrylamide monome,name,pubchem_synonym,False
+CAS:79-06-1,Acrylamide Monomer,acrylamide monomer,name,pubchem_synonym,False
+CAS:79-06-1,Acrylic acid amide,acrylic acid amide,name,pubchem_synonym,False
+CAS:79-06-1,Amide propenoic acid,amide propenoic acid,name,pubchem_synonym,False
+CAS:79-06-1,Ethylene Carboxamide,ethylene carboxamide,name,pubchem_synonym,False
+CAS:79-06-1,Ethylenecarboxamide,ethylenecarboxamide,name,pubchem_synonym,False
+CAS:79-06-1,Propenoic acid amide,propenoic acid amide,name,pubchem_synonym,False
+CAS:79-06-1,acrylamide,acrylamide,name,seed,False
+CAS:79-06-1,prop-2-enamide,prop 2 enamide,name,pubchem_synonym,False
+CAS:80-05-7,BPA,bpa,abbrev_strict,seed,False
+CAS:80-05-7,"2,2-(4,4'-Dihydroxydiphenyl)propane",2 2 4 4 dihydroxydiphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Bis(4'-hydroxyphenyl)propane",2 2 bis 4 hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Bis(hydroxyphenyl)propane",2 2 bis hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Bis(p-hydroxyphenyl)propane",2 2 bis p hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Bis-4'-hydroxyfenylpropan",2 2 bis 4 hydroxyfenylpropan,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Di(4-hydroxyphenyl)propane",2 2 di 4 hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,"2,2-Di(4-phenylol)propane",2 2 di 4 phenylol propane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4' Isopropylidinediphenol",4 4 isopropylidinediphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-(1-Methylethylidene)bisphenol",4 4 1 methylethylidene bisphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-(propane-2,2-diyl)diphenol",4 4 propane 2 2 diyl diphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Bisphenol A",4 4 bisphenol a,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dihydroxdiphenylpropane",4 4 dihydroxdiphenylpropane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dihydroxy-2,2-diphenylpropane",4 4 dihydroxy 2 2 diphenylpropane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dihydroxydiphenyl-2,2-propane",4 4 dihydroxydiphenyl 2 2 propane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dihydroxydiphenyldimethylmethane",4 4 dihydroxydiphenyldimethylmethane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dihydroxydiphenylpropane",4 4 dihydroxydiphenylpropane,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Dimethylmethylenediphenol",4 4 dimethylmethylenediphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Isopropylidene diphenol",4 4 isopropylidene diphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Isopropylidenebis[phenol]",4 4 isopropylidenebis phenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Isopropylidenebisphenol",4 4 isopropylidenebisphenol,name,pubchem_synonym,False
+CAS:80-05-7,"4,4'-Isopropylidenediphenol",4 4 isopropylidenediphenol,name,pubchem_synonym,False
+CAS:80-05-7,4-[2-(4-hydroxyphenyl)propan-2-yl]phenol,4 2 4 hydroxyphenyl propan 2 yl phenol,name,pubchem_synonym,False
+CAS:80-05-7,Biphenol A,biphenol a,name,pubchem_synonym,False
+CAS:80-05-7,Bis(4-hydroxyphenyl) dimethylmethane,bis 4 hydroxyphenyl dimethylmethane,name,pubchem_synonym,False
+CAS:80-05-7,Bis(4-hydroxyphenyl)propane,bis 4 hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,Bis(p-hydroxyphenyl)propane,bis p hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,Bisphenol,bisphenol,name,pubchem_synonym,False
+CAS:80-05-7,Dimethyl bis(p-hydroxyphenyl)methane,dimethyl bis p hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:80-05-7,Dimethylbis(p-hydroxyphenyl)methane,dimethylbis p hydroxyphenyl methane,name,pubchem_synonym,False
+CAS:80-05-7,"Dimethylmethylene-p,p'-diphenol",dimethylmethylene p p diphenol,name,pubchem_synonym,False
+CAS:80-05-7,Isopropylidenebis(4-hydroxybenzene),isopropylidenebis 4 hydroxybenzene,name,pubchem_synonym,False
+CAS:80-05-7,"Phenol, 4,4'-(1-methylethylidene)bis-",phenol 4 4 1 methylethylidene bis,name,pubchem_synonym,False
+CAS:80-05-7,"Phenol, 4,4'-dimethylmethylenedi-",phenol 4 4 dimethylmethylenedi,name,pubchem_synonym,False
+CAS:80-05-7,"Phenol, 4,4'-isopropylidenedi-",phenol 4 4 isopropylidenedi,name,pubchem_synonym,False
+CAS:80-05-7,"Propane, 2,2-bis(p-hydroxyphenyl)-",propane 2 2 bis p hydroxyphenyl,name,pubchem_synonym,False
+CAS:80-05-7,Ucar bisphenol A,ucar bisphenol a,name,pubchem_synonym,False
+CAS:80-05-7,Ucar bisphenol HP,ucar bisphenol hp,name,pubchem_synonym,False
+CAS:80-05-7,"beta,beta'-Bis(p-hydroxyphenyl)propane",beta beta bis p hydroxyphenyl propane,name,pubchem_synonym,False
+CAS:80-05-7,beta-di-p-hydroxyphenylpropane,beta di p hydroxyphenylpropane,name,pubchem_synonym,False
+CAS:80-05-7,bisphenol a,bisphenol a,name,seed,False
+CAS:80-05-7,"p,p'-Bisphenol A",p p bisphenol a,name,pubchem_synonym,False
+CAS:80-05-7,"p,p'-Dihydroxydiphenyldimethylmethane",p p dihydroxydiphenyldimethylmethane,name,pubchem_synonym,False
+CAS:80-05-7,"p,p'-Dihydroxydiphenylpropane",p p dihydroxydiphenylpropane,name,pubchem_synonym,False
+CAS:80-05-7,"p,p'-Isopropylidenebisphenol",p p isopropylidenebisphenol,name,pubchem_synonym,False
+CAS:80-05-7,"p,p'-Isopropylidenediphenol",p p isopropylidenediphenol,name,pubchem_synonym,False
+CAS:80-09-1,BPS,bps,abbrev_strict,seed,False
+CAS:80-09-1,"1,1'-Sulfonylbis(4-hydroxybenzene)",1 1 sulfonylbis 4 hydroxybenzene,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Bisphenol S",4 4 bisphenol s,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Dihydroxydiphenyl sulfone",4 4 dihydroxydiphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Dihydroxydiphenyl sulphone",4 4 dihydroxydiphenyl sulphone,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Sulfonylbisphenol",4 4 sulfonylbisphenol,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Sulfonyldiphenol",4 4 sulfonyldiphenol,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Sulfonyldiphenol (4,4'-Dihydroxydiphenylsulfone)",4 4 sulfonyldiphenol 4 4 dihydroxydiphenylsulfone,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-Sulphonyldiphenol",4 4 sulphonyldiphenol,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-dihydroxy diphenyl sulfone",4 4 dihydroxy diphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,"4,4'-dihydroxydiphenylsulfone",4 4 dihydroxydiphenylsulfone,name,pubchem_synonym,False
+CAS:80-09-1,4-(4-hydroxybenzenesulfonyl)phenol,4 4 hydroxybenzenesulfonyl phenol,name,pubchem_synonym,False
+CAS:80-09-1,4-(4-hydroxyphenyl)sulfonylphenol,4 4 hydroxyphenyl sulfonylphenol,name,pubchem_synonym,False
+CAS:80-09-1,4-(4-hydroxyphenylsulfonyl)phenol,4 4 hydroxyphenylsulfonyl phenol,name,pubchem_synonym,False
+CAS:80-09-1,4-Hydroxyphenyl sulfone,4 hydroxyphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,4-[(4-hydroxyphenyl)sulfonyl]phenol,4 4 hydroxyphenyl sulfonyl phenol,name,pubchem_synonym,False
+CAS:80-09-1,Bis(4-hydroxyphenyl) sulfone,bis 4 hydroxyphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,Bis(p-hydroxyphenyl) sulfone,bis p hydroxyphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,"P,P'-Dihydroxydiphenyl sulfone",p p dihydroxydiphenyl sulfone,name,pubchem_synonym,False
+CAS:80-09-1,"PHENOL, 4,4'-SULFONYLDI-",phenol 4 4 sulfonyldi,name,pubchem_synonym,False
+CAS:80-09-1,"Phenol, 4,4'-sulfonylbis-",phenol 4 4 sulfonylbis,name,pubchem_synonym,False
+CAS:80-09-1,"Phenol,4'-sulfonylbis-",phenol 4 sulfonylbis,name,pubchem_synonym,False
+CAS:80-09-1,Sulphonylbisphenol,sulphonylbisphenol,name,pubchem_synonym,False
+CAS:80-09-1,bisphenol s,bisphenol s,name,seed,False
+CAS:8001-35-2,"1,2,3,4,7,7-hexachloro-6,6-bis(chloromethyl)-5-methylidenebicyclo(2.2.1)heptane",1 2 3 4 7 7 hexachloro 6 6 bis chloromethyl 5 methylidenebicyclo 2 2 1 heptane,name,pubchem_synonym,False
+CAS:8001-35-2,Agsco toxaphene,agsco toxaphene,name,pubchem_synonym,False
+CAS:8001-35-2,"Camphene, octachloro-",camphene octachloro,name,pubchem_synonym,False
+CAS:8001-35-2,Phenacide,phenacide,name,pubchem_synonym,False
+CAS:8001-35-2,Polychlorcamphene,polychlorcamphene,name,pubchem_synonym,False
+CAS:8001-35-2,Toxaphene 8 EC,toxaphene 8 ec,name,pubchem_synonym,False
+CAS:8001-35-2,Toxaphene 90-10,toxaphene 90 10,name,pubchem_synonym,False
+CAS:8001-35-2,Toxaphene E-8,toxaphene e 8,name,pubchem_synonym,False
+CAS:8001-35-2,Toxyphen,toxyphen,name,pubchem_synonym,False
+CAS:8001-35-2,toxaphene,toxaphene,name,seed,False
+CAS:8018-01-7,"((1,2-Ethanediylbis(carbamodithioato))(2-)) manganese zinc salt",1 2 ethanediylbis carbamodithioato 2 manganese zinc salt,name,pubchem_synonym,False
+CAS:8018-01-7,Manganese-zinc ethylenebis(dithiocarbamate),manganese zinc ethylenebis dithiocarbamate,name,pubchem_synonym,False
+CAS:8018-01-7,ethylenebisdithiocarbamate manganese-zinc,ethylenebisdithiocarbamate manganese zinc,name,pubchem_synonym,False
+CAS:8018-01-7,mancozeb,mancozeb,name,seed,False
+CAS:84-74-2,DnBP,dnbp,abbrev,seed,False
+CAS:84-74-2,DBP,dbp,abbrev_strict,seed,False
+CAS:84-74-2,"1,2-Benzenedicarboxylic acid dibutyl ester",1 2 benzenedicarboxylic acid dibutyl ester,name,pubchem_synonym,False
+CAS:84-74-2,"1,2-dibutyl benzene-1,2-dicarboxylate",1 2 dibutyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:84-74-2,Benzene-o-dicarboxylic acid di-n-butyl ester,benzene o dicarboxylic acid di n butyl ester,name,pubchem_synonym,False
+CAS:84-74-2,Bis-N-butyl phthalate,bis n butyl phthalate,name,pubchem_synonym,False
+CAS:84-74-2,Butyl phthalate,butyl phthalate,name,pubchem_synonym,False
+CAS:84-74-2,"Di(n-butyl) 1,2-benzenedicarboxylate",di n butyl 1 2 benzenedicarboxylate,name,pubchem_synonym,False
+CAS:84-74-2,Di-n-butylester kyseliny ftalove,di n butylester kyseliny ftalove,name,pubchem_synonym,False
+CAS:84-74-2,"Dibutyl 1,2-benzene-dicarboxylate",dibutyl 1 2 benzene dicarboxylate,name,pubchem_synonym,False
+CAS:84-74-2,"Dibutyl 1,2-benzenedicarboxylate",dibutyl 1 2 benzenedicarboxylate,name,pubchem_synonym,False
+CAS:84-74-2,Dibutyl o-phthalate,dibutyl o phthalate,name,pubchem_synonym,False
+CAS:84-74-2,N-Butylphthalate,n butylphthalate,name,pubchem_synonym,False
+CAS:84-74-2,"Phthalate, Butyl",phthalate butyl,name,pubchem_synonym,False
+CAS:84-74-2,"Phthalate, Dibutyl",phthalate dibutyl,name,pubchem_synonym,False
+CAS:84-74-2,"Phthalate, di-n-butyl",phthalate di n butyl,name,pubchem_synonym,False
+CAS:84-74-2,Phthalic acid di-n-butyl ester,phthalic acid di n butyl ester,name,pubchem_synonym,False
+CAS:84-74-2,"Phthalic acid, dibutyl ester",phthalic acid dibutyl ester,name,pubchem_synonym,False
+CAS:84-74-2,di-n-butyl phthalate,di n butyl phthalate,name,seed,False
+CAS:84-74-2,"dibutyl benzene-1,2-dicarboxylate",dibutyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:84-74-2,dibutyl phthalate,dibutyl phthalate,name,seed,False
+CAS:84-74-2,n-Butyl phthalate,n butyl phthalate,name,pubchem_synonym,False
+CAS:84-74-2,"o-Benzenedicarboxylic acid, dibutyl ester",o benzenedicarboxylic acid dibutyl ester,name,pubchem_synonym,False
+CAS:85-68-7,BBzP,bbzp,abbrev,seed,False
+CAS:85-68-7,BBP,bbp,abbrev_strict,seed,False
+CAS:85-68-7,"1, butyl phenylmethyl ester",1 butyl phenylmethyl ester,name,pubchem_synonym,False
+CAS:85-68-7,"1,2-Benzenedicarboxylic acid, 1-butyl 2-(phenylmethyl) ester",1 2 benzenedicarboxylic acid 1 butyl 2 phenylmethyl ester,name,pubchem_synonym,False
+CAS:85-68-7,"1,2-Benzenedicarboxylic acid, butyl phenylmethyl ester",1 2 benzenedicarboxylic acid butyl phenylmethyl ester,name,pubchem_synonym,False
+CAS:85-68-7,"1-benzyl 2-butyl benzene-1,2-dicarboxylate",1 benzyl 2 butyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:85-68-7,"2-O-benzyl 1-O-butyl benzene-1,2-dicarboxylate",2 o benzyl 1 o butyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:85-68-7,"Benzyl Butyl Benzene-1,2-Dicarboxylate",benzyl butyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:85-68-7,Benzyl butylphthalate,benzyl butylphthalate,name,pubchem_synonym,False
+CAS:85-68-7,Benzyl n-butyl phthalate,benzyl n butyl phthalate,name,pubchem_synonym,False
+CAS:85-68-7,Benzyl-butylester kyseliny ftalove,benzyl butylester kyseliny ftalove,name,pubchem_synonym,False
+CAS:85-68-7,Benzyl-butylester kyseliny ftalove [Czech],benzyl butylester kyseliny ftalove czech,name,pubchem_synonym,False
+CAS:85-68-7,"Butyl phenylmethyl 1,2-benzenedicarboxylate",butyl phenylmethyl 1 2 benzenedicarboxylate,name,pubchem_synonym,False
+CAS:85-68-7,Butylbenzyl phthalate,butylbenzyl phthalate,name,pubchem_synonym,False
+CAS:85-68-7,Butylbenzylphthalate,butylbenzylphthalate,name,pubchem_synonym,False
+CAS:85-68-7,"O2-benzyl O1-butyl benzene-1,2-dicarboxylate",o2 benzyl o1 butyl benzene 1 2 dicarboxylate,name,pubchem_synonym,False
+CAS:85-68-7,Phthalic Acid Benzyl Butyl Ester,phthalic acid benzyl butyl ester,name,pubchem_synonym,False
+CAS:85-68-7,"Phthalic acid, benzylbutyl ester",phthalic acid benzylbutyl ester,name,pubchem_synonym,False
+CAS:85-68-7,benzyl butyl phthalate,benzyl butyl phthalate,name,seed,False
+CAS:85-68-7,benzylbutylphthalate,benzylbutylphthalate,name,pubchem_synonym,False
+CAS:85-68-7,butyl benzyl phthalate,butyl benzyl phthalate,name,seed,False
+CAS:85-68-7,n-Butyl benzyl phthalate,n butyl benzyl phthalate,name,pubchem_synonym,False
+CAS:85-68-7,phenylmethyl 2-(butoxycarbonyl)benzoate,phenylmethyl 2 butoxycarbonyl benzoate,name,pubchem_synonym,False
+CAS:91-20-3,Naphthalene (molten),naphthalene molten,name,pubchem_synonym,False
+CAS:91-20-3,Naphthalene - Melting point,naphthalene melting point,name,pubchem_synonym,False
+CAS:91-20-3,Naphthalene [BSI:ISO],naphthalene bsi iso,name,pubchem_synonym,False
+CAS:91-20-3,"Naphthalene, pure",naphthalene pure,name,pubchem_synonym,False
+CAS:91-20-3,"Naphthalene-1,2,3,4-13C4",naphthalene 1 2 3 4 13c4,name,pubchem_synonym,False
+CAS:91-20-3,Naphthaline,naphthaline,name,pubchem_synonym,False
+CAS:91-20-3,naphthalene,naphthalene,name,seed,False
+CAS:91-64-5,"1,2-Benzopyrone",1 2 benzopyrone,name,pubchem_synonym,False
+CAS:91-64-5,"2-Oxo-1,2-benzopyran",2 oxo 1 2 benzopyran,name,pubchem_synonym,False
+CAS:91-64-5,"2-Propenoic acid, 3-(2-hydroxyphenyl)-, delta-lactone",2 propenoic acid 3 2 hydroxyphenyl delta lactone,name,pubchem_synonym,False
+CAS:91-64-5,2-oxo-2H-1-benzopyran,2 oxo 2h 1 benzopyran,name,pubchem_synonym,False
+CAS:91-64-5,"2H-1-Benzopyran, 2-oxo-",2h 1 benzopyran 2 oxo,name,pubchem_synonym,False
+CAS:91-64-5,2H-1-Benzopyran-2-one,2h 1 benzopyran 2 one,name,pubchem_synonym,False
+CAS:91-64-5,2H-Benzo(b)pyran-2-one,2h benzo b pyran 2 one,name,pubchem_synonym,False
+CAS:91-64-5,2H-Chromen-2-one,2h chromen 2 one,name,pubchem_synonym,False
+CAS:91-64-5,3-(2-Hydroxyphenyl)-2-propenoic delta-lactone,3 2 hydroxyphenyl 2 propenoic delta lactone,name,pubchem_synonym,False
+CAS:91-64-5,"5,6-Benzo-2-pyrone",5 6 benzo 2 pyrone,name,pubchem_synonym,False
+CAS:91-64-5,"5,6-Benzo-alpha-pyrone",5 6 benzo alpha pyrone,name,pubchem_synonym,False
+CAS:91-64-5,Benzo-.alpha.-pyrone,benzo alpha pyrone,name,pubchem_synonym,False
+CAS:91-64-5,Benzo-a-pyrone,benzo a pyrone,name,pubchem_synonym,False
+CAS:91-64-5,"Cinnamic acid, o-hydroxy-, delta-lactone",cinnamic acid o hydroxy delta lactone,name,pubchem_synonym,False
+CAS:91-64-5,Coumarin (prohibited),coumarin prohibited,name,pubchem_synonym,False
+CAS:91-64-5,Coumarin Phenolic,coumarin phenolic,name,pubchem_synonym,False
+CAS:91-64-5,benzopyranone,benzopyranone,name,pubchem_synonym,False
+CAS:91-64-5,chromen-2-one,chromen 2 one,name,pubchem_synonym,False
+CAS:91-64-5,chromenone,chromenone,name,pubchem_synonym,False
+CAS:91-64-5,cis-o-Coumaric acid anhydride,cis o coumaric acid anhydride,name,pubchem_synonym,False
+CAS:91-64-5,cis-o-Coumarinic acid lactone,cis o coumarinic acid lactone,name,pubchem_synonym,False
+CAS:91-64-5,coumarin,coumarin,name,seed,False
+CAS:91-64-5,o-Coumaric acid lactone,o coumaric acid lactone,name,pubchem_synonym,False
+CAS:91-64-5,o-Hydroxycinnamic acid lactone,o hydroxycinnamic acid lactone,name,pubchem_synonym,False
+CAS:91-64-5,o-Hydroxycinnamic lactone,o hydroxycinnamic lactone,name,pubchem_synonym,False
+CAS:91-64-5,o-Hydroxyzimtsaure-lacton,o hydroxyzimtsaure lacton,name,pubchem_synonym,False
+CAS:91-64-5,o-Hydroxyzimtsaure-lacton [German],o hydroxyzimtsaure lacton german,name,pubchem_synonym,False
+CAS:91-64-5,o-hydroxycinnamic acid delta-lactone,o hydroxycinnamic acid delta lactone,name,pubchem_synonym,False
+CAS:94-74-6,MCPA,mcpa,abbrev,seed,False
+CAS:94-74-6,((4-Chloro-o-tolyl)oxy)acetic acid,4 chloro o tolyl oxy acetic acid,name,pubchem_synonym,False
+CAS:94-74-6,(4-Chloro-2-methylphenoxy)acetic acid,4 chloro 2 methylphenoxy acetic acid,name,pubchem_synonym,False
+CAS:94-74-6,(4-Chloro-o-toloxy)acetic acid,4 chloro o toloxy acetic acid,name,pubchem_synonym,False
+CAS:94-74-6,2-Methyl-4-chlorphenoxyessigsaeure,2 methyl 4 chlorphenoxyessigsaeure,name,pubchem_synonym,False
+CAS:94-74-6,2-methyl-4-chlorophenoxyacetic acid,2 methyl 4 chlorophenoxyacetic acid,name,seed,False
+CAS:94-74-6,Phenoxylene 50,phenoxylene 50,name,pubchem_synonym,False
+CAS:94-74-6,Phenoxylene plus,phenoxylene plus,name,pubchem_synonym,False
+CAS:94-74-6,Phenoxylene super,phenoxylene super,name,pubchem_synonym,False
+CAS:94-74-6,Weedone mcpa ester,weedone mcpa ester,name,pubchem_synonym,False
+CAS:94-75-7,"2,4-D",2 4 d,abbrev,seed,False
+CAS:94-75-7,"(2,4-Dichlorophenoxy)acetic acid",2 4 dichlorophenoxy acetic acid,name,pubchem_synonym,False
+CAS:94-75-7,"2,4-dichlorophenoxyacetic acid",2 4 dichlorophenoxyacetic acid,name,seed,False
+CAS:94-75-7,"2-(2,4-dichlorophenoxy)acetic acid",2 2 4 dichlorophenoxy acetic acid,name,pubchem_synonym,False
+CAS:94-75-7,"Acetic acid, (2,4-dichlorophenoxy)-",acetic acid 2 4 dichlorophenoxy,name,pubchem_synonym,False
+CAS:94-75-7,Chloroxone,chloroxone,name,pubchem_synonym,False
+CAS:96-24-2,3-MCPD,3 mcpd,abbrev,seed,False
+CAS:96-24-2,"(+-)-2,3-Dihydroxychloropropane",2 3 dihydroxychloropropane,name,pubchem_synonym,False
+CAS:96-24-2,"(RS)-3-chloro-1,2-propanediol",rs 3 chloro 1 2 propanediol,name,pubchem_synonym,False
+CAS:96-24-2,"1,2-Dihydroxy-3-chloropropane",1 2 dihydroxy 3 chloropropane,name,pubchem_synonym,False
+CAS:96-24-2,"1,2-Propanediol, 3-chloro-",1 2 propanediol 3 chloro,name,pubchem_synonym,False
+CAS:96-24-2,1-Chloro-1-deoxyglycerol,1 chloro 1 deoxyglycerol,name,pubchem_synonym,False
+CAS:96-24-2,"1-Chloro-2,3-dihydroxypropane",1 chloro 2 3 dihydroxypropane,name,pubchem_synonym,False
+CAS:96-24-2,"1-Chloro-2,3-propanediol",1 chloro 2 3 propanediol,name,pubchem_synonym,False
+CAS:96-24-2,"1-Chloropropane-2,3-diol",1 chloropropane 2 3 diol,name,pubchem_synonym,False
+CAS:96-24-2,"2,3-Dihydroxypropyl chloride",2 3 dihydroxypropyl chloride,name,pubchem_synonym,False
+CAS:96-24-2,3 Chloropropanediol,3 chloropropanediol,name,pubchem_synonym,False
+CAS:96-24-2,"3-Chloro-1,2-propylene glycol",3 chloro 1 2 propylene glycol,name,pubchem_synonym,False
+CAS:96-24-2,"3-Chloropropane-1,2-diol",3 chloropropane 1 2 diol,name,pubchem_synonym,False
+CAS:96-24-2,3-Chloropropylene glycol,3 chloropropylene glycol,name,pubchem_synonym,False
+CAS:96-24-2,"3-Monochloro-1,2-propanediol",3 monochloro 1 2 propanediol,name,pubchem_synonym,False
+CAS:96-24-2,"3-chloro-1,2-propanediol",3 chloro 1 2 propanediol,name,seed,False
+CAS:96-24-2,"3-monochloropropane-1,2-diol",3 monochloropropane 1 2 diol,name,seed,False
+CAS:96-24-2,3-monochloropropanediol,3 monochloropropanediol,name,seed,False
+CAS:96-24-2,Chlorodeoxyglycerol,chlorodeoxyglycerol,name,pubchem_synonym,False
+CAS:96-24-2,Chloropropanediol,chloropropanediol,name,pubchem_synonym,False
+CAS:96-24-2,Glycerin alpha-monochlorhydrin,glycerin alpha monochlorhydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glycerin epichlorohydrin,glycerin epichlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glycerol 3-chlorohydrin,glycerol 3 chlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glycerol alpha Monochlorohydrin,glycerol alpha monochlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glycerol alpha-chlorohydrin,glycerol alpha chlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glycerol chlorohydrin,glycerol chlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glyceryl alpha-chlorohydrin,glyceryl alpha chlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,Glyceryl chloride,glyceryl chloride,name,pubchem_synonym,False
+CAS:96-24-2,alpha Chlorhydrin,alpha chlorhydrin,name,pubchem_synonym,False
+CAS:96-24-2,alpha Chlorohydrin,alpha chlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,alpha-Chlorohydrine,alpha chlorohydrine,name,pubchem_synonym,False
+CAS:96-24-2,alpha-Monochlorohydrin,alpha monochlorohydrin,name,pubchem_synonym,False
+CAS:96-24-2,"alpha-Monochlorohydrin, Glycerol",alpha monochlorohydrin glycerol,name,pubchem_synonym,False
+CAS:96-24-2,"beta,beta'-Dihydroxyisopropyl chloride",beta beta dihydroxyisopropyl chloride,name,pubchem_synonym,False
+CAS:96-24-2,dl-alpha-Chlorohydrin,dl alpha chlorohydrin,name,pubchem_synonym,False
+CID:30185,alpha-solanine,alpha solanine,name,seed,False
+CID:30185,solanine,solanine,name,seed,False
+GRP:3-mcpd-esters,3-MCPDE,3 mcpde,abbrev,seed,False
+GRP:3-mcpd-esters,3-MCPDEs,3 mcpdes,abbrev,seed,False
+GRP:3-mcpd-esters,3-mcpd esters,3 mcpd esters,name,seed,False
+GRP:3-mcpd-esters,3-mcpd fatty acid esters,3 mcpd fatty acid esters,name,seed,False
+GRP:advanced-glycation-end-products,AGEs,ages,abbrev_strict,seed,False
+GRP:advanced-glycation-end-products,advanced glycation end products,advanced glycation end products,name,seed,False
+GRP:advanced-glycation-end-products,advanced glycation endproducts,advanced glycation endproducts,name,seed,False
+GRP:aflatoxins,AFT,aft,abbrev_strict,seed,False
+GRP:aflatoxins,AFTs,afts,abbrev_strict,seed,False
+GRP:aflatoxins,AFs,afs,abbrev_strict,seed,False
+GRP:aflatoxins,aflatoxin,aflatoxin,name,seed,False
+GRP:aflatoxins,aflatoxins,aflatoxins,name,seed,False
+GRP:chloropropanols,chloropropanols,chloropropanols,name,seed,False
+GRP:ciguatoxins,CTX,ctx,abbrev_strict,seed,False
+GRP:ciguatoxins,CTXs,ctxs,abbrev_strict,seed,False
+GRP:ciguatoxins,ciguatoxin,ciguatoxin,name,seed,False
+GRP:ciguatoxins,ciguatoxins,ciguatoxins,name,seed,False
+GRP:cyanogenic-glycosides,cyanogenic glucosides,cyanogenic glucosides,name,seed,False
+GRP:cyanogenic-glycosides,cyanogenic glycosides,cyanogenic glycosides,name,seed,False
+GRP:dioxins,PCDD/F,pcdd f,abbrev,seed,False
+GRP:dioxins,PCDD/Fs,pcdd fs,abbrev,seed,False
+GRP:dioxins,PCDDs,pcdds,abbrev,seed,False
+GRP:dioxins,dioxin,dioxin,name,seed,False
+GRP:dioxins,dioxin-like compounds,dioxin like compounds,name,seed,False
+GRP:dioxins,dioxins,dioxins,name,seed,False
+GRP:dioxins,polychlorinated dibenzo-p-dioxins,polychlorinated dibenzo p dioxins,name,seed,False
+GRP:dithiocarbamates,DTCs,dtcs,abbrev_strict,seed,False
+GRP:dithiocarbamates,dithiocarbamate,dithiocarbamate,name,seed,False
+GRP:dithiocarbamates,dithiocarbamates,dithiocarbamates,name,seed,False
+GRP:ergot-alkaloids,EAs,eas,abbrev_strict,seed,False
+GRP:ergot-alkaloids,ergot alkaloids,ergot alkaloids,name,seed,False
+GRP:fumonisins,FBs,fbs,abbrev_strict,seed,False
+GRP:fumonisins,FUM,fum,abbrev_strict,seed,False
+GRP:fumonisins,fumonisin,fumonisin,name,seed,False
+GRP:fumonisins,fumonisins,fumonisins,name,seed,False
+GRP:glycidyl-esters,GEs,ges,abbrev_strict,seed,False
+GRP:glycidyl-esters,glycidyl esters,glycidyl esters,name,seed,False
+GRP:glycidyl-esters,glycidyl fatty acid esters,glycidyl fatty acid esters,name,seed,False
+GRP:glycoalkaloids,GAs,gas,abbrev_strict,seed,False
+GRP:glycoalkaloids,glycoalkaloid,glycoalkaloid,name,seed,False
+GRP:glycoalkaloids,glycoalkaloids,glycoalkaloids,name,seed,False
+GRP:heterocyclic-aromatic-amines,HAAs,haas,abbrev_strict,seed,False
+GRP:heterocyclic-aromatic-amines,HCAs,hcas,abbrev_strict,seed,False
+GRP:heterocyclic-aromatic-amines,heterocyclic amines,heterocyclic amines,name,seed,False
+GRP:heterocyclic-aromatic-amines,heterocyclic aromatic amines,heterocyclic aromatic amines,name,seed,False
+GRP:hexachlorocyclohexanes,HCH,hch,abbrev_strict,seed,False
+GRP:hexachlorocyclohexanes,HCHs,hchs,abbrev_strict,seed,False
+GRP:hexachlorocyclohexanes,hexachlorocyclohexane,hexachlorocyclohexane,name,seed,False
+GRP:hexachlorocyclohexanes,hexachlorocyclohexanes,hexachlorocyclohexanes,name,seed,False
+GRP:hexavalent-chromium,Cr(VI),cr vi,abbrev,seed,False
+GRP:hexavalent-chromium,CrVI,crvi,abbrev,seed,False
+GRP:hexavalent-chromium,chromium vi,chromium vi,name,seed,False
+GRP:hexavalent-chromium,hexavalent chromium,hexavalent chromium,name,seed,False
+GRP:inorganic-arsenic,iAs,ias,abbrev_strict,seed,False
+GRP:inorganic-arsenic,arsenate,arsenate,name,seed,False
+GRP:inorganic-arsenic,arsenite,arsenite,name,seed,False
+GRP:inorganic-arsenic,inorganic arsenic,inorganic arsenic,name,seed,False
+GRP:marine-biotoxins,marine biotoxins,marine biotoxins,name,seed,False
+GRP:marine-biotoxins,phycotoxins,phycotoxins,name,seed,False
+GRP:marine-biotoxins,shellfish toxins,shellfish toxins,name,seed,False
+GRP:microcystins,MCs,mcs,abbrev_strict,seed,False
+GRP:microcystins,microcystin,microcystin,name,seed,False
+GRP:microcystins,microcystins,microcystins,name,seed,False
+GRP:microplastics,MPs,mps,abbrev_strict,seed,False
+GRP:microplastics,NPs,nps,abbrev_strict,seed,False
+GRP:microplastics,microplastic,microplastic,name,seed,False
+GRP:microplastics,microplastics,microplastics,name,seed,False
+GRP:microplastics,nanoplastic,nanoplastic,name,seed,False
+GRP:microplastics,nanoplastics,nanoplastics,name,seed,False
+GRP:mineral-oil-hydrocarbons,MOAH,moah,abbrev,seed,False
+GRP:mineral-oil-hydrocarbons,MOSH,mosh,abbrev,seed,False
+GRP:mineral-oil-hydrocarbons,MOH,moh,abbrev_strict,seed,False
+GRP:mineral-oil-hydrocarbons,mineral oil aromatic hydrocarbons,mineral oil aromatic hydrocarbons,name,seed,False
+GRP:mineral-oil-hydrocarbons,mineral oil hydrocarbons,mineral oil hydrocarbons,name,seed,False
+GRP:mineral-oil-hydrocarbons,mineral oil saturated hydrocarbons,mineral oil saturated hydrocarbons,name,seed,False
+GRP:nitrosamines,NAs,nas,abbrev_strict,seed,False
+GRP:nitrosamines,n-nitrosamines,n nitrosamines,name,seed,False
+GRP:nitrosamines,nitrosamines,nitrosamines,name,seed,False
+GRP:oxalates,oxalate,oxalate,name,seed,False
+GRP:oxalates,oxalates,oxalates,name,seed,False
+GRP:oxalates,oxalic acid,oxalic acid,name,seed,False
+GRP:pfas,PFAS,pfas,abbrev,seed,False
+GRP:pfas,PFASs,pfass,abbrev,seed,False
+GRP:pfas,per- and polyfluoroalkyl substances,per and polyfluoroalkyl substances,name,seed,False
+GRP:pfas,perfluoroalkyl and polyfluoroalkyl substances,perfluoroalkyl and polyfluoroalkyl substances,name,seed,False
+GRP:pfas,perfluoroalkyl substances,perfluoroalkyl substances,name,seed,False
+GRP:pfas,polyfluoroalkyl substances,polyfluoroalkyl substances,name,seed,False
+GRP:phthalates,PAEs,paes,abbrev_strict,seed,False
+GRP:phthalates,phthalate esters,phthalate esters,name,seed,False
+GRP:phthalates,phthalates,phthalates,name,seed,False
+GRP:phthalates,phthalic acid esters,phthalic acid esters,name,seed,False
+GRP:polybrominated-diphenyl-ethers,PBDE,pbde,abbrev,seed,False
+GRP:polybrominated-diphenyl-ethers,PBDEs,pbdes,abbrev,seed,False
+GRP:polybrominated-diphenyl-ethers,polybrominated diphenyl ether,polybrominated diphenyl ether,name,seed,False
+GRP:polybrominated-diphenyl-ethers,polybrominated diphenyl ethers,polybrominated diphenyl ethers,name,seed,False
+GRP:polychlorinated-biphenyls,PCB,pcb,abbrev_strict,seed,False
+GRP:polychlorinated-biphenyls,PCBs,pcbs,abbrev_strict,seed,False
+GRP:polychlorinated-biphenyls,polychlorinated biphenyl,polychlorinated biphenyl,name,seed,False
+GRP:polychlorinated-biphenyls,polychlorinated biphenyls,polychlorinated biphenyls,name,seed,False
+GRP:polycyclic-aromatic-hydrocarbons,PAH,pah,abbrev_strict,seed,False
+GRP:polycyclic-aromatic-hydrocarbons,PAHs,pahs,abbrev_strict,seed,False
+GRP:polycyclic-aromatic-hydrocarbons,polyaromatic hydrocarbons,polyaromatic hydrocarbons,name,seed,False
+GRP:polycyclic-aromatic-hydrocarbons,polycyclic aromatic hydrocarbon,polycyclic aromatic hydrocarbon,name,seed,False
+GRP:polycyclic-aromatic-hydrocarbons,polycyclic aromatic hydrocarbons,polycyclic aromatic hydrocarbons,name,seed,False
+GRP:primary-aromatic-amines,PAAs,paas,abbrev_strict,seed,False
+GRP:primary-aromatic-amines,primary aromatic amines,primary aromatic amines,name,seed,False
+GRP:pyrrolizidine-alkaloids,PA,pa,abbrev_strict,seed,False
+GRP:pyrrolizidine-alkaloids,PAs,pas,abbrev_strict,seed,False
+GRP:pyrrolizidine-alkaloids,pyrrolizidine alkaloid,pyrrolizidine alkaloid,name,seed,False
+GRP:pyrrolizidine-alkaloids,pyrrolizidine alkaloids,pyrrolizidine alkaloids,name,seed,False
+GRP:silver-nanoparticles,AgNP,agnp,abbrev,seed,False
+GRP:silver-nanoparticles,AgNPs,agnps,abbrev,seed,False
+GRP:silver-nanoparticles,nano-silver,nano silver,name,seed,False
+GRP:silver-nanoparticles,nanosilver,nanosilver,name,seed,False
+GRP:silver-nanoparticles,silver nanoparticles,silver nanoparticles,name,seed,False
+GRP:sulfites,sulfite,sulfite,name,seed,False
+GRP:sulfites,sulfites,sulfites,name,seed,False
+GRP:sulfites,sulfur dioxide,sulfur dioxide,name,seed,False
+GRP:sulfites,sulphite,sulphite,name,seed,False
+GRP:sulfites,sulphites,sulphites,name,seed,False
+GRP:sulfites,sulphur dioxide,sulphur dioxide,name,seed,False
+GRP:trans-fatty-acids,TFA,tfa,abbrev_strict,seed,False
+GRP:trans-fatty-acids,TFAs,tfas,abbrev_strict,seed,False
+GRP:trans-fatty-acids,trans fats,trans fats,name,seed,False
+GRP:trans-fatty-acids,trans fatty acids,trans fatty acids,name,seed,False
+GRP:tropane-alkaloids,TAs,tas,abbrev_strict,seed,False
+GRP:tropane-alkaloids,tropane alkaloids,tropane alkaloids,name,seed,False
+GRP:zinc-oxide-nanoparticles,ZnO NPs,zno nps,abbrev,seed,False
+GRP:zinc-oxide-nanoparticles,ZnONPs,znonps,abbrev,seed,False
+GRP:zinc-oxide-nanoparticles,zinc oxide nanoparticles,zinc oxide nanoparticles,name,seed,False
