@@ -1,0 +1,13 @@
+{
+  "built_at_utc": "2026-12-19T06:26:04+00:00",
+  "builder": "demo/build_demo_dictionary.py wrapping output/v2/code/t3_build_dictionary.py (unchanged)",
+  "inputs": [
+    "output/v2/code/substances_seed.py",
+    "PubChem PUG REST (public data, NCBI)"
+  ],
+  "not_used": [
+    "trie/data/chemi_effects_24aug.csv",
+    "trie/data/pubchem_toxicity_summary.csv"
+  ],
+  "note": "Seed-only dictionary: coverage is narrower than the research dictionary. Not a research result."
+}

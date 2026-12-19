@@ -1,0 +1,178 @@
+﻿substance_id,canonical_name,kind,family,parent_name,cas,pubchem_cid,pubchem_title,in_seed,in_chemi,chemi_name,ambiguity_flag,ambiguity_note,cas_secondary,parent_id,n_aliases
+CAS:33665-90-6,Acesulfame K,compound,food_additive,NR,33665-90-6,36573,Acesulfame,True,False,NR,False,NR,NR,NR,19
+CAS:22839-47-0,Aspartame,compound,food_additive,NR,22839-47-0,134601,Aspartame,True,False,NR,False,NR,53906-69-7,NR,20
+CAS:65-85-0,Benzoic acid,compound,food_additive,NR,65-85-0,243,Benzoic Acid,True,False,NR,False,NR,14322-82-8,NR,22
+CAS:7631-86-9,Silicon dioxide,compound,food_additive,NR,7631-86-9,24261,Silica,True,False,NR,False,NR,112945-52-5|14808-60-7|112926-00-8|14464-46-1|60676-86-0|15468-32-3|15723-40-7|99439-28-8|13778-37-5|13778-38-6|17679-64-0|92283-58-4|87347-84-0|14639-89-5|1317-79-9|20243-18-9,NR,7
+GRP:silver-nanoparticles,Silver nanoparticles,group,food_additive,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,5
+CAS:110-44-1,Sorbic acid,compound,food_additive,NR,110-44-1,643460,Sorbic Acid,True,False,NR,False,NR,5309-56-8|34344-66-6,NR,29
+CAS:56038-13-2,Sucralose,compound,food_additive,NR,56038-13-2,71485,Sucralose,True,False,NR,False,NR,NR,NR,9
+GRP:sulfites,Sulfites,group,food_additive,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,6
+CAS:13463-67-7,Titanium dioxide,compound,food_additive,NR,13463-67-7,26042,Titanium dioxide,True,False,NR,False,NR,1317-80-2|12188-41-9|98084-96-9|864179-42-0,NR,4
+GRP:zinc-oxide-nanoparticles,Zinc oxide nanoparticles,group,food_additive,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:80-05-7,Bisphenol A,compound,food_contact_material,NR,80-05-7,6623,Bisphenol A,True,False,NR,False,NR,NR,NR,46
+CAS:620-92-8,Bisphenol F,compound,food_contact_material,NR,620-92-8,12111,Bis(4-hydroxyphenyl)methane,True,False,NR,False,NR,NR,NR,22
+CAS:80-09-1,Bisphenol S,compound,food_contact_material,NR,80-09-1,6626,Bisphenol S,True,False,NR,False,NR,25641-61-6,NR,24
+CAS:85-68-7,Butyl benzyl phthalate,compound,food_contact_material,Phthalates,85-68-7,2347,Butyl Benzyl Phthalate,True,False,NR,False,NR,NR,GRP:phthalates,23
+CAS:117-81-7,DEHP,compound,food_contact_material,Phthalates,117-81-7,8343,Di(2-ethylhexyl) phthalate,True,False,NR,False,NR,50885-87-5|8033-53-2|15495-94-0|82208-43-3,GRP:phthalates,21
+CAS:26761-40-0,DIDP,compound,food_contact_material,Phthalates,26761-40-0,33599,Diisodecyl Phthalate,True,False,NR,False,NR,89-16-7|19269-67-1|119394-45-5,GRP:phthalates,18
+CAS:28553-12-0,DINP,compound,food_contact_material,Phthalates,28553-12-0,590836,Diisononyl phthalate,True,False,NR,False,NR,20548-62-3,GRP:phthalates,15
+CAS:84-74-2,Dibutyl phthalate,compound,food_contact_material,Phthalates,84-74-2,3026,Dibutyl Phthalate,True,False,NR,False,NR,137077-55-5,GRP:phthalates,23
+CAS:50-00-0,Formaldehyde,compound,food_contact_material,NR,50-00-0,712,Formaldehyde,True,False,NR,False,NR,53026-80-5|8013-13-6|12795-06-1,NR,4
+CAS:108-78-1,Melamine,compound,food_contact_material,NR,108-78-1,7955,Melamine,True,False,NR,False,NR,67297-95-4|5432-64-4,NR,15
+GRP:mineral-oil-hydrocarbons,Mineral oil hydrocarbons,group,food_contact_material,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,6
+GRP:phthalates,Phthalates,group,food_contact_material,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+GRP:primary-aromatic-amines,Primary aromatic amines,group,food_contact_material,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,2
+CAS:100-42-5,Styrene,compound,food_contact_material,NR,100-42-5,7501,Styrene,True,False,NR,False,NR,25086-18-4|217501-55-8|12770-88-6|29967-69-9|98444-30-5,NR,8
+GRP:ciguatoxins,Ciguatoxins,group,marine_biotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:14277-97-5,Domoic acid,compound,marine_biotoxin,NR,14277-97-5,5282253,Domoic Acid,True,False,NR,False,NR,NR,NR,6
+GRP:marine-biotoxins,Marine biotoxins,group,marine_biotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:101043-37-2,Microcystin-LR,compound,marine_biotoxin,Microcystins,101043-37-2,445434,Microcystin-lr,True,False,NR,False,NR,NR,GRP:microcystins,7
+GRP:microcystins,Microcystins,group,marine_biotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:78111-17-8,Okadaic acid,compound,marine_biotoxin,NR,78111-17-8,446512,Okadaic Acid,True,False,NR,False,NR,NR,NR,4
+CAS:35523-89-8,Saxitoxin,compound,marine_biotoxin,NR,35523-89-8,56947150,Saxitoxin,True,False,NR,False,NR,NR,NR,7
+CAS:4368-28-9,Tetrodotoxin,compound,marine_biotoxin,NR,4368-28-9,11174599,Tetrodotoxin,True,False,NR,False,NR,NR,NR,4
+CAS:7429-90-5,Aluminium,compound,metal_element,NR,7429-90-5,5359268,Aluminum,True,False,NR,False,NR,12011-61-9,NR,20
+CAS:7440-36-0,Antimony,compound,metal_element,NR,7440-36-0,5354495,Antimony,True,False,NR,False,NR,NR,NR,17
+CAS:7440-38-2,Arsenic,compound,metal_element,NR,7440-38-2,5359596,Arsenic,True,False,NR,False,NR,NR,NR,19
+CAS:7440-39-3,Barium,compound,metal_element,NR,7440-39-3,5355457,Barium,True,False,NR,False,NR,NR,NR,17
+CAS:7440-41-7,Beryllium,compound,metal_element,NR,7440-41-7,5460467,Beryllium,True,False,NR,False,NR,13597-97-2,NR,20
+CAS:7440-42-8,Boron,compound,metal_element,NR,7440-42-8,5462311,Boron,True,False,NR,False,NR,14798-13-1|13766-26-2|35325-82-7,NR,16
+CAS:7440-43-9,Cadmium,compound,metal_element,NR,7440-43-9,23973,Cadmium,True,False,NR,False,NR,72172-64-6|81271-94-5,NR,20
+CAS:7440-47-3,Chromium,compound,metal_element,NR,7440-47-3,23976,Chromium,True,False,NR,False,NR,19498-56-7,NR,16
+CAS:7440-48-4,Cobalt,compound,metal_element,NR,7440-48-4,104730,Cobalt,True,False,NR,False,NR,NR,NR,23
+CAS:7440-50-8,Copper,compound,metal_element,NR,7440-50-8,23978,Copper,True,False,NR,False,NR,NR,NR,25
+CAS:16984-48-8,Fluoride,compound,metal_element,NR,16984-48-8,28179,Fluoride Ion,True,False,NR,False,NR,NR,NR,16
+GRP:hexavalent-chromium,Hexavalent chromium,group,metal_element,Chromium,NR,NR,NR,True,False,NR,False,NR,NR,CAS:7440-47-3,4
+GRP:inorganic-arsenic,Inorganic arsenic,group,metal_element,Arsenic,NR,NR,NR,True,False,NR,False,NR,NR,CAS:7440-38-2,4
+CAS:7553-56-2,Iodine,compound,metal_element,NR,7553-56-2,807,Iodine,True,False,NR,False,NR,12190-71-5|8031-47-8|153507-24-5,NR,14
+CAS:7439-92-1,Lead,compound,metal_element,NR,7439-92-1,5352425,Lead,True,False,NR,False,NR,54076-28-7,NR,15
+CAS:7439-96-5,Manganese,compound,metal_element,NR,7439-96-5,23930,Manganese,True,False,NR,False,NR,NR,NR,23
+CAS:7439-97-6,Mercury,compound,metal_element,NR,7439-97-6,23931,Mercury,True,False,NR,False,NR,NR,NR,15
+CAS:16056-34-1,Methylmercury,compound,metal_element,Mercury,16056-34-1,7906,Methyl mercury,True,False,NR,False,NR,NR,CAS:7439-97-6,8
+CAS:7439-98-7,Molybdenum,compound,metal_element,NR,7439-98-7,23932,Molybdenum,True,False,NR,False,NR,16727-12-1,NR,24
+CAS:7440-02-0,Nickel,compound,metal_element,NR,7440-02-0,935,Nickel,True,False,NR,False,NR,8049-31-8|21595-53-9,NR,23
+CAS:7782-49-2,Selenium,compound,metal_element,NR,7782-49-2,6326970,Selenium,True,False,NR,False,NR,NR,NR,20
+CAS:7440-28-0,Thallium,compound,metal_element,NR,7440-28-0,5359464,Thallium,True,False,NR,False,NR,NR,NR,11
+CAS:7440-31-5,Tin,compound,metal_element,NR,7440-31-5,5352426,Tin atom,True,False,NR,False,NR,191744-28-2,NR,17
+CAS:7440-61-1,Uranium,compound,metal_element,NR,7440-61-1,23989,Uranium,True,False,NR,False,NR,NR,NR,18
+CAS:7440-62-2,Vanadium,compound,metal_element,NR,7440-62-2,23990,Vanadium,True,False,NR,False,NR,22537-31-1|22541-77-1,NR,25
+CAS:7440-66-6,Zinc,compound,metal_element,NR,7440-66-6,23994,Zinc,True,False,NR,False,NR,14018-82-7,NR,5
+GRP:microplastics,Microplastics,group,microplastic,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,6
+CAS:1162-65-8,Aflatoxin B1,compound,mycotoxin,Aflatoxins,1162-65-8,186907,Aflatoxin B1,True,False,NR,False,NR,10279-73-9,GRP:aflatoxins,5
+CAS:7220-81-7,Aflatoxin B2,compound,mycotoxin,Aflatoxins,7220-81-7,2724360,Aflatoxin B2,True,False,NR,False,NR,NR,GRP:aflatoxins,5
+CAS:1165-39-5,Aflatoxin G1,compound,mycotoxin,Aflatoxins,1165-39-5,2724361,Aflatoxin G1,True,False,NR,False,NR,NR,GRP:aflatoxins,3
+CAS:7241-98-7,Aflatoxin G2,compound,mycotoxin,Aflatoxins,7241-98-7,2724362,Aflatoxin G2,True,False,NR,False,NR,NR,GRP:aflatoxins,4
+CAS:6795-23-9,Aflatoxin M1,compound,mycotoxin,Aflatoxins,6795-23-9,15558498,Aflatoxin M1,True,False,NR,False,NR,25325-49-9,GRP:aflatoxins,6
+GRP:aflatoxins,Aflatoxins,group,mycotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,5
+CAS:641-38-3,Alternariol,compound,mycotoxin,NR,641-38-3,5359485,Alternariol,True,False,NR,False,NR,NR,NR,10
+CAS:518-75-2,Citrinin,compound,mycotoxin,NR,518-75-2,54680783,Citrinin,True,False,NR,False,NR,NR,NR,6
+CAS:51481-10-8,Deoxynivalenol,compound,mycotoxin,NR,51481-10-8,40024,Deoxynivalenol,True,False,NR,False,NR,NR,NR,17
+GRP:ergot-alkaloids,Ergot alkaloids,group,mycotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,2
+CAS:116355-83-0,Fumonisin B1,compound,mycotoxin,Fumonisins,116355-83-0,2733487,Fumonisin B1,True,False,NR,False,NR,NR,GRP:fumonisins,4
+CAS:116355-84-1,Fumonisin B2,compound,mycotoxin,Fumonisins,116355-84-1,2733489,Fumonisin B2,True,False,NR,False,NR,NR,GRP:fumonisins,3
+CAS:136379-59-4,Fumonisin B3,compound,mycotoxin,Fumonisins,136379-59-4,42608358,Fumonisin B3,True,False,NR,False,NR,1422359-85-0,GRP:fumonisins,2
+GRP:fumonisins,Fumonisins,group,mycotoxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:26934-87-2,HT-2 toxin,compound,mycotoxin,NR,26934-87-2,10093830,HT 2 toxin,True,False,NR,False,NR,NR,NR,5
+CAS:23282-20-4,Nivalenol,compound,mycotoxin,NR,23282-20-4,5284433,Nivalenol,True,False,NR,False,NR,NR,NR,9
+CAS:303-47-9,Ochratoxin A,compound,mycotoxin,NR,303-47-9,442530,Ochratoxin A,True,False,NR,False,NR,NR,NR,7
+CAS:149-29-1,Patulin,compound,mycotoxin,NR,149-29-1,4696,Patulin,True,False,NR,False,NR,748133-69-9|247172-18-5,NR,15
+CAS:10048-13-2,Sterigmatocystin,compound,mycotoxin,NR,10048-13-2,5280389,Sterigmatocystin,True,False,NR,False,NR,NR,NR,8
+CAS:21259-20-1,T-2 toxin,compound,mycotoxin,NR,21259-20-1,5284461,T-2 Toxin,True,False,NR,False,NR,NR,NR,7
+CAS:27778-66-1,Tenuazonic acid,compound,mycotoxin,NR,27778-66-1,54683011,Tenuazonic Acid,True,False,NR,False,NR,610-88-8|75652-74-3,NR,14
+CAS:17924-92-4,Zearalenone,compound,mycotoxin,NR,17924-92-4,5281576,Zearalenone,True,False,NR,False,NR,NR,NR,13
+CAS:29883-15-6,Amygdalin,compound,natural_plant_toxin,Cyanogenic glycosides,29883-15-6,656516,Amygdalin,True,False,NR,False,NR,NR,GRP:cyanogenic-glycosides,11
+CAS:51-55-8,Atropine,compound,natural_plant_toxin,Tropane alkaloids,51-55-8,174174,Npc209773,True,False,NR,False,NR,16175-85-2|5908-99-6,GRP:tropane-alkaloids,21
+CAS:91-64-5,Coumarin,compound,natural_plant_toxin,NR,91-64-5,323,Coumarin,True,False,NR,False,NR,103802-83-1,NR,28
+GRP:cyanogenic-glycosides,Cyanogenic glycosides,group,natural_plant_toxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,2
+CAS:112-86-7,Erucic acid,compound,natural_plant_toxin,NR,112-86-7,5281116,Erucic Acid,True,False,NR,False,NR,NR,NR,23
+GRP:glycoalkaloids,Glycoalkaloids,group,natural_plant_toxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:303-45-7,Gossypol,compound,natural_plant_toxin,NR,303-45-7,3503,Gossypol,True,False,NR,False,NR,90141-22-3|20300-26-9,NR,10
+CAS:554-35-8,Linamarin,compound,natural_plant_toxin,Cyanogenic glycosides,554-35-8,11128,Linamarin,True,False,NR,False,NR,NR,GRP:cyanogenic-glycosides,7
+GRP:oxalates,Oxalates,group,natural_plant_toxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+GRP:pyrrolizidine-alkaloids,Pyrrolizidine alkaloids,group,natural_plant_toxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:51-34-3,Scopolamine,compound,natural_plant_toxin,Tropane alkaloids,51-34-3,3000322,Boro-Scopol,True,False,NR,False,NR,NR,GRP:tropane-alkaloids,19
+GRP:tropane-alkaloids,Tropane alkaloids,group,natural_plant_toxin,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,2
+CAS:20562-03-2,alpha-Chaconine,compound,natural_plant_toxin,Glycoalkaloids,20562-03-2,442971,Alpha-Chaconine,True,False,NR,False,NR,NR,GRP:glycoalkaloids,3
+CID:30185,alpha-Solanine,compound,natural_plant_toxin,Glycoalkaloids,NR,30185,Solanine,True,False,NR,False,NR,NR,GRP:glycoalkaloids,2
+CAS:14797-55-8,Nitrate,compound,nitrate_nitrite,NR,14797-55-8,943,Nitrate,True,False,NR,False,NR,NR,NR,12
+CAS:14797-65-0,Nitrite,compound,nitrate_nitrite,NR,14797-65-0,946,Nitrite,True,False,NR,False,NR,NR,NR,12
+CAS:15541-45-4,Bromate,compound,other,NR,15541-45-4,84979,Bromate,True,False,NR,False,NR,NR,NR,6
+CAS:24959-67-9,Bromide,compound,other,NR,24959-67-9,259,Bromide ion,True,False,NR,False,NR,67680-50-6,NR,11
+CAS:51-45-6,Histamine,compound,other,NR,51-45-6,774,Histamine,True,False,NR,False,NR,117932-92-0,NR,31
+CAS:14797-73-0,Perchlorate,compound,other,NR,14797-73-0,123351,Perchlorate,True,False,NR,False,NR,NR,NR,10
+CAS:51-67-2,Tyramine,compound,other,NR,51-67-2,5610,Tyramine,True,False,NR,False,NR,NR,NR,24
+CAS:1746-01-6,"2,3,7,8-TCDD",compound,persistent_organic_pollutant,Dioxins,1746-01-6,15625,"2,3,7,8-Tetrachlorodibenzo-P-Dioxin",True,False,NR,False,NR,56795-67-6,GRP:dioxins,16
+CAS:309-00-2,Aldrin,compound,persistent_organic_pollutant,NR,309-00-2,12310947,Aldrin,True,False,NR,False,NR,NR,NR,7
+CAS:57-74-9,Chlordane,compound,persistent_organic_pollutant,NR,57-74-9,11954021,Chlordane,True,False,NR,False,NR,NR,NR,10
+CAS:143-50-0,Chlordecone,compound,persistent_organic_pollutant,NR,143-50-0,299,Chlordecone,True,False,NR,False,NR,NR,NR,18
+CAS:72-55-9,DDE,compound,persistent_organic_pollutant,DDT,72-55-9,3035,"P,P'-dde",True,False,NR,False,NR,68679-99-2,CAS:50-29-3,31
+CAS:50-29-3,DDT,compound,persistent_organic_pollutant,NR,50-29-3,3036,"1-Chloro-4-(2,2,2-trichloro-1-(4-chlorophenyl)ethyl)benzene",True,False,NR,False,NR,1081843-15-3,NR,14
+CAS:60-57-1,Dieldrin,compound,persistent_organic_pollutant,NR,60-57-1,969491,Dieldrin,True,False,NR,False,NR,NR,NR,3
+GRP:dioxins,Dioxins,group,persistent_organic_pollutant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,7
+CAS:115-29-7,Endosulfan,compound,persistent_organic_pollutant,NR,115-29-7,3224,Endosulfan,True,False,NR,False,NR,NR,NR,12
+CAS:76-44-8,Heptachlor,compound,persistent_organic_pollutant,NR,76-44-8,3589,Heptachlor,True,False,NR,False,NR,NR,NR,22
+CAS:118-74-1,Hexachlorobenzene,compound,persistent_organic_pollutant,NR,118-74-1,8370,Hexachlorobenzene,True,False,NR,False,NR,NR,NR,16
+GRP:hexachlorocyclohexanes,Hexachlorocyclohexanes,group,persistent_organic_pollutant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:27154-44-5,Lindane,compound,persistent_organic_pollutant,NR,27154-44-5,727,Hexachlorocyclohexane,True,False,NR,False,NR,58-89-9|319-84-6|319-85-7|319-86-8|608-73-1|6108-10-7|119911-69-2|6108-11-8|6108-13-0|6108-12-9|119911-70-5|55963-79-6,NR,13
+CAS:2385-85-5,Mirex,compound,persistent_organic_pollutant,NR,2385-85-5,16945,Mirex,True,False,NR,False,NR,NR,NR,21
+GRP:polybrominated-diphenyl-ethers,Polybrominated diphenyl ethers,group,persistent_organic_pollutant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+GRP:polychlorinated-biphenyls,Polychlorinated biphenyls,group,persistent_organic_pollutant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:8001-35-2,Toxaphene,compound,persistent_organic_pollutant,NR,8001-35-2,5284469,Toxaphene,True,False,NR,False,NR,1852481-29-8,NR,10
+CAS:94-75-7,"2,4-D",compound,pesticide,NR,94-75-7,1486,"(2,4-Dichlorophenoxy)Acetic Acid",True,False,NR,False,NR,64296-19-1,NR,6
+CAS:30560-19-1,Acephate,compound,pesticide,NR,30560-19-1,1982,Acephate,True,False,NR,False,NR,NR,NR,16
+CAS:160430-64-8,Acetamiprid,compound,pesticide,NR,160430-64-8,213021,N-((6-Chloro-3-pyridinyl)methyl)-N'-cyano-N-methylethanimidamide,True,False,NR,False,NR,135410-20-7,NR,16
+CAS:1912-24-9,Atrazine,compound,pesticide,NR,1912-24-9,2256,Atrazine,True,False,NR,False,NR,NR,NR,2
+CAS:131860-33-8,Azoxystrobin,compound,pesticide,NR,131860-33-8,3034285,Azoxystrobin,True,False,NR,False,NR,215934-32-0,NR,6
+CAS:188425-85-6,Boscalid,compound,pesticide,NR,188425-85-6,213013,Boscalid,True,False,NR,False,NR,NR,NR,9
+CAS:133-06-2,Captan,compound,pesticide,NR,133-06-2,8606,Captan,True,False,NR,False,NR,NR,NR,9
+CAS:63-25-2,Carbaryl,compound,pesticide,NR,63-25-2,6129,Carbaryl,True,False,NR,False,NR,3197-92-0|27636-33-5,NR,9
+CAS:10605-21-7,Carbendazim,compound,pesticide,NR,10605-21-7,25429,Carbendazim,True,False,NR,False,NR,105268-95-9|37953-07-4|39413-19-9|59758-95-1,NR,13
+CAS:500008-45-7,Chlorantraniliprole,compound,pesticide,NR,500008-45-7,11271640,Chlorantraniliprole,True,False,NR,False,NR,NR,NR,1
+CAS:14866-68-3,Chlorate,compound,pesticide,NR,14866-68-3,104770,Chlorate ion,True,False,NR,False,NR,NR,NR,7
+CAS:1897-45-6,Chlorothalonil,compound,pesticide,NR,1897-45-6,15910,Chlorothalonil,True,False,NR,False,NR,NR,NR,19
+CAS:2921-88-2,Chlorpyrifos,compound,pesticide,NR,2921-88-2,2730,Chlorpyrifos,True,False,NR,False,NR,NR,NR,10
+CAS:5598-13-0,Chlorpyrifos-methyl,compound,pesticide,NR,5598-13-0,21803,Chlorpyrifos-methyl,True,False,NR,False,NR,NR,NR,15
+CAS:210880-92-5,Clothianidin,compound,pesticide,NR,210880-92-5,86287519,Clothianidin,True,False,NR,False,NR,205510-53-8,NR,11
+CAS:333-41-5,Diazinon,compound,pesticide,NR,333-41-5,3017,Diazinon,True,False,NR,False,NR,NR,NR,1
+CAS:60-51-5,Dimethoate,compound,pesticide,NR,60-51-5,3082,Dimethoate,True,False,NR,False,NR,NR,NR,4
+CAS:2764-72-9,Diquat,compound,pesticide,NR,2764-72-9,6795,Diquat,True,False,NR,False,NR,NR,NR,17
+GRP:dithiocarbamates,Dithiocarbamates,group,pesticide,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:120068-37-3,Fipronil,compound,pesticide,NR,120068-37-3,3352,Fipronil,True,False,NR,False,NR,NR,NR,4
+CAS:1071-83-6,Glyphosate,compound,pesticide,NR,1071-83-6,3496,Glyphosate,True,False,NR,False,NR,994-61-6,NR,15
+CAS:138261-41-3,Imidacloprid,compound,pesticide,NR,138261-41-3,86287518,Imidacloprid,True,False,NR,False,NR,NR,NR,10
+CAS:94-74-6,MCPA,compound,pesticide,NR,94-74-6,7204,(4-chloro-2-Methylphenoxy)acetic acid,True,False,NR,False,NR,NR,NR,10
+CAS:121-75-5,Malathion,compound,pesticide,NR,121-75-5,4004,Malathion,True,False,NR,False,NR,NR,NR,6
+CAS:8018-01-7,Mancozeb,compound,pesticide,NR,8018-01-7,3034368,Mancozeb,True,False,NR,False,NR,12656-69-8,NR,4
+CAS:10265-92-6,Methamidophos,compound,pesticide,NR,10265-92-6,4096,Methamidophos,True,False,NR,False,NR,NR,NR,14
+CAS:4685-14-7,Paraquat,compound,pesticide,NR,4685-14-7,15939,Paraquat,True,False,NR,False,NR,3240-78-6,NR,20
+CAS:60207-90-1,Propiconazole,compound,pesticide,NR,60207-90-1,43234,Propiconazole,True,False,NR,False,NR,1246818-14-3|120523-07-1|75881-82-2,NR,7
+CAS:175013-18-0,Pyraclostrobin,compound,pesticide,NR,175013-18-0,6422843,Pyraclostrobin,True,False,NR,False,NR,NR,NR,2
+CAS:122-34-9,Simazine,compound,pesticide,NR,122-34-9,5216,Simazine,True,False,NR,False,NR,NR,NR,11
+CAS:107534-96-3,Tebuconazole,compound,pesticide,NR,107534-96-3,86102,Tebuconazole,True,False,NR,False,NR,80443-41-0,NR,9
+CAS:153719-23-4,Thiamethoxam,compound,pesticide,NR,153719-23-4,5821911,Thiamethoxam,True,False,NR,False,NR,NR,NR,3
+GRP:pfas,PFAS,group,pfas,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,6
+CAS:355-46-4,PFHxS,compound,pfas,PFAS,355-46-4,67734,Perfluorohexanesulfonic Acid,True,False,NR,False,NR,NR,GRP:pfas,17
+CAS:375-95-1,PFNA,compound,pfas,PFAS,375-95-1,67821,Perfluorononanoic acid,True,False,NR,False,NR,NR,GRP:pfas,13
+CAS:335-67-1,PFOA,compound,pfas,PFAS,335-67-1,9554,Perfluorooctanoic acid,True,False,NR,False,NR,NR,GRP:pfas,20
+CAS:1763-23-1,PFOS,compound,pfas,PFAS,1763-23-1,74483,Perfluorooctanesulfonic acid,True,False,NR,False,NR,NR,GRP:pfas,27
+CAS:534-22-5,2-Methylfuran,compound,process_contaminant,NR,534-22-5,10797,2-Methylfuran,True,False,NR,False,NR,27137-41-3|25301-08-0,NR,14
+CAS:96-24-2,3-MCPD,compound,process_contaminant,NR,96-24-2,7290,"3-Chloro-1,2-propanediol",True,False,NR,False,NR,NR,NR,35
+GRP:3-mcpd-esters,3-MCPD esters,group,process_contaminant,3-MCPD,NR,NR,NR,True,False,NR,False,NR,NR,CAS:96-24-2,4
+CAS:107-02-8,Acrolein,compound,process_contaminant,NR,107-02-8,7847,Acrolein,True,False,NR,False,NR,NR,NR,5
+CAS:79-06-1,Acrylamide,compound,process_contaminant,NR,79-06-1,6579,Acrylamide,True,False,NR,False,NR,91079-40-2|9082-06-8,NR,13
+GRP:advanced-glycation-end-products,Advanced glycation end products,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+CAS:71-43-2,Benzene,compound,process_contaminant,NR,71-43-2,241,Benzene,True,False,NR,False,NR,54682-86-9|25053-22-9|62485-97-6|26181-88-4,NR,12
+CAS:50-32-8,Benzo[a]pyrene,compound,process_contaminant,Polycyclic aromatic hydrocarbons,50-32-8,2336,Benzo[a]pyrene,True,False,NR,False,NR,42299-33-2|34505-58-3|6699-27-0,GRP:polycyclic-aromatic-hydrocarbons,17
+GRP:chloropropanols,Chloropropanols,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,1
+CAS:51-79-6,Ethyl carbamate,compound,process_contaminant,NR,51-79-6,5641,"Carbamic acid, ethyl ester",True,False,NR,False,NR,NR,NR,17
+CAS:110-00-9,Furan,compound,process_contaminant,NR,110-00-9,8029,Furan,True,False,NR,False,NR,25067-54-3,NR,8
+CAS:5694-00-8,Glycidamide,compound,process_contaminant,NR,5694-00-8,91550,Glycidamide,True,False,NR,False,NR,NR,NR,6
+CAS:556-52-5,Glycidol,compound,process_contaminant,NR,556-52-5,11164,Glycidol,True,False,NR,False,NR,NR,NR,30
+GRP:glycidyl-esters,Glycidyl esters,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+GRP:heterocyclic-aromatic-amines,Heterocyclic aromatic amines,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
+CAS:67-47-0,Hydroxymethylfurfural,compound,process_contaminant,NR,67-47-0,237332,5-(Hydroxymethyl)furfural,True,False,NR,False,NR,NR,NR,32
+CAS:62-75-9,N-Nitrosodimethylamine,compound,process_contaminant,Nitrosamines,62-75-9,6124,N-Nitrosodimethylamine,True,False,NR,False,NR,NR,GRP:nitrosamines,26
+CAS:91-20-3,Naphthalene,compound,process_contaminant,Polycyclic aromatic hydrocarbons,91-20-3,931,Naphthalene,True,False,NR,False,NR,NR,GRP:polycyclic-aromatic-hydrocarbons,7
+GRP:nitrosamines,Nitrosamines,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,3
+GRP:polycyclic-aromatic-hydrocarbons,Polycyclic aromatic hydrocarbons,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,5
+GRP:trans-fatty-acids,Trans-fatty acids,group,process_contaminant,NR,NR,NR,NR,True,False,NR,False,NR,NR,NR,4
