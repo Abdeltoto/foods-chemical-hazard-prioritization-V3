@@ -1,0 +1,19 @@
+# T5 et T6 — Quelle forme chimique porte le danger.
+# Lu par speciation.py.
+#
+# La forme (species) hérite des preuves de danger du parent : effet indésirable,
+# valeur toxicologique, texte de l'effet critique.
+# Son lien avec l'aliment et son exposition restent les siens.
+# Le parent n'est pas priorisé pour lui-même. Son exposition est gardée
+# seulement pour les analyses de sensibilité.
+rules:
+  # Seule règle : l'arsenic total (parent) est évalué via l'arsenic inorganique.
+  - parent: "CAS:7440-38-2"          # arsenic total ou non précisé
+    species: "GRP:inorganic-arsenic"
+    decided: "2026-10-09, project lead, after N. Rabhi's review of the T7 mappings (8 Oct.)"
+    basis: >-
+      The toxicological evidence attached to 'arsenic' is that of inorganic arsenic: IARC group 1 covers
+      'arsenic and inorganic arsenic compounds'; the US EPA IRIS RfD (0.0003 mg/kg/d) and its critical effect
+      (hyperpigmentation, keratosis) are for inorganic arsenic; EFSA CONTAM (2009, 2024) assesses inorganic arsenic.
+      Organic forms (arsenobetaine) dominate total arsenic in fish and are of low toxicity, so total arsenic
+      overstates the hazardous exposure.

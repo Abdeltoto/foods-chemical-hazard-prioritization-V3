@@ -1,0 +1,14 @@
+{
+  "title": "AI-assisted food chemical hazard prioritization: code, prompts and validation templates",
+  "upload_type": "software",
+  "description": "Analysis pipeline, LLM extraction prompt and blank human validation workbooks accompanying the manuscript 'An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus' (Foods, MDPI, foods-4763513). Source PDFs, extracted records and completed validation workbooks are not included.",
+  "creators": [
+    {"name": "Rabhi, Nassima", "affiliation": "Faculté de médecine vétérinaire, Université de Montréal"},
+    {"name": "Atia, Abdelbasset"},
+    {"name": "Beaudry, Francis", "affiliation": "Faculté de médecine vétérinaire, Université de Montréal"},
+    {"name": "Quessy, Sylvain", "affiliation": "Faculté de médecine vétérinaire, Université de Montréal"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["food safety", "chemical hazard prioritization", "large language models", "evidence extraction", "risk assessment"]
+}
