@@ -152,12 +152,23 @@ class Runner:
                 return False
         return True
 
+    def ensure_t1b_schema(self) -> None:
+        """See pipeline_runner/compat.py: empty T1b outputs get their usual columns (zero rows)."""
+        if self.a.dry_run:
+            return
+        sys.path.insert(0, str(REPO))
+        from pipeline_runner.compat import ensure_t1b_schema
+        fixed = ensure_t1b_schema(self.data)
+        if fixed:
+            self.record("t1b_empty_schema_fix", "OK", "no caption-only tables; schema added to " + ", ".join(fixed))
+
     # -- stages ----------------------------------------------------------
     def stages(self) -> None:
         py = sys.executable
         if not self.run("t1_preprocess", [py, "t1_preprocess.py", "--workers", str(self.a.workers)]):
             return
-        self.run("t1b_caption_tables", [py, "t1b_caption_tables.py"])
+        if self.run("t1b_caption_tables", [py, "t1b_caption_tables.py"]):
+            self.ensure_t1b_schema()
         if not self.run("t3_tag_corpus", [py, str(SHIMS / "t3_tag_corpus_no_v1.py")], cwd=REPO):
             return
         if not self.run("t4_tables", [py, "t4_tables.py"]):

@@ -41,6 +41,7 @@ class Options:
     include_manual: bool = False     # also fetch rows whose download_policy is 'manual' (local use only)
     log: callable = print
     seen_sha: dict[str, str] = field(default_factory=dict)
+    run_sha: dict[str, str] = field(default_factory=dict)    # digests registered during this run only
 
 
 @dataclass
@@ -65,6 +66,14 @@ def _finalise(row: dict, data: bytes, opts: Options, source_type: str) -> dict:
     expected = row.get("sha256", NR)
     if row.get("doc_key", NR) == NR:
         row["doc_key"] = f"{source_type.upper()}-{digest[:12]}"
+        if digest in opts.run_sha:       # identical bytes already imported earlier in this run: keep one copy, log the other
+            n = sum(1 for k in opts.run_sha.values() if k.startswith(row["doc_key"])) + 1
+            first = opts.run_sha[digest]
+            row["doc_key"] = f"{row['doc_key']}-dup{n}"
+            row["doc_id"] = doc_id_for(f"{CORPUS_DIRNAME}/{row['doc_key']}.pdf")
+            row.update(status="duplicate", duplicate_of=first, sha256=digest, n_pages=str(chk.n_pages))
+            opts.run_sha[f"{digest}#{n}"] = row["doc_key"]
+            return row
     rel = f"{CORPUS_DIRNAME}/{row['doc_key']}.pdf"
     row["doc_id"] = doc_id_for(rel)
     other = opts.seen_sha.get(digest)
@@ -81,6 +90,7 @@ def _finalise(row: dict, data: bytes, opts: Options, source_type: str) -> dict:
     if chk.has_text_layer is False:
         row["notes"] = _append(row.get("notes"), "no text layer on the first pages: optical character recognition may be needed (T1 flags ocr_needed)")
     opts.seen_sha[digest] = row["doc_key"]
+    opts.run_sha[digest] = row["doc_key"]
     if not opts.dry_run:
         dest = opts.out_dir / rel
         dest.parent.mkdir(parents=True, exist_ok=True)

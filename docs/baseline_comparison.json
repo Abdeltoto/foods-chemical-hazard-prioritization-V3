@@ -1,0 +1,51 @@
+{
+  "baseline": "71e6f1f",
+  "head": "7efa565d83af3956caa824a1ebea8ca00667758a",
+  "source_changes": [
+    "M output/v2/code/paths_v2.py"
+  ],
+  "unexpected_source_changes": [],
+  "outputs": {
+    "documents.csv": {
+      "identical": true,
+      "rows_baseline": 1,
+      "rows_revised": 1
+    },
+    "blocks.parquet": {
+      "identical": true,
+      "rows_baseline": 14,
+      "rows_revised": 14
+    },
+    "pages.parquet": {
+      "identical": true,
+      "rows_baseline": 1,
+      "rows_revised": 1
+    },
+    "tables.parquet": {
+      "identical": true,
+      "rows_baseline": 24,
+      "rows_revised": 24
+    },
+    "table_regions.parquet": {
+      "identical": true,
+      "rows_baseline": 0,
+      "rows_revised": 0
+    },
+    "doc_substances.csv": {
+      "identical": true,
+      "rows_baseline": 6,
+      "rows_revised": 6
+    },
+    "substance_mentions.parquet": {
+      "identical": true,
+      "rows_baseline": 10,
+      "rows_revised": 10
+    },
+    "t4_table_records.jsonl": {
+      "identical": true,
+      "rows_baseline": 6,
+      "rows_revised": 6
+    }
+  },
+  "identical": true
+}
