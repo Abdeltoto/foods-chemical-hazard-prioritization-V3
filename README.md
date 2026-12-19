@@ -1,177 +1,260 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Food Chemical Hazard Prioritization — an AI-assisted research framework. Nassima Rabhi, Abdelbasset Atia, Francis Beaudry and Sylvain Quessy." width="100%">
+</p>
+
 # AI-assisted food chemical hazard prioritization
 
-Code, LLM prompt, corpus manifests and blank validation templates accompanying the manuscript
-*An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a
-Traceable Evidence Corpus* (Rabhi, Atia, Beaudry, Quessy), *Foods* (MDPI), manuscript foods-4763513.
+<p align="center">
+  <a href="https://www.python.org/downloads/"><img alt="Python 3.11 to 3.13" src="https://img.shields.io/badge/Python-3.11%E2%80%933.13-526875?style=flat-square"></a>
+  <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/Code-MIT-788a70?style=flat-square"></a>
+  <a href="LICENSE-CC-BY-4.0.md"><img alt="Documentation: CC BY 4.0" src="https://img.shields.io/badge/Documentation-CC%20BY%204.0-788a70?style=flat-square"></a>
+  <a href="CITATION.cff"><img alt="Citation information" src="https://img.shields.io/badge/Citation-CFF-697780?style=flat-square"></a>
+</p>
 
-> **Read this first.** The scientific methodology of the manuscript is unchanged in this repository. The extraction
-> rules, the LLM prompt (`t4-llm-prompt-1.0`), the thresholds and the prioritization grids are the ones of the original
-> release; `scripts/compare_with_baseline.py` checks this automatically (see [Reproducibility](#reproducibility-and-its-limits)).
-> The PDF corpus of the study is **not** distributed (copyright). A small open-access **demonstration corpus** lets you
-> run the pipeline end to end; its results illustrate the workflow and are **not** the results of the study.
+**A traceable, AI-assisted framework for extracting and validating chemical food-safety evidence and supporting hazard prioritization.**
 
-## Objectives
+This repository accompanies the manuscript *An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus*, submitted to *Foods* (MDPI; manuscript foods-4763513).
 
-1. Make every extracted evidence record traceable to a document, a page and a verbatim passage.
-2. Keep the pipeline auditable: deterministic rules first, an LLM only for running text, every LLM output checked
-   against the source text, every judgement of severity and confidence validated by a human.
-3. Let a newcomer install the code, assemble a legal corpus, run the pipeline and inspect the records without any
-   proprietary data or API key, and tell exactly which part of the study can and cannot be reproduced from public material.
+The framework combines large language models (LLMs), deterministic extraction, structured evidence validation and expert supervision. Its purpose is to support transparent and reproducible prioritization of chemical hazards, not to replace expert toxicological judgment or formal risk assessment.
 
-## Workflow
+[Overview](#overview) · [Methodology](#methodology) · [Quick start](#quick-start-demonstration-run) · [Getting started](#getting-started) · [Validation](#human-validation) · [Data availability](#data-availability-and-reproducibility) · [Citation](#citation)
+
+## Overview
+
+The research framework addresses three challenges in food chemical hazard assessment:
+
+- **Evidence extraction:** identify relevant information across scientific and regulatory literature, including numerical values, units, food matrices and toxicological endpoints.
+- **Traceability and verification:** preserve links to original documents and page-level source passages, while distinguishing extracted information from harmonized data.
+- **Prioritization:** integrate hazard identification, severity, dietary exposure and evidence confidence using explicit, inspectable rules.
+
+The public repository provides the analytical code, the versioned extraction prompt, evidence schemas, controlled vocabularies, scoring scripts, blank human-validation workbooks, a corpus-ingestion module, an open-access demonstration manifest and a test suite that runs without proprietary data.
+
+## Methodology
+
+![Conceptual workflow from scientific literature through parallel LLM text and deterministic table extraction, validation and hazard prioritization.](assets/workflow.png)
+
+*Conceptual overview; the complete methodology includes preprocessing, substance normalization, exposure estimation, expert decisions and sensitivity analyses. The matrix icon is illustrative.*
+
+<details>
+<summary>Detailed executable workflow (what <code>run_pipeline.py</code> runs, and what it skips)</summary>
 
 ```mermaid
 flowchart TD
-    subgraph IN[Inputs]
-        PDF[PDF corpus<br/>research: private, demo: open access]
-        MAN[Corpus manifest<br/>licence, SHA-256, provenance]
-    end
-    ING[ingest.py<br/>integrity, duplicates, stable ids] --> PDF
-    MAN --> ING
-    PDF --> T1[T1 / T1b<br/>PDF parsing: blocks, pages, tables]
-    DICT[T3 substance dictionary<br/>seed list + Chemi + PubChem] --> T3[T3 substance tagging]
-    T1 --> T3
-    T1 --> T4A[T4 tables<br/>deterministic rules]
-    T3 --> T4B[T4 text<br/>LLM, prompt t4-llm-prompt-1.0]
-    T4A --> VAL[validate_records<br/>schema, verbatim passage, page, units]
+    PDF[PDF corpus<br/>research: private / demo: open access] --> ING[ingest.py<br/>integrity, duplicates, stable ids]
+    MAN[Corpus manifest<br/>licence, SHA-256, provenance] --> ING
+    ING --> T1[T1 / T1b PDF parsing]
+    T1 --> T3[T3 substance tagging]
+    T1 --> T4A[T4 tables, deterministic rules]
+    T3 --> T4B[T4 text, LLM prompt t4-llm-prompt-1.0]
+    T4A --> VAL[validate_records]
     T4B --> VAL
-    VAL --> MERGE[t4_merge<br/>mock records excluded]
-    MERGE --> T5[T5 hazard identification<br/>3 gates]
-    T5 --> T6[T6 severity A-G<br/>ANSES rules]
-    T6 --> H1{{Human validation<br/>severity, confidence}}
-    EXT[External exposure data<br/>FDA TDS, NHANES, Canadian master file] --> T7[T7 exposure A'-G']
-    H1 --> T8[T8 priority 7x7 + confidence]
-    T7 --> T8
-    T8 --> OUT[Priority classes, supplementary tables, figures]
-    VAL -. samples .-> H2{{Human precision / recall<br/>validation_templates/}}
+    VAL --> MERGE[t4_merge, mock records excluded]
+    MERGE --> T5[T5 to T8<br/>need external data and expert decisions<br/>reported as skipped when absent]
 ```
 
-Stages T1–T4 and the validation/merge steps run on any corpus. T5–T8 need data that cannot be redistributed or
-decisions that only experts can take; `run_pipeline.py` reports them as *skipped* with the reason instead of producing
-a result.
+</details>
 
-## Repository structure
+| Stage | Function |
+| --- | --- |
+| T1 | PDF preprocessing: document identification, text blocks, tables and page-level provenance |
+| T2 | Structured evidence schema, controlled vocabularies and validation rules |
+| T3 | Substance dictionary construction, matching and corpus annotation |
+| T4 | Parallel LLM text extraction and deterministic table extraction; evidence merging |
+| T5 | Hazard identification using defined evidence gates |
+| T6 | Severity assessment using explicit rules and human-validated categories |
+| T7 | Dietary exposure assessment and ordinal exposure classification |
+| T8 | Prioritization using the severity × exposure matrix, confidence assessment and sensitivity analyses |
+| T9 | Extraction validation and sampling |
+| T10 | Human supervision |
 
-| Path | Content |
-|---|---|
-| `run_pipeline.py` | Unified entry point (`--mode demo \| research`, `--provider mock \| openai \| anthropic`) |
-| `ingest.py`, `ingestion/` | Corpus ingestion: local folder, manifest, DOI, URL, checksum inventory of a private corpus |
-| `data/` | `demo_manifest.csv` (17 documents, filled), `research_corpus_manifest.csv` (schema; to be completed by the authors), `README.md` |
-| `output/v2/code/` | The original pipeline, steps `t1_` to `t10_`, schema, validator, units, matcher. Rule files `*.yaml` |
-| `output/v2/schema/` | Evidence record JSON Schema, vocabularies, data dictionary |
-| `prompts/` | The exact LLM system prompt, `t4-llm-prompt-1.0.txt`, with a test that it equals the one used by the code |
-| `demo/` | Seed-only substance dictionary for the demonstration run and the script that builds it |
-| `pipeline_runner/` | Thin wrappers used by `run_pipeline.py` (no scientific logic) |
-| `validation_templates/` | Blank human validation workbooks (French originals); English instructions in `docs/VALIDATION_INSTRUCTIONS_EN.md` |
-| `tests/` | Test suite on synthetic fixtures (no copyrighted PDF, no API key, no private data) |
-| `scripts/` | `build_demo_manifest.py`, `compare_with_baseline.py` |
-| `Article1/revision/` | Analyses added during peer review (blinded workbooks, sensitivity analyses) |
-| `docs/` | Reproduction guide, ingestion guide, data availability, changelog, improvement plan |
+The prioritization matrix is ordinal (7 × 7). A substance is not automatically assigned low priority when required evidence is missing. Evidence confidence qualifies the priority classification and is not a substitute for the classification itself.
 
-Statistical analyses and figure generation stay where the original project put them (`t8_sensitivity.py`,
-`make_figures_v2.py`, `build_table_s*.py`, `Article1/revision/`); they were not moved, to avoid any risk to the workflow.
+## Evidence traceability
 
-## Installation
+![A highlighted passage from a scholarly article linked to a structured evidence record with substance, food matrix, value, unit and source page.](assets/evidence-traceability.png)
+
+Each evidence record is designed to retain its document identifier, page and source passage. Original expressions and units are stored separately from canonical or harmonized representations. Missing information is explicitly represented as `NR` under the evidence schema.
+
+LLM extraction returns raw fields and controlled vocabulary choices; deterministic code and validation rules handle derived representations and record checks. The prompt instructs models to avoid inference and unsupported completion of values.
+
+| Resource | Description |
+| --- | --- |
+| [Evidence schema](output/v2/schema/evidence_record.schema.json) | Machine-readable record specification |
+| [Data dictionary](output/v2/schema/DATA_DICTIONARY.md) | Field definitions and interpretation |
+| [Controlled vocabularies](output/v2/schema/vocabularies.json) | Consistent categorical values |
+| [Extraction prompt](output/v2/code/t4_llm_extract.py) | System prompt, provider interfaces and extraction logic |
+| [Record validator](output/v2/code/validate_records.py) | Deterministic record checks |
+
+The extraction prompt is versioned as `t4-llm-prompt-1.0`; its exact text is in [prompts/t4-llm-prompt-1.0.txt](prompts/t4-llm-prompt-1.0.txt) (SHA-256 `fbc721d0e1081c70ac8f50339bb47d0658086f7c690d84a195ca3d658eecc21b`) and a test fails if it diverges from the code. The code records prompt and model information and caches responses to support auditability. Live LLM calls are not guaranteed to be bit-for-bit reproducible.
+
+## Getting started
+
+**Requirements:** Python 3.11 to 3.13 and the dependencies listed in [requirements.txt](requirements.txt).
 
 ```bash
 git clone https://github.com/Abdeltoto/foods-chemical-hazard-prioritization.git
 cd foods-chemical-hazard-prioritization
-python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python -m pytest tests                                # runs without data, network or API key
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest tests          # no data, network or API key needed
 ```
 
-Python 3.11 to 3.13 (the continuous-integration matrix covers 3.11 and 3.13).
+On Windows PowerShell, activate the environment with `.venv\Scripts\Activate.ps1`.
 
-## Quick start: demonstration run
+### Quick start: demonstration run
 
 ```bash
 python run_pipeline.py --mode demo --provider mock
 ```
 
-This (1) downloads the demonstration documents whose licence allows automatic retrieval into `workspace/demo/corpus/`
-(git-ignored), (2) parses them, (3) tags substances with a seed-only dictionary, (4) extracts table records with the
-deterministic rules, (5) runs the LLM stage with the **mock** provider, (6) validates and merges. Outputs go to
-`workspace/demo/`, with `RUN_PROVENANCE.json` and `RUN_BANNER.txt` stating the evidence class of the run.
+This fetches the demonstration documents whose licence allows automatic retrieval into `workspace/demo/corpus/` (git-ignored), then runs preprocessing, substance tagging, deterministic table extraction, the LLM stage with the **mock** provider, validation and merging. Outputs are written to `workspace/demo/` with `RUN_PROVENANCE.json` and `RUN_BANNER.txt` stating the evidence class of the run.
 
-* `--provider mock` needs no key. Mock records are synthetic **and are never scientific evidence**; the merge step excludes them.
-* `--provider openai` or `anthropic` calls a real model on the demo corpus (`OPENAI_API_KEY` / `ANTHROPIC_API_KEY`,
-  optional `--model`). The results then describe the demo corpus, not the study.
-* Three of the 17 demo documents are listed as official links only (their licence does not allow automatic
-  redistribution or the publisher blocks scripted downloads); download them manually if you want them.
+| Evidence class | Produced by | How to read it |
+| --- | --- | --- |
+| `synthetic_mock` | any run with `--provider mock` | Plumbing test. Never scientific evidence. |
+| `demonstration_corpus` | demo mode with a real provider; table records of any demo run | Illustrates the workflow on open-access documents. Not the study results. |
+| `research` | `--mode research` on a corpus you supply | Depends on your corpus and on the human validation steps. |
 
-Inspect the results: `workspace/demo/data/t4_table_records_validated.csv` (one row per evidence record, with document,
-page, source passage and the check that accepted it) and `workspace/demo/data/documents.csv`.
+Stages that need data this repository does not distribute (FDA TDS, NHANES, Chemi export, Canadian master file) or expert decisions are reported as **skipped** with the reason; they are never faked.
 
-## Evidence classes
-
-| Class | Produced by | How to read it |
-|---|---|---|
-| `synthetic_mock` | any run with `--provider mock` | A plumbing test. Never evidence. |
-| `demonstration_corpus` | `--mode demo` with a real provider; table records of any demo run | Shows the workflow on open-access documents. Not the study results. |
-| `research` | `--mode research` on a corpus you supply | Results depend on your corpus and on the human validation steps below. |
-
-## Using your own documents
+### Using your own documents
 
 ```bash
-python ingest.py --source ./my_documents                 # local PDFs, with SHA-256, integrity check and duplicate detection
-python ingest.py --manifest data/demo_manifest.csv       # any manifest with the columns of data/README.md
-python ingest.py --doi 10.3390/foods12010001             # metadata from Crossref; the PDF is fetched only if Crossref declares an open licence and a PDF link
+python ingest.py --source ./my_documents                 # local PDFs: SHA-256, integrity check, duplicate detection
+python ingest.py --manifest data/demo_manifest.csv       # documents listed in a manifest
+python ingest.py --doi 10.3390/foods12010001             # metadata and licence from Crossref
 python run_pipeline.py --mode research --corpus workspace/custom/corpus --provider mock
 ```
 
-Details, licence handling and the manifest format: [`docs/INGESTION.md`](docs/INGESTION.md) and [`data/README.md`](data/README.md).
+See [docs/INGESTION.md](docs/INGESTION.md) and [data/README.md](data/README.md).
 
-## Reproducing the study
+### Configure LLM extraction
 
-[`docs/REPRODUCING_THE_STUDY.md`](docs/REPRODUCING_THE_STUDY.md) lists, stage by stage, the inputs that are required, who
-holds them, and what cannot be reproduced from this repository alone (the private PDF corpus, the Chemi export, the FDA TDS
-and NHANES files, the Canadian exposure master file, the experts' decisions).
+The extraction module supports OpenAI, Anthropic and a deterministic mock provider:
 
-## Data availability and copyright
+```bash
+export OPENAI_API_KEY="your-api-key"
+python run_pipeline.py --mode demo --provider openai --model gpt-4o-mini-2024-07-18
+```
 
-* No third-party PDF is committed, whatever its licence. `ingest.py` fetches documents from their publisher at run time.
-* Each demo document carries its own verified licence and redistribution permission in `data/demo_manifest.csv`.
-  Free access is not treated as permission to redistribute: a document is fetched automatically only when a Creative
-  Commons or public-domain licence is documented for it.
-* The original research corpus is described only by a checksum inventory (`python ingest.py --inventory DIR`), never
-  copied. [`docs/DATA_AVAILABILITY.md`](docs/DATA_AVAILABILITY.md) gives the full statement.
+Mock outputs are tagged and excluded from real evidence merging. They must not be interpreted as scientific evidence. The individual scripts remain usable directly, for example `python output/v2/code/t4_llm_extract.py --estimate --docs 50`.
+
+Do not commit API keys, copyrighted PDFs, private reviewer workbooks or restricted research data.
+
+### Reproducing the original study
+
+The study corpus and several external inputs are not distributed. [docs/REPRODUCING_THE_STUDY.md](docs/REPRODUCING_THE_STUDY.md) lists, stage by stage, what is required, who holds it and what depends on expert judgement.
+
+### Tests
+
+```bash
+python -m pytest tests
+```
+
+The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hallucination guards (positive and negative cases), ingestion, an end-to-end run on a generated PDF, and an equivalence check between the original release (`71e6f1f`) and this revision. The legacy tests in `output/v2/code/` still need corpus-derived data that is not distributed and are not part of this suite.
 
 ## Human validation
 
-The blank workbooks in `validation_templates/` are those given to the assessors. Instructions are in French inside each
-workbook (unchanged) and in English in [`docs/VALIDATION_INSTRUCTIONS_EN.md`](docs/VALIDATION_INSTRUCTIONS_EN.md).
-Severity categories (T6) and confidence (T8) become final **only** after a human decision; without it a substance is
-reported as non-prioritisable rather than given a default class.
+![Two reviewers independently assess the same evidence and their judgments are compared using the kappa coefficient.](assets/human-validation.png)
 
-## LLM models and prompt versioning
+*Illustration of the blinded LLM extraction agreement protocol. No measured agreement value is depicted.*
 
-* Prompt: `prompts/t4-llm-prompt-1.0.txt`, version string `t4-llm-prompt-1.0`, SHA-256
-  `fbc721d0e1081c70ac8f50339bb47d0658086f7c690d84a195ca3d658eecc21b`. Changing the prompt requires a new version string
-  (the response cache is keyed on it), and the test `tests/test_llm_hallucination_guards.py` fails if the file and the code diverge.
-* Model of the study: `gpt-4o-mini-2024-07-18` at temperature 0 (`T4_LLM_MODEL`). Provider and returned model version are written to
-  `reports/t4_llm_runs.jsonl` for every run.
-* LLM output is never trusted: a record is kept only if its passage is verbatim in the cited block, the chemical appears in the
-  passage, the value is present, regulatory-limit wording is not read as an occurrence, and the substance resolves in the dictionary.
-  These guards are unit-tested with positive and negative cases.
+Human validation is integral to the research design. The repository provides blank assessment workbooks to make the validation criteria and experimental design inspectable. The published copies exclude completed judgments and reviewer information.
 
-## Reproducibility and its limits
+| Protocol | Sample | Purpose |
+| --- | ---: | --- |
+| [Blinded LLM precision](validation_templates/Validation_aveugle_LLM_50.xlsx) | 50 records | Independent judgments by two assessors; precision and Cohen's κ |
+| [Table precision, rules v1.1](validation_templates/Validation_T4_tableaux_v1.1_2026-10-09.xlsx) | 50 + 20 records | Random precision sample and targeted food/MRL check |
+| [Complementary table regions](validation_templates/Validation_aveugle_tableaux_v1.1_complement_regions.xlsx) | 16 records | Additional caption-anchored records for per-mode assessment |
+| [Recall](validation_templates/Validation_rappel_recall.xlsx) | 30 tables + 30 passages | Independent identification of eligible evidence items before comparison with extracted records |
+| [Canadian analyte mapping](validation_templates/Validation_correspondances_a_confirmer_27.xlsx) | 27 rows | Expert review of substance correspondences |
+| [LLM-only gate verification](validation_templates/Verification_portes_LLM.xlsx) | 10 records | Targeted, non-blinded verification; separate from random precision estimates |
 
-* **Unchanged science.** `scripts/compare_with_baseline.py` (also run by the test suite) diffs `output/v2/code` against the original
-  commit `71e6f1f` — only `paths_v2.py` differs, to allow output redirection with unchanged defaults — and compares T1, T1b, T3 and T4
-  outputs of a synthetic document produced by the original and the revised code: identical.
-* **LLM non-determinism.** Hosted models are updated and temperature 0 does not guarantee identical answers. The cache records
-  provider, model and returned model version; results obtained with another model version may differ.
-* **Publisher re-issues.** The same article may be re-rendered by its publisher; a changed checksum is reported as a warning, not an error.
-* **External data.** T5–T8 cannot be rerun from this repository: see the reproduction guide.
-* **Known limits of the original code** that were left untouched on purpose are listed in `docs/CHANGELOG.md`.
+The blinded sampling procedure uses seed `20261211`. Missing judgments are reported rather than imputed. The workbook instructions are in French (unchanged); an English translation is in [docs/VALIDATION_INSTRUCTIONS_EN.md](docs/VALIDATION_INSTRUCTIONS_EN.md).
 
-## Licence
+See [workbook generation](Article1/revision/build_blind_workbooks.py), [mapping workbook generation](Article1/revision/build_pending_mappings_workbook.py) and [validation scoring](Article1/revision/score_blind_workbooks.py) for the implemented procedures.
 
-Code: [MIT](LICENSE). Validation templates and documentation: [CC BY 4.0](LICENSE-CC-BY-4.0.md). Third-party documents
-referenced by the manifests keep their own licences, recorded per document; they are not part of this repository.
+## Data availability and reproducibility
+
+![Three distinct sources — original research corpus, open demonstration corpus and user-provided corpus — feeding the same framework and producing traceable evidence.](assets/reproducibility.png)
+
+*Reuse architecture. The demonstration corpus is provided as a manifest of individually licensed documents that `ingest.py` fetches from their publishers; the ingestion workflow is implemented. No third-party PDF is stored in the repository.*
+
+| Resource | Availability |
+| --- | --- |
+| Source code, extraction prompt and evidence schemas | Included |
+| Blank validation workbooks | Included |
+| Original source PDFs | Not redistributed owing to third-party copyright restrictions |
+| Full extracted evidence records | Not included in this repository |
+| Completed reviewer workbooks and expert decisions | Not included |
+| Canadian exposure master file and other study-specific inputs | Not included |
+| Study results | Manuscript and accompanying supplementary material, subject to publication status |
+| Demonstration corpus | Manifest of 17 open-access documents with individually verified licences ([data/demo_manifest.csv](data/demo_manifest.csv)); PDFs are fetched at run time, three are official links only |
+| Research-corpus checksum inventory | Header only ([data/research_corpus_manifest.csv](data/research_corpus_manifest.csv)); to be completed by the authors |
+
+Researchers can investigate the implementation and run applicable modules using material they are authorized to process. Access to the same input corpus, extraction responses, external data and expert decisions is necessary to reproduce the original study's numerical results.
+
+An open-access link does not itself establish redistribution permission. Each demonstration document carries its own verified licence and permission in the manifest; `ingest.py` fetches automatically only documents whose licence allows it, and the demonstration corpus is kept separate from the original study corpus. See [docs/DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md).
+
+## Repository map
+
+```text
+foods-chemical-hazard-prioritization/
+├── assets/                     README illustrations
+├── Article1/revision/          Revision analyses and validation scripts
+├── data/                       Demo and research corpus manifests
+├── demo/                       Seed-only substance dictionary for the demo
+├── docs/                       Reproduction, ingestion, data availability, changelog, release checklist
+├── ingestion/                  Ingestion library
+├── output/v2/
+│   ├── code/                   Original analysis pipeline (unchanged except paths_v2.py)
+│   └── schema/                 Schema, vocabularies and data dictionary
+├── pipeline_runner/            Thin wrappers used by run_pipeline.py
+├── prompts/                    Exact LLM system prompt, t4-llm-prompt-1.0
+├── scripts/                    Demo manifest builder, original-vs-revised comparison
+├── tests/                      Test suite on synthetic fixtures
+├── validation_templates/       Blank validation workbooks
+├── ingest.py                   Corpus ingestion CLI
+├── run_pipeline.py             Unified entry point
+├── requirements.txt
+├── CITATION.cff
+├── .zenodo.json
+├── LICENSE
+├── LICENSE-CC-BY-4.0.md
+└── README.md
+```
+
+The [revision analyses](Article1/revision/) include sensitivity analyses, ranking without nutrients, supplementary figures and blinded validation scoring. The supplementary-table builders are in [output/v2/code](output/v2/code/).
+
+## Unchanged methodology
+
+The methodology of the manuscript is unchanged in this revision: of the files under `output/v2/code/` and `output/v2/schema/`, only `paths_v2.py` differs from the original release (optional output-redirection variables, identical defaults). `python scripts/compare_with_baseline.py` checks this and compares the preprocessing, tagging and table-extraction outputs of the original and revised code on a synthetic document. See [docs/CHANGELOG.md](docs/CHANGELOG.md).
+
+## Scientific scope and limitations
+
+The framework supports evidence-based chemical hazard prioritization. Its ordinal output should not be interpreted as an absolute estimate of individual health risk or as a regulatory determination. Literature coverage, source quality, extraction performance, external exposure data and expert decisions can affect results.
+
+The README artwork is AI-generated explanatory material. It is schematic, not a presentation of measured performance, molecular identification or scientific results. Consult the methodology and source code for formal definitions and quantitative analyses.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). Please cite the article once published. No DOI is assigned yet; it will be minted by Zenodo
-when the authors publish the release.
+**Nassima Rabhi · Abdelbasset Atia · Francis Beaudry · Sylvain Quessy**
+
+If you use the framework, please cite the software using [CITATION.cff](CITATION.cff) and the accompanying manuscript once published:
+
+> An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus. *Foods*.
+
+A version-specific archived DOI may be added when the authors publish a verified Zenodo release (see [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md)). No DOI is asserted here.
+
+## License
+
+- **Code:** [MIT License](LICENSE).
+- **Validation templates and documentation:** [CC BY 4.0](LICENSE-CC-BY-4.0.md), subject to any third-party rights in source excerpts.
+- **Third-party materials:** remain subject to their respective licenses. The repository's licenses do not grant permission to redistribute copyrighted publications.
+
+---
+
+<p align="center">
+  <sub>Designed to support transparent, traceable and reproducible food chemical hazard research.</sub>
+</p>
