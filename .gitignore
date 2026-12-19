@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.env
+.venv/
+~$*
+*.pdf
+revue de litirature 2 classés/
+output/v2/data/
+output/v2/cache/
+output/v2/reports/
+output/v2/validation/
+output/v2/tables_a_soumettre/
+output/v2/schema/examples/
+Article1/revision/out/
+Article1/revision/validation/
+Article1/_txt/

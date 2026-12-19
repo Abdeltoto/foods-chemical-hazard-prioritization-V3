@@ -1,0 +1,166 @@
+# T6 — Règles de gravité. Échelle Anses de A à G, utilisée telle quelle.
+#
+# Source : Anses (2020), Méthodologie de hiérarchisation des dangers biologiques
+# et chimiques dans les aliments. Document du corpus Dfeb6bcf351.
+#   - définitions : pages 108–109 (figure 14)
+#   - exemples déjà classés : annexe 3.f, pages 344–346
+#
+# Aucune note n'est calculée. La lettre entre directement dans la grille 7 × 7.
+# Le champ score_anses_doc est l'ancien score Anses, gardé seulement pour mémoire.
+# Une substance non retenue, ou sans donnée suffisante, n'est pas mise en G ni à 0.
+#
+# Lecture par t6_severity.py, dans cet ordre :
+#   1. Si l'Anses a déjà publié la catégorie (liste « published », règle P1),
+#      on la reprend avec la phrase citée.
+#   2. Sinon l'arbre est appliqué de haut en bas au texte de l'effet critique,
+#      celui qui a servi à fixer la valeur toxicologique. La première règle
+#      dont la condition est vraie l'emporte.
+#   3. Chaque proposition est relue par un humain. Seule une catégorie validée
+#      entre dans la grille.
+
+version: "2.0"
+date: "2026-10-09"
+source_document: {doc_id: Dfeb6bcf351, pages_definitions: [108, 109], pages_examples: [344, 345, 346]}
+
+# Lettres de gravité, de A (la plus grave) à G (la moins grave parmi les dangers retenus).
+categories:
+  A: {score_anses_doc: 1000, level: "Sévérité la plus élevée", page: 108,
+      definition: "substances cancérogènes génotoxiques agissant par un mécanisme dit « sans seuil », ou des substances induisant un effet létal immédiat (cas de certaines biotoxines marines)"}
+  B: {score_anses_doc: 200, level: "Très élevée", page: 108,
+      definition: "substances cancérogènes non génotoxiques et/ou toxiques pour la reproduction et/ou toxiques pour le développement, agissant par un mécanisme avec seuil (...) et qui s’accumulent dans l’organisme"}
+  C: {score_anses_doc: 100, level: "Élevée", page: 108,
+      definition: "substances cancérogènes non génotoxiques et/ou toxiques pour la reproduction et/ou toxiques pour le développement, agissant par un mécanisme avec seuil (...) et ne s’accumulant pas dans l’organisme"}
+  D: {score_anses_doc: 20, level: "Élevée à intermédiaire", page: 109,
+      definition: "substances immunotoxiques, neurotoxiques ou toxiques pour un organe spécifique et qui sont polluant organique persistant ou qui s’accumulent dans l’organisme. On entend par polluant organique persistant, les substances ayant été incluses dans la liste de la convention de Stockholm"}
+  E: {score_anses_doc: 10, level: "Intermédiaire", page: 109,
+      definition: "substances immunotoxiques, neurotoxiques ou toxiques pour un organe spécifique mais ne s’accumulant pas dans l’organisme"}
+  F: {score_anses_doc: 2, level: "Faible", page: 109,
+      definition: "substances induisant un autre type d’effet physiologique ou biologique que ceux décrits dans les catégories précédentes qui soit non réversible"}
+  G: {score_anses_doc: 1, level: "Sévérité la plus faible parmi les dangers retenus", page: 109,
+      definition: "substances induisant un autre type d’effet physiologique ou biologique que ceux décrits dans les catégories précédentes mais réversible"}
+
+# Choix de l'effet, comme l'écrit l'Anses (p. 108) :
+#   - on retient l'effet qui a servi à fixer la valeur toxicologique ;
+#   - si une valeur couvre plusieurs effets, le plus grave l'emporte
+#     (l'arbre est lu de haut en bas, la première règle vraie gagne) ;
+#   - si des valeurs existent pour plusieurs populations, on garde la note
+#     (champ population_note) et on propose la catégorie la plus grave.
+
+# Catégories déjà publiées par l'Anses (règle P1). La phrase « quote » est citée telle quelle.
+# substance_ids vide : le nom n'est pas dans le dictionnaire, la ligne est documentée mais non appliquée.
+published:
+  - {anses_name: "aflatoxines", substance_ids: ["CAS:1162-65-8"], category: A, page: 344,
+     quote: "Par conséquent les aflatoxines sont classées dans la catégorie A."}
+  - {anses_name: "acrylamide", substance_ids: ["CAS:79-06-1"], category: A, page: 344,
+     quote: "Au regard de ce mode d’action l’acrylamide est classé en catégorie A.",
+     note: "Anses also classes the non-cancer effect of acrylamide in E (« l’acrylamide est classée en catégorie E en l’absence d’accumulation dans l’organisme »); most severe retained, as in Tableau 23."}
+  - {anses_name: "PBB", substance_ids: [], category: B, page: 344,
+     quote: "Les PBB s’accumulant dans les tissus adipeux, ils sont classés en catégorie B.", note: "not in the T3 dictionary"}
+  - {anses_name: "7-PBDE", substance_ids: ["GRP:polybrominated-diphenyl-ethers"], category: B, page: 344,
+     quote: "Les PBDE s’accumulant dans les tissus adipeux compte tenu de leur lipophilicité, ils sont classés en catégories B."}
+  - {anses_name: "DEHP", substance_ids: ["CAS:117-81-7"], category: C, page: 344,
+     quote: "Le DEHP ne présentant pas de caractère accumulatif, il est classé en catégorie C."}
+  - {anses_name: "baryum", substance_ids: ["CAS:7440-39-3"], category: E, page: 344,
+     quote: "En l’absence d’accumulation démontrée, le baryum est classé en catégorie E."}
+  - {anses_name: "benzophénone", substance_ids: [], category: E, page: 344,
+     quote: "En l’absence d’accumulation démontrée, la benzophénone est classée en catégorie E.", note: "not in the T3 dictionary"}
+  - {anses_name: "ions perchlorate", substance_ids: ["CAS:14797-73-0"], category: G, page: 344,
+     quote: "Par conséquent les ions perchlorate sont classés en catégorie G."}
+  - {anses_name: "méthylmercure", substance_ids: ["CAS:16056-34-1"], category: B, page: 345,
+     quote: "Par ailleurs, le méthylmercure s’accumule, par conséquent, le méthyl mercure est classé en catégorie B."}
+  - {anses_name: "plomb", substance_ids: ["CAS:7439-92-1"], category: B, page: 345,
+     quote: "Par conséquent, pour cette population le plomb est classé en catégorie B.",
+     population_note: "B for children (neurodevelopment); D for adults (« Sur la base de ces effets pertinents pour l’adulte, le plomb est classé en catégorie D. »)"}
+  - {anses_name: "bisphénol A", substance_ids: ["CAS:80-05-7"], category: C, page: 345,
+     quote: "Sur la base des effets sur la reproduction (développement de la glande mammaire), le bisphénol A ne s’accumulant pas dans l’organisme est classé en catégorie C."}
+  - {anses_name: "PCDD/F", substance_ids: ["GRP:dioxins"], category: B, page: 345,
+     quote: "Sur la base de ces effets retenus sur la reproduction comme point de départ toxicologique et sur le fait que les PCDD/F s’accumulent dans l’organisme, les PCDD/F sont classés en catégorie B."}
+  - {anses_name: "PCB-NDL", substance_ids: ["GRP:polychlorinated-biphenyls"], category: B, page: 346,
+     quote: "Par conséquent les PCB-NDL sont classés en catégorie B.",
+     note: "Anses classes the non-dioxin-like PCBs; the dictionary group covers all PCBs (DL PCBs are assessed with PCDD/F, also B)."}
+  - {anses_name: "cadmium", substance_ids: ["CAS:7440-43-9"], category: D, page: 346,
+     quote: "Par ailleurs, le cadmium s’accumule dans l’organisme (notamment le cortex rénal et les os), en conséquence, le cadmium est classé en catégorie D."}
+  - {anses_name: "patuline", substance_ids: ["CAS:149-29-1"], category: E, page: 346,
+     quote: "Par conséquent, la patuline ne s’accumulant pas dans l’organisme est classée en catégorie E."}
+  - {anses_name: "argent", substance_ids: [], category: F, page: 346,
+     quote: "Cet effet n’étant pas réversible, l’argent est classé en catégorie F.",
+     note: "elemental silver not in the T3 dictionary (only silver nanoparticles, a different hazard)"}
+
+# Mots cherchés dans le texte de l'effet critique (anglais, textes Chemi et corpus).
+# Avant la recherche, une phrase niée est retirée, du mot de négation jusqu'au
+# prochain point, point-virgule ou barre. Exemple retiré : « is not genotoxic ».
+# « no_effect » est cherché dans le texte original, avant ce retrait.
+negation: '\b(not|no evidence of|unlikely to be|non-|lack of|absence of)\s*[^.;|]*'
+# Chaque nom ci-dessous est une famille de mots. Le texte de la règle (« if »)
+# s'en sert tel quel : ne pas traduire ces noms.
+predicates:
+  cancer: '\b(cancer\w*|carcinog\w*|tumou?r\w*|neoplas\w*|carcinoma\w*|adenoma\w*|sarcoma\w*|leukaemi\w*|leukemi\w*|lymphoma\w*|oncogen\w*)'
+  genotoxic: '\b(genotox\w*|mutagen\w*|clastogen\w*|DNA[- ]adduct\w*|DNA damage|non[- ]threshold|without (a )?threshold)'
+  lethal_immediate: '\b(death|lethal\w*|mortality|paraly\w*)'
+  repro_dev: '\b(reproduct\w*|fertilit\w*|infertil\w*|sperm\w*|testi(s|cular|cle)\w*|ovar\w*|oestrous|estrous|gestation\w*|pregnan\w*|f(o)?etal|f(o)?etus\w*|f(o)?etotox\w*|embryo\w*|teratogen\w*|malformation\w*|developmental|neurodevelopment\w*|offspring|pups?\b|litters?\b|stillbirth\w*|resorption\w*|ossification|birth weight|perinatal|postnatal|mammary gland development|micromelia|microfetalis)'
+  organ_neuro_immuno: '\b(neuro\w*|CNS|central nervous|nervous system|cholinesterase|ChE|AChE|AcH inhibitor|brain|behavio\w*|seizure\w*|convulsion\w*|immun\w*|liver|hepat\w*|kidney\w*|renal|nephr\w*|proteinuria|thyroid|adrenal|spleen|splenic|blood|ha?ematolog\w*|ha?emat\w*|ana?emia|erythrocyte\w*|RBC|ha?emoglobin|hemopoiesis|platelet\w*|bone\w*|osteo\w*|cardi\w*|myocard\w*|heart|vascular|lung\w*|pulmonary|respiratory|stomach|gastro\w*|intestin\w*|bladder|pancrea\w*|ocular|eye\w*|cataract\w*|retina\w*|hearing|skin lesion\w*|keratosis|hyperkeratosis|organ toxicity|target organ\w*|lesion\w*|necrosis|hypertrophy|hyperplasia)'
+  other_irreversible: '\b(pigmentation|hyperpigmentation|argyri\w*|fluorosis|discolou?ration|irreversible)'
+  other_reversible: '\b(body[- ]?weights?|weight gains?|food consumption|reversible|transient|enzyme induction|clinical chemistry)'
+  no_effect: '^\s*(no (observed|adverse)? ?effects?( observed)?|none)\s*[.;]?\s*$'
+
+# Accumulation : elle sépare B de C, et D de E.
+# Sans preuve d'accumulation, la substance est traitée comme non accumulable
+# (formule Anses : « en l'absence d'accumulation démontrée »).
+accumulation:
+  # Polluants de la convention de Stockholm (annexes A à C, COP 2023).
+  # Les noms sont reliés au dictionnaire T3.
+  stockholm_pop:
+    - aldrin
+    - chlordane
+    - chlordecone
+    - DDT
+    - dicofol
+    - dieldrin
+    - endrin
+    - endosulfan
+    - heptachlor
+    - hexabromobiphenyl
+    - hexabromocyclododecane
+    - hexachlorobenzene
+    - hexachlorobutadiene
+    - alpha-hexachlorocyclohexane
+    - beta-hexachlorocyclohexane
+    - lindane
+    - methoxychlor
+    - mirex
+    - pentachlorobenzene
+    - pentachlorophenol
+    - polychlorinated biphenyls
+    - polychlorinated naphthalenes
+    - polybrominated diphenyl ethers
+    - dioxins
+    - furans
+    - 2,3,7,8-TCDD
+    - PFOS
+    - PFOA
+    - PFHxS
+    - toxaphene
+    - short-chain chlorinated paraffins
+    - dechlorane plus
+  # Accumulation écrite par l'Anses dans l'annexe 3.f, hors liste de Stockholm.
+  stated_by_anses:
+    - {name: cadmium, page: 346}
+    - {name: lead, page: 345}
+    - {name: methylmercury, page: 345}
+
+# Arbre, lu de haut en bas. La première condition vraie fixe la catégorie.
+# « accumulates » est vrai si la substance est dans la liste de Stockholm
+# ou si l'Anses a écrit qu'elle s'accumule.
+# N1 : le texte dit qu'il n'y a pas d'effet. X0 : aucune règle ne s'applique.
+# Dans les deux cas, un humain décide. La substance n'est pas classée G par défaut.
+tree:
+  - {id: A1, category: A, if: "cancer and genotoxic"}
+  - {id: A2, category: A, if: "family == 'marine_biotoxin' and lethal_immediate"}
+  - {id: B1, category: B, if: "(cancer or repro_dev) and accumulates"}
+  - {id: C1, category: C, if: "(cancer or repro_dev) and not accumulates"}
+  - {id: D1, category: D, if: "organ_neuro_immuno and accumulates"}
+  - {id: E1, category: E, if: "organ_neuro_immuno and not accumulates"}
+  - {id: F1, category: F, if: "other_irreversible"}
+  - {id: G1, category: G, if: "other_reversible"}
+  - {id: N1, category: none, if: "no_effect", note: "no adverse effect stated; outside the A–G scale, a human decides (category or T5 reassessment)"}
+  - {id: X0, category: NR, if: "otherwise", note: "no rule fired: expert judgment required (Anses p. 108)"}

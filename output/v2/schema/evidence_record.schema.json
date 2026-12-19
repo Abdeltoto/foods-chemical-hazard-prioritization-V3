@@ -1,0 +1,487 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evidence_record.schema.json",
+  "title": "Evidence record — AI-assisted food chemical risk assessment",
+  "description": "One record per extracted value. Absent information is 'NR'.",
+  "version": "2.0.0",
+  "type": "object",
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Unique identifier of the record"
+    },
+    "doc_id": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Document identifier from T1 (`documents.csv`, canonical document)"
+    },
+    "year": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Publication year as reported (from T1)"
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "1-based PDF page where the passage appears"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "text",
+        "table_ruled",
+        "table_region"
+      ],
+      "description": "Where the value was read: running text, ruled table, caption-anchored table region"
+    },
+    "table_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "`table_id` (T1) or `region_id` (T1b) when source_type is a table"
+    },
+    "section": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Section heading of the passage (from T1)"
+    },
+    "source_passage": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Verbatim passage containing the value (≥ 15 characters)"
+    },
+    "context_passage": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Verbatim supporting context: table caption, column header, footnote"
+    },
+    "chemical_raw": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Substance name exactly as written"
+    },
+    "chemical_canonical": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Harmonized substance name (T3)"
+    },
+    "cas": {
+      "type": "string",
+      "minLength": 1,
+      "description": "CAS registry number, checksum-valid"
+    },
+    "family": {
+      "type": "string",
+      "enum": [
+        "metal_element",
+        "mycotoxin",
+        "pesticide",
+        "veterinary_drug",
+        "persistent_organic_pollutant",
+        "pfas",
+        "food_contact_material",
+        "process_contaminant",
+        "natural_plant_toxin",
+        "marine_biotoxin",
+        "food_additive",
+        "nitrate_nitrite",
+        "radionuclide",
+        "microplastic",
+        "other",
+        "NR"
+      ],
+      "description": "Harmonized chemical family"
+    },
+    "synonyms": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Pipe-separated synonyms (T3)"
+    },
+    "regulatory_designation": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Regulatory designation as written (e.g. IARC Group 1, EU MRL)"
+    },
+    "food_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Food matrix exactly as written"
+    },
+    "food_category": {
+      "type": "string",
+      "enum": [
+        "cereals",
+        "dairy",
+        "meat",
+        "fish_seafood",
+        "eggs",
+        "fruit",
+        "vegetables",
+        "legumes",
+        "nuts_seeds",
+        "oils_fats",
+        "sugar_confectionery",
+        "non_alcoholic_beverages",
+        "alcoholic_beverages",
+        "coffee_tea_cocoa",
+        "spices_herbs",
+        "infant_foods",
+        "drinking_water",
+        "food_supplements",
+        "composite_foods",
+        "total_diet",
+        "animal_feed",
+        "food_contact_material",
+        "other",
+        "NR"
+      ],
+      "description": "Harmonized food category"
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Country or region as written"
+    },
+    "processing_stage": {
+      "type": "string",
+      "enum": [
+        "raw",
+        "processed",
+        "cooked",
+        "ready_to_eat",
+        "packaged",
+        "as_consumed",
+        "other",
+        "NR"
+      ],
+      "description": "Food-processing stage when reported"
+    },
+    "population_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Population exactly as written"
+    },
+    "population_category": {
+      "type": "string",
+      "enum": [
+        "general_population",
+        "adults",
+        "elderly",
+        "adolescents",
+        "children",
+        "toddlers",
+        "infants",
+        "pregnant_women",
+        "women_childbearing_age",
+        "high_consumers",
+        "occupational",
+        "animals",
+        "other",
+        "NR"
+      ],
+      "description": "Harmonized population category"
+    },
+    "variable": {
+      "type": "string",
+      "enum": [
+        "concentration",
+        "occurrence_rate",
+        "ADI",
+        "TDI",
+        "TWI",
+        "PTWI",
+        "PTMI",
+        "ARfD",
+        "RfD",
+        "NOAEL",
+        "LOAEL",
+        "BMD",
+        "BMDL",
+        "POD",
+        "MRL",
+        "ML",
+        "EDI",
+        "consumption",
+        "body_weight",
+        "HQ",
+        "MOE",
+        "critical_effect",
+        "target_organ",
+        "carcinogenicity",
+        "genotoxicity",
+        "reproductive_toxicity",
+        "developmental_toxicity",
+        "neurotoxicity",
+        "immunotoxicity",
+        "organ_toxicity"
+      ],
+      "description": "What the value is"
+    },
+    "statistic": {
+      "type": "string",
+      "enum": [
+        "single",
+        "mean",
+        "median",
+        "P50",
+        "P90",
+        "P95",
+        "P97.5",
+        "P99",
+        "min",
+        "max",
+        "sd",
+        "NR"
+      ],
+      "description": "Summary statistic of the value"
+    },
+    "value_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Value exactly as written, e.g. `1.2 × 10−3`, `<LOD`, `Group 2B`"
+    },
+    "value_qualifier": {
+      "type": "string",
+      "enum": [
+        "=",
+        "<",
+        ">",
+        "<=",
+        ">=",
+        "~",
+        "NR"
+      ],
+      "description": "Qualifier written with the value"
+    },
+    "value_numeric": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "const": "NR"
+        }
+      ],
+      "description": "Parsed number in the original unit"
+    },
+    "unit_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unit exactly as written"
+    },
+    "value_harmonized": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "const": "NR"
+        }
+      ],
+      "description": "Value converted to `unit_harmonized`"
+    },
+    "unit_harmonized": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical unit for the dimension (see units.py)"
+    },
+    "harmonization_note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "How the conversion was done, or why it was not"
+    },
+    "n_samples": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "const": "NR"
+        }
+      ],
+      "description": "Number of samples analysed"
+    },
+    "n_positive": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "const": "NR"
+        }
+      ],
+      "description": "Number of samples above LOD/LOQ"
+    },
+    "lod_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Limit of detection with its unit, as written"
+    },
+    "loq_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Limit of quantification with its unit, as written"
+    },
+    "nd_treatment": {
+      "type": "string",
+      "enum": [
+        "lower_bound",
+        "middle_bound",
+        "upper_bound",
+        "excluded",
+        "other",
+        "NR"
+      ],
+      "description": "Handling of non-detects"
+    },
+    "data_type": {
+      "type": "string",
+      "enum": [
+        "measured",
+        "modelled",
+        "regulatory"
+      ],
+      "description": "Measured, modelled or regulatory"
+    },
+    "model": {
+      "type": "string",
+      "enum": [
+        "deterministic",
+        "probabilistic",
+        "NR"
+      ],
+      "description": "Exposure model, when variable is EDI"
+    },
+    "effect_raw": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Health effect / organ / classification text, as written"
+    },
+    "ambiguity_flag": {
+      "type": "boolean",
+      "description": "True if the record is ambiguous"
+    },
+    "ambiguity_note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Required when ambiguity_flag is true"
+    },
+    "extraction_method": {
+      "type": "string",
+      "enum": [
+        "llm",
+        "rule",
+        "manual"
+      ],
+      "description": "LLM, rule or manual"
+    },
+    "extractor": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Model name + version, rule id, or annotator"
+    },
+    "extracted_at": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "ISO-8601 timestamp"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "extracted",
+        "verified",
+        "corrected",
+        "rejected"
+      ],
+      "description": "Lifecycle status (§16)"
+    },
+    "verified_by": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human verifier; required when status is verified or corrected"
+    },
+    "verified_at": {
+      "type": "string",
+      "minLength": 1,
+      "description": "ISO-8601 timestamp of verification"
+    },
+    "schema_version": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "const": "NR"
+      },
+      "description": "Version of this schema"
+    }
+  },
+  "required": [
+    "record_id",
+    "doc_id",
+    "year",
+    "page",
+    "source_type",
+    "table_id",
+    "section",
+    "source_passage",
+    "context_passage",
+    "chemical_raw",
+    "chemical_canonical",
+    "cas",
+    "family",
+    "synonyms",
+    "regulatory_designation",
+    "food_raw",
+    "food_category",
+    "country",
+    "processing_stage",
+    "population_raw",
+    "population_category",
+    "variable",
+    "statistic",
+    "value_raw",
+    "value_qualifier",
+    "value_numeric",
+    "unit_raw",
+    "value_harmonized",
+    "unit_harmonized",
+    "harmonization_note",
+    "n_samples",
+    "n_positive",
+    "lod_raw",
+    "loq_raw",
+    "nd_treatment",
+    "data_type",
+    "model",
+    "effect_raw",
+    "ambiguity_flag",
+    "ambiguity_note",
+    "extraction_method",
+    "extractor",
+    "extracted_at",
+    "status",
+    "verified_by",
+    "verified_at",
+    "schema_version"
+  ],
+  "additionalProperties": false
+}
