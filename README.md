@@ -156,7 +156,7 @@ The study corpus and several external inputs are not distributed. [docs/REPRODUC
 python -m pytest tests
 ```
 
-The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hallucination guards (positive and negative cases), ingestion, an end-to-end run on a generated PDF, and an equivalence check between the original release (`71e6f1f`) and this revision. The legacy tests in `output/v2/code/` still need corpus-derived data that is not distributed and are not part of this suite.
+The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hallucination guards (positive and negative cases), ingestion, an end-to-end run on a generated PDF, and an equivalence check between the original release (`07cf2aa`) and this revision. The legacy tests in `output/v2/code/` still need corpus-derived data that is not distributed and are not part of this suite.
 
 ## Human validation
 

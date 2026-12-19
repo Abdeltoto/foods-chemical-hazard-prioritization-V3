@@ -1,7 +1,7 @@
 # Changelog
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the release plan in
-`docs/RELEASE_CHECKLIST.md`. The original release is commit `71e6f1f` (manuscript foods-4763513).
+`docs/RELEASE_CHECKLIST.md`. The original release is commit `07cf2aa` (manuscript foods-4763513).
 
 ## [1.0.0] — prepared, not published
 
