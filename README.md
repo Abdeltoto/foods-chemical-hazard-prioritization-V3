@@ -35,6 +35,10 @@ The public repository provides the analytical code, the versioned extraction pro
 
 *Conceptual overview; the complete methodology includes preprocessing, substance normalization, exposure estimation, expert decisions and sensitivity analyses. The matrix icon is illustrative.*
 
+![Animated schematic of the framework: documents are parsed, read in parallel by an LLM (text) and deterministic rules (tables), validated, combined in a 7 by 7 ordinal matrix and supervised by experts.](assets/framework-overview.gif)
+
+*Animated overview of the same workflow. Schematic only: it depicts no data, no measured performance and no study results.*
+
 <details>
 <summary>Detailed executable workflow (what <code>run_pipeline.py</code> runs, and what it skips)</summary>
 
