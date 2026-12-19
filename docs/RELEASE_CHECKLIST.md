@@ -16,7 +16,7 @@ Status: **prepared, not released.** No tag was created, no Zenodo deposit was ma
 - [ ] **Corpus statement.** `data/research_corpus_manifest.csv` is empty. Decide whether to publish the checksum inventory (identifiers, checksums, optionally file names) of the
       2,458-document corpus, using `python ingest.py --inventory ... [--no-filenames]`.
 - [ ] **Third-party material.** Confirm that the demonstration manifest (metadata only) is acceptable to publish; review `docs/DATA_AVAILABILITY.md`.
-- [ ] **CI green** on the default branch (Python 3.11 and 3.13), then merge `improve/reproducibility-fair`.
+- [ ] **CI green** on the default branch (Python 3.12 and 3.13), then merge `improve/reproducibility-fair`.
 
 ## Steps once approved
 1. Merge the branch, update the points above, run `python -m pytest tests` and `cffconvert --validate`.
