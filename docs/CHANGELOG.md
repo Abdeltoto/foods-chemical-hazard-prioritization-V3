@@ -23,7 +23,7 @@ revised code on the same synthetic document (identical; report in `docs/baseline
 - `pipeline_runner/`: `shims/t3_tag_corpus_no_v1.py` and `compat.py` (see "Workarounds").
 - `tests/` (61 tests): units and value parsing (positive, negative, missing, wrong units), ordinal grids and priority matrix, LLM hallucination
   guards, ingestion, end-to-end run on a generated PDF, `run_pipeline.py`, original-vs-revised equivalence.
-- `.github/workflows/ci.yml`: tests on Python 3.11 and 3.13 without API keys; demo manifest dry run.
+- `.github/workflows/ci.yml`: tests on Python 3.12 and 3.13 without API keys; demo manifest dry run.
 - `docs/`: `REPRODUCING_THE_STUDY.md`, `INGESTION.md`, `DATA_AVAILABILITY.md`, `VALIDATION_INSTRUCTIONS_EN.md`, `IMPROVEMENT_PLAN.md`, `RELEASE_CHECKLIST.md`.
 - README rewritten (objectives, Mermaid workflow, structure, installation, quick start, data availability, validation, prompt versioning, limits).
 

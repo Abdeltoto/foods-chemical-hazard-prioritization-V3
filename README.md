@@ -5,7 +5,7 @@
 # AI-assisted food chemical hazard prioritization
 
 <p align="center">
-  <a href="https://www.python.org/downloads/"><img alt="Python 3.11 to 3.13" src="https://img.shields.io/badge/Python-3.11%E2%80%933.13-526875?style=flat-square"></a>
+  <a href="https://www.python.org/downloads/"><img alt="Python 3.12 to 3.13" src="https://img.shields.io/badge/Python-3.12%E2%80%933.13-526875?style=flat-square"></a>
   <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/Code-MIT-788a70?style=flat-square"></a>
   <a href="LICENSE-CC-BY-4.0.md"><img alt="Documentation: CC BY 4.0" src="https://img.shields.io/badge/Documentation-CC%20BY%204.0-788a70?style=flat-square"></a>
   <a href="CITATION.cff"><img alt="Citation information" src="https://img.shields.io/badge/Citation-CFF-697780?style=flat-square"></a>
@@ -93,7 +93,7 @@ The extraction prompt is versioned as `t4-llm-prompt-1.0`; its exact text is in 
 
 ## Getting started
 
-**Requirements:** Python 3.11 to 3.13 and the dependencies listed in [requirements.txt](requirements.txt).
+**Requirements:** Python 3.12 or 3.13 and the dependencies listed in [requirements.txt](requirements.txt).
 
 ```bash
 git clone https://github.com/Abdeltoto/foods-chemical-hazard-prioritization.git
