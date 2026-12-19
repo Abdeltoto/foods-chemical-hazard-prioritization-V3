@@ -28,6 +28,9 @@ def validate_pdf(data: bytes, min_bytes: int = 1024) -> PdfCheck:
             return PdfCheck(False, reason="HTML page instead of a PDF (login, consent or bot-challenge page); "
                                           "download the file manually from the official URL")
         return PdfCheck(False, reason="missing %PDF- header")
+    if b"%%EOF" not in data[-2048:]:
+        # MuPDF silently repairs truncated files, so a download that was cut short would otherwise pass.
+        return PdfCheck(False, reason="PDF appears truncated (no %%EOF marker at the end); download it again")
     try:
         import fitz  # PyMuPDF, the parser used by T1
     except ImportError:  # pragma: no cover - PyMuPDF is a declared dependency
