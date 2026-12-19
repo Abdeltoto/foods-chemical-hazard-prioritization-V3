@@ -12,7 +12,7 @@ import cairocffi as cairo
 W, H = 1200, 600
 FPS = 12
 DUR = 10.8
-OUT = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/work/frames"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "frames"
 os.makedirs(OUT, exist_ok=True)
 
 BG = (248/255, 245/255, 239/255)
