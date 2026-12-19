@@ -20,6 +20,22 @@ authors:
   - family-names: Quessy
     given-names: Sylvain
     affiliation: "Faculté de médecine vétérinaire, Université de Montréal"
+abstract: "Analysis pipeline, LLM extraction prompt, corpus manifests and blank human validation workbooks accompanying a manuscript on AI-assisted prioritization of chemical hazards in food. Source PDFs, extracted records and completed validation workbooks are not included."
+preferred-citation:
+  type: article
+  title: "An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus"
+  authors:
+    - family-names: Rabhi
+      given-names: Nassima
+    - family-names: Atia
+      given-names: Abdelbasset
+    - family-names: Beaudry
+      given-names: Francis
+    - family-names: Quessy
+      given-names: Sylvain
+  journal: "Foods"
+  status: submitted
+  notes: "MDPI manuscript foods-4763513. Replace this entry with the published reference (volume, year, DOI) once available."
 keywords:
   - food safety
   - chemical hazard prioritization

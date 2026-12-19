@@ -31,8 +31,8 @@ corpus, `*.pdf`, intermediate data and `.env`.
 variables (`FCHP_ROOT`, `FCHP_CORPUS`, `FCHP_DATA`, `FCHP_CACHE`, `FCHP_REPORTS`) and falls back to
 exactly the current values when they are unset, so an existing checkout behaves identically. This is
 the one change inside `output/v2/code/`; it is what allows a demonstration run to write to a separate
-directory instead of overwriting research outputs. Directory creation moves behind a function called
-by the entry point rather than running at import.
+directory instead of overwriting research outputs. Directory creation at import was **kept** (decision taken during
+implementation): moving it would alter the behaviour of every script that imports `paths_v2`, which the plan forbids.
 
 **WP2 — Ingestion (`ingest.py`).** New, no existing file touched. Imports local PDFs, downloads from
 authorised URLs, resolves DOIs through the public Crossref API, computes SHA-256, rejects corrupt

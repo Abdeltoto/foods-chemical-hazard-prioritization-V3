@@ -95,3 +95,13 @@ def test_shipped_demo_manifest_is_consistent():
     assert len({r["doc_key"] for r in rows}) == len(rows)
     # no PDF may ever be committed with the repository
     assert not list(Path(__file__).resolve().parents[1].glob("data/**/*.pdf"))
+
+
+def test_inconsistent_manifest_row_is_never_fetched(tmp_path, monkeypatch):
+    called = []
+    monkeypatch.setattr(core, "download", lambda *a, **k: called.append(a) or (b"", {}))
+    row = registry.empty_row()
+    row.update(doc_key="BAD-1", download_policy="auto", redistribution_permission="unverified",
+               pdf_url="https://example.org/x.pdf", hazard_category="pfas", status="pending", source_type="manifest")
+    res = core.ingest_entries([row], core.Options(out_dir=tmp_path, log=lambda *_: None))
+    assert called == [] and res.rows[0]["status"] == "failed" and res.problems

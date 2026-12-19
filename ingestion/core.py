@@ -236,6 +236,13 @@ def ingest_entries(rows: list[dict], opts: Options) -> Result:
     for r in rows:
         probs = validate_row({**empty_row(), **r}) if r.get("source_type") in (None, "manifest", NR) else []
         problems += [f"{r.get('doc_key', '?')}: {p}" for p in probs]
+        if probs:       # an inconsistent row (e.g. auto download without a verified permission) is never fetched
+            bad = {**empty_row(), **r}
+            bad["status"] = "failed"
+            bad["notes"] = _append(bad.get("notes"), "not fetched, manifest row inconsistent: " + "; ".join(probs))
+            opts.log(f"[rejected  ] {bad.get('doc_key', '?')}: " + "; ".join(probs))
+            done.append(bad)
+            continue
         done.append(process_row(r, opts))
     counts: dict[str, int] = {}
     for r in done:
