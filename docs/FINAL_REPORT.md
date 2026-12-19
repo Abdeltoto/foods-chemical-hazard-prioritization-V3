@@ -1,6 +1,6 @@
 # Final report — reproducibility and FAIR improvements
 
-Branch `improve/reproducibility-fair` (local commits on top of `71e6f1f`; nothing pushed, nothing released).
+Branch `improve/reproducibility-fair` (on top of `07cf2aa`; merged into `main`, nothing tagged or released).
 
 ## 1. Result against the acceptance criteria
 
