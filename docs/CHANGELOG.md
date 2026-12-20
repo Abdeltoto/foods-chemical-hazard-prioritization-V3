@@ -17,10 +17,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 - `SECURITY.md`: supported versions, private reporting through GitHub, scope (API keys, ingestion, rule files, dependencies).
 - `.github/dependabot.yml`: security-only updates for the pinned `requirements.txt`, grouped monthly updates for GitHub Actions.
 - CI job `dependency-audit` runs `pip-audit` on `requirements.txt`.
+- CI restricts the `GITHUB_TOKEN` to `contents: read` (CodeQL `actions/missing-workflow-permissions`).
 - `pytest` 8.3.4 → 9.0.3 (PYSEC-2026-1845). Test-only dependency; no effect on the pipeline or its results.
 
 ### Changed
 - CI runs the test suite on `windows-latest` in addition to `ubuntu-latest`.
+- CI runs on pushes to `main` and on pull requests, instead of twice for every pull-request commit.
 - Code licence changed from MIT to Apache-2.0, with a `NOTICE` file naming the authors; `CITATION.cff`, `.zenodo.json` and the
   README updated. Templates and documentation remain CC BY 4.0.
 
