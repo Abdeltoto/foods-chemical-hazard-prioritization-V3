@@ -13,6 +13,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
   with CRLF and its SHA-256 no longer matched the published value.
 - Repository URL in `README.md` and `CITATION.cff` points to `foods-chemical-hazard-prioritization-V3`.
 
+### Security
+- `SECURITY.md`: supported versions, private reporting through GitHub, scope (API keys, ingestion, rule files, dependencies).
+- `.github/dependabot.yml`: security-only updates for the pinned `requirements.txt`, grouped monthly updates for GitHub Actions.
+- CI job `dependency-audit` runs `pip-audit` on `requirements.txt`.
+- `pytest` 8.3.4 → 9.0.3 (PYSEC-2026-1845). Test-only dependency; no effect on the pipeline or its results.
+
 ### Changed
 - CI runs the test suite on `windows-latest` in addition to `ubuntu-latest`.
 - Code licence changed from MIT to Apache-2.0, with a `NOTICE` file naming the authors; `CITATION.cff`, `.zenodo.json` and the
