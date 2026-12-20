@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.python.org/downloads/"><img alt="Python 3.12 to 3.13" src="https://img.shields.io/badge/Python-3.12%E2%80%933.13-526875?style=flat-square"></a>
-  <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/Code-MIT-788a70?style=flat-square"></a>
+  <a href="LICENSE"><img alt="Code license: Apache 2.0" src="https://img.shields.io/badge/Code-Apache%202.0-788a70?style=flat-square"></a>
   <a href="LICENSE-CC-BY-4.0.md"><img alt="Documentation: CC BY 4.0" src="https://img.shields.io/badge/Documentation-CC%20BY%204.0-788a70?style=flat-square"></a>
   <a href="CITATION.cff"><img alt="Citation information" src="https://img.shields.io/badge/Citation-CFF-697780?style=flat-square"></a>
 </p>
@@ -224,8 +224,9 @@ foods-chemical-hazard-prioritization-V3/
 ├── requirements.txt
 ├── CITATION.cff
 ├── .zenodo.json
-├── LICENSE
-├── LICENSE-CC-BY-4.0.md
+├── LICENSE                     Apache 2.0 (code)
+├── LICENSE-CC-BY-4.0.md        CC BY 4.0 (templates and documentation)
+├── NOTICE
 └── README.md
 ```
 
@@ -253,7 +254,7 @@ A version-specific archived DOI may be added when the authors publish a verified
 
 ## License
 
-- **Code:** [MIT License](LICENSE).
+- **Code:** [Apache License 2.0](LICENSE). Redistributions must keep the [NOTICE](NOTICE) file and state which files were modified.
 - **Validation templates and documentation:** [CC BY 4.0](LICENSE-CC-BY-4.0.md), subject to any third-party rights in source excerpts.
 - **Third-party materials:** remain subject to their respective licenses. The repository's licenses do not grant permission to redistribute copyrighted publications.
 

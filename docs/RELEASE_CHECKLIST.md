@@ -11,7 +11,7 @@ Status: **prepared, not released.** No tag was created, no Zenodo deposit was ma
 - [ ] **`date-released`** in `CITATION.cff` (currently the date of the original metadata) set to the actual release date.
 - [ ] **Reference to the article.** When the article is published, replace `preferred-citation` (status `submitted`) by the final reference and add a
       `related_identifiers` entry (`isSupplementTo`) with its DOI in `.zenodo.json`. Never add a DOI that does not exist yet.
-- [ ] **Licences.** Code MIT; templates and documentation CC BY 4.0. Zenodo accepts one licence per record; MIT is declared and the CC BY 4.0 scope is stated in the description.
+- [ ] **Licences.** Code Apache-2.0 (with `NOTICE`); templates and documentation CC BY 4.0. Zenodo accepts one licence per record; Apache-2.0 is declared and the CC BY 4.0 scope is stated in the description.
       Confirm this is the intended presentation, or split the templates into a separate record.
 - [ ] **Corpus statement.** `data/research_corpus_manifest.csv` is empty. Decide whether to publish the checksum inventory (identifiers, checksums, optionally file names) of the
       2,458-document corpus, using `python ingest.py --inventory ... [--no-filenames]`.

@@ -1,7 +1,7 @@
 {
   "title": "AI-assisted food chemical hazard prioritization: code, prompts and validation templates",
   "upload_type": "software",
-  "description": "Analysis pipeline, LLM extraction prompt and blank human validation workbooks accompanying the manuscript 'An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus' (Foods, MDPI, foods-4763513). Source PDFs, extracted records and completed validation workbooks are not included. Third-party documents referenced by the corpus manifests are not part of this record; each keeps its own licence, recorded per document in data/demo_manifest.csv. Licence boundaries: code under MIT; validation templates and documentation under CC BY 4.0 (the Zenodo licence field accepts a single value, so MIT is declared for the software and the CC BY 4.0 files are identified in LICENSE-CC-BY-4.0.md).",
+  "description": "Analysis pipeline, LLM extraction prompt and blank human validation workbooks accompanying the manuscript 'An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus' (Foods, MDPI, foods-4763513). Source PDFs, extracted records and completed validation workbooks are not included. Third-party documents referenced by the corpus manifests are not part of this record; each keeps its own licence, recorded per document in data/demo_manifest.csv. Licence boundaries: code under Apache-2.0; validation templates and documentation under CC BY 4.0 (the Zenodo licence field accepts a single value, so Apache-2.0 is declared for the software and the CC BY 4.0 files are identified in LICENSE-CC-BY-4.0.md).",
   "creators": [
     {
       "name": "Rabhi, Nassima",
@@ -19,7 +19,7 @@
       "affiliation": "Faculté de médecine vétérinaire, Université de Montréal"
     }
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "access_right": "open",
   "keywords": [
     "food safety",
