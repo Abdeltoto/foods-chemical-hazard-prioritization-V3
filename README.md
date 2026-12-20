@@ -96,8 +96,8 @@ The extraction prompt is versioned as `t4-llm-prompt-1.0`; its exact text is in 
 **Requirements:** Python 3.12 or 3.13 and the dependencies listed in [requirements.txt](requirements.txt).
 
 ```bash
-git clone https://github.com/Abdeltoto/foods-chemical-hazard-prioritization.git
-cd foods-chemical-hazard-prioritization
+git clone https://github.com/Abdeltoto/foods-chemical-hazard-prioritization-V3.git
+cd foods-chemical-hazard-prioritization-V3
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -204,7 +204,7 @@ An open-access link does not itself establish redistribution permission. Each de
 ## Repository map
 
 ```text
-foods-chemical-hazard-prioritization/
+foods-chemical-hazard-prioritization-V3/
 ├── assets/                     README illustrations
 ├── Article1/revision/          Revision analyses and validation scripts
 ├── data/                       Demo and research corpus manifests
