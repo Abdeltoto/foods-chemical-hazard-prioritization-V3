@@ -1,0 +1,19 @@
+version: 2
+updates:
+  # requirements.txt is pinned for reproducibility of the published study:
+  # security updates only, no routine version bumps.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    labels: [dependencies, security]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
+    labels: [dependencies, ci]
