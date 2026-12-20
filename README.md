@@ -227,6 +227,7 @@ foods-chemical-hazard-prioritization-V3/
 ├── LICENSE                     Apache 2.0 (code)
 ├── LICENSE-CC-BY-4.0.md        CC BY 4.0 (templates and documentation)
 ├── NOTICE
+├── SECURITY.md                 How to report a vulnerability
 └── README.md
 ```
 
