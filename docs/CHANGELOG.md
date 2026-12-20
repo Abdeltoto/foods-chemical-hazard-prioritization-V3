@@ -3,6 +3,19 @@
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the release plan in
 `docs/RELEASE_CHECKLIST.md`. The original release is commit `07cf2aa` (manuscript foods-4763513).
 
+## [Unreleased]
+
+### Fixed
+- Windows: `pipeline_runner/shims/t3_tag_corpus_no_v1.py` now calls `t3.main()` under `if __name__ == "__main__":`.
+  Without it, the worker processes started by `t3_tag_corpus.py` re-imported the shim and the stage failed with
+  `BrokenProcessPool`, so `run_pipeline.py` and the synthetic and baseline tests failed on Windows.
+- Windows: `.gitattributes` keeps LF line endings in the checkout. With `core.autocrlf=true`, the prompt file was checked out
+  with CRLF and its SHA-256 no longer matched the published value.
+- Repository URL in `README.md` and `CITATION.cff` points to `foods-chemical-hazard-prioritization-V3`.
+
+### Changed
+- CI runs the test suite on `windows-latest` in addition to `ubuntu-latest`.
+
 ## [1.0.0] — prepared, not published
 
 ### Scientific integrity statement

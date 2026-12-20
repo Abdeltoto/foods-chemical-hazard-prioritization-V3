@@ -15,7 +15,8 @@ import pandas as pd  # noqa: E402
 
 import t3_tag_corpus as t3  # noqa: E402
 
-if not (t3.OUT / "data" / "chemical_mentions.csv").exists():
-    print("note: v1 comparison skipped (output/data/chemical_mentions.csv is not distributed)", flush=True)
-    t3.compare_v1 = lambda ds: pd.DataFrame(columns=["chemical", "v1_docs", "v2_docs", "both", "v1_only", "v2_only"])
-t3.main()
+if __name__ == "__main__":
+    if not (t3.OUT / "data" / "chemical_mentions.csv").exists():
+        print("note: v1 comparison skipped (output/data/chemical_mentions.csv is not distributed)", flush=True)
+        t3.compare_v1 = lambda ds: pd.DataFrame(columns=["chemical", "v1_docs", "v2_docs", "both", "v1_only", "v2_only"])
+    t3.main()
