@@ -32,5 +32,8 @@ def test_no_invented_doi_or_orcid():
 
 def test_licence_boundaries_stated():
     cff, zen = _load()
-    assert set(cff["license"]) == {"MIT", "CC-BY-4.0"}
+    assert set(cff["license"]) == {"Apache-2.0", "CC-BY-4.0"}
+    assert zen["license"] == "Apache-2.0"
+    assert (REPO / "LICENSE").read_text(encoding="utf-8").lstrip().startswith("Apache License")
+    assert (REPO / "NOTICE").exists()
     assert "CC BY 4.0" in zen["description"] and "own licence" in zen["description"]

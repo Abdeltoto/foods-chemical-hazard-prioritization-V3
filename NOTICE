@@ -1,0 +1,14 @@
+AI-assisted food chemical hazard prioritization
+Copyright 2026 Nassima Rabhi, Abdelbasset Atia, Francis Beaudry, Sylvain Quessy
+
+This product includes software developed at the Faculté de médecine vétérinaire,
+Université de Montréal, accompanying the manuscript "An AI-Assisted Framework for
+Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application
+to a Traceable Evidence Corpus" (Foods, MDPI, manuscript foods-4763513).
+
+Source: https://github.com/Abdeltoto/foods-chemical-hazard-prioritization-V3
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+Validation templates and documentation are licensed under CC BY 4.0
+(see LICENSE-CC-BY-4.0.md). Third-party documents referenced by the corpus
+manifests are not part of this product and keep their own licences.
