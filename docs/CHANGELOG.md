@@ -15,6 +15,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 
 ### Changed
 - CI runs the test suite on `windows-latest` in addition to `ubuntu-latest`.
+- Code licence changed from MIT to Apache-2.0, with a `NOTICE` file naming the authors; `CITATION.cff`, `.zenodo.json` and the
+  README updated. Templates and documentation remain CC BY 4.0.
 
 ## [1.0.0] — prepared, not published
 
