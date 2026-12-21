@@ -6,6 +6,7 @@ from pathlib import Path
 import yaml
 
 REPO = Path(__file__).resolve().parents[1]
+CONCEPT_DOI = "10.5281/zenodo.25464349"  # minted by Zenodo for release 1.0.0, shared by all versions
 
 
 def _load():
@@ -25,8 +26,10 @@ def test_authors_and_versions_agree():
 def test_no_invented_doi_or_orcid():
     cff, zen = _load()
     text = (REPO / "CITATION.cff").read_text(encoding="utf-8") + (REPO / ".zenodo.json").read_text(encoding="utf-8")
-    assert not re.search(r"10\.5281/zenodo\.\d+", text)         # a Zenodo DOI exists only after publication
-    assert "doi" not in cff and "doi" not in zen
+    # Only the Zenodo concept DOI minted for this software may appear, in CITATION.cff; Zenodo assigns DOIs itself.
+    assert set(re.findall(r"10\.5281/zenodo\.\d+", text)) == {CONCEPT_DOI}
+    assert cff["doi"] == CONCEPT_DOI
+    assert "doi" not in zen
     assert "orcid" not in text.lower() or "0000-0000-0000-0000" in text   # ORCIDs are added only when verified by the authors
 
 

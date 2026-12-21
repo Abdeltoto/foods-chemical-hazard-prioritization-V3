@@ -8,12 +8,13 @@
   <a href="https://www.python.org/downloads/"><img alt="Python 3.12 to 3.13" src="https://img.shields.io/badge/Python-3.12%E2%80%933.13-526875?style=flat-square"></a>
   <a href="LICENSE"><img alt="Code license: Apache 2.0" src="https://img.shields.io/badge/Code-Apache%202.0-788a70?style=flat-square"></a>
   <a href="LICENSE-CC-BY-4.0.md"><img alt="Documentation: CC BY 4.0" src="https://img.shields.io/badge/Documentation-CC%20BY%204.0-788a70?style=flat-square"></a>
+  <a href="https://doi.org/10.5281/zenodo.25464349"><img alt="DOI 10.5281/zenodo.25464349" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25464349.svg"></a>
   <a href="CITATION.cff"><img alt="Citation information" src="https://img.shields.io/badge/Citation-CFF-697780?style=flat-square"></a>
 </p>
 
 **A traceable, AI-assisted framework for extracting and validating chemical food-safety evidence and supporting hazard prioritization.**
 
-This repository accompanies the manuscript *An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus*, submitted to *Foods* (MDPI; manuscript foods-4763513).
+This repository accompanies the manuscript *An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus*, submitted to *Foods* (MDPI; manuscript foods-4763513). The software is archived on Zenodo: [doi:10.5281/zenodo.25464349](https://doi.org/10.5281/zenodo.25464349) (all versions; the link resolves to the latest release).
 
 The framework combines large language models (LLMs), deterministic extraction, structured evidence validation and expert supervision. Its purpose is to support transparent and reproducible prioritization of chemical hazards, not to replace expert toxicological judgment or formal risk assessment.
 
@@ -251,7 +252,7 @@ If you use the framework, please cite the software using [CITATION.cff](CITATION
 
 > An AI-Assisted Framework for Food Chemical Hazard Prioritization: Development and Proof-of-Concept Application to a Traceable Evidence Corpus. *Foods*.
 
-A version-specific archived DOI may be added when the authors publish a verified Zenodo release (see [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md)). No DOI is asserted here.
+Software archive (Zenodo, all versions): [https://doi.org/10.5281/zenodo.25464349](https://doi.org/10.5281/zenodo.25464349). Cite this DOI rather than a version-specific one, so the reference always resolves to the latest release.
 
 ## License
 

@@ -21,4 +21,4 @@ still contained the records sampled for validation. **v1.0.1** replaces it, with
 ## Steps once approved
 1. Merge the branch, update the points above, run `python -m pytest tests` and `cffconvert --validate`.
 2. Tag `v1.0.1` and create the GitHub release (Zenodo's GitHub integration deposits it; the DOI is minted at that moment).
-3. Put the minted DOI into the article's data-availability statement and into `CITATION.cff` (`identifiers`) in the next commit.
+3. Done for 1.0.1: the concept DOI `10.5281/zenodo.25464349` is in `CITATION.cff` (`doi`, `identifiers`), the README and the article's data-availability statement.

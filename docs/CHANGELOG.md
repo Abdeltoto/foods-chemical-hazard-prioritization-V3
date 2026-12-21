@@ -5,6 +5,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 
 ## [Unreleased]
 
+### Added
+- Zenodo concept DOI `10.5281/zenodo.25464349` (all versions) in the README (badge and citation section) and in `CITATION.cff`
+  (`doi`, `identifiers`); `tests/test_release_metadata.py` accepts this DOI only.
+
 ### Removed
 - `docs/FINAL_REPORT.md` and `docs/IMPROVEMENT_PLAN.md`: internal working notes of the reproducibility revision. Their
   content is covered by this changelog, `docs/REPRODUCING_THE_STUDY.md`, `docs/DATA_AVAILABILITY.md` and the README.
