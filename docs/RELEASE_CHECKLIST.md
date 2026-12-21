@@ -5,8 +5,7 @@ still contained the records sampled for validation. **v1.0.1** replaces it, with
 
 ## To be confirmed by the authors before publication
 - [ ] **Author names and order** as in `CITATION.cff` / `.zenodo.json` (Rabhi, Atia, Beaudry, Quessy) match the manuscript.
-- [ ] **Affiliations.** Rabhi, Beaudry and Quessy: Faculté de médecine vétérinaire, Université de Montréal (as in the original metadata). The record has **no
-      affiliation for Atia**: add the one he wants to appear.
+- [x] **Affiliations.** Rabhi, Beaudry and Quessy: Faculté de médecine vétérinaire, Université de Montréal. Atia: Biena Inc.; AI Lab.
 - [ ] **ORCID iDs.** None is recorded: they could not be verified from public sources and were not guessed. Add `orcid: "https://orcid.org/0000-0000-0000-0000"` in
       `CITATION.cff` and `"orcid": "0000-0000-0000-0000"` in `.zenodo.json` for each author who has one.
 - [ ] **`date-released`** in `CITATION.cff` (currently the date of the original metadata) set to the actual release date.
