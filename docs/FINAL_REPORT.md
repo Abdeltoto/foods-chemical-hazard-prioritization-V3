@@ -1,6 +1,6 @@
 # Final report — reproducibility and FAIR improvements
 
-Branch `improve/reproducibility-fair` (on top of `7a05b90`; merged into `main`, nothing tagged or released).
+Branch `improve/reproducibility-fair` (on top of `7a05b90`; merged into `main`; released as 1.0.0, replaced by 1.0.1, see `docs/CHANGELOG.md`).
 
 ## 1. Result against the acceptance criteria
 

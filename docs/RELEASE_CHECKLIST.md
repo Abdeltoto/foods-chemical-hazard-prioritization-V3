@@ -1,6 +1,7 @@
-# Release checklist — v1.0.0 (for the authors' approval; nothing is published)
+# Release checklist — v1.0.1
 
-Status: **prepared, not released.** No tag was created, no Zenodo deposit was made, and no DOI exists.
+Status: **v1.0.0 was published on 2026-12-20 (GitHub release and Zenodo deposit) and is withdrawn**: its validation workbooks
+still contained the records sampled for validation. **v1.0.1** replaces it, with blank templates and an unchanged methodology.
 
 ## To be confirmed by the authors before publication
 - [ ] **Author names and order** as in `CITATION.cff` / `.zenodo.json` (Rabhi, Atia, Beaudry, Quessy) match the manuscript.
@@ -20,5 +21,5 @@ Status: **prepared, not released.** No tag was created, no Zenodo deposit was ma
 
 ## Steps once approved
 1. Merge the branch, update the points above, run `python -m pytest tests` and `cffconvert --validate`.
-2. Tag `v1.0.0` and create the GitHub release (Zenodo's GitHub integration deposits it; the DOI is minted at that moment).
+2. Tag `v1.0.1` and create the GitHub release (Zenodo's GitHub integration deposits it; the DOI is minted at that moment).
 3. Put the minted DOI into the article's data-availability statement and into `CITATION.cff` (`identifiers`) in the next commit.

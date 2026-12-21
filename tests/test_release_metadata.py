@@ -18,7 +18,7 @@ def test_authors_and_versions_agree():
     cff, zen = _load()
     cff_names = [f"{a['family-names']}, {a['given-names']}" for a in cff["authors"]]
     assert cff_names == [c["name"] for c in zen["creators"]]
-    assert cff["version"] == zen["version"] == "1.0.0"
+    assert cff["version"] == zen["version"] == "1.0.1"
     assert cff["title"] == zen["title"]
 
 

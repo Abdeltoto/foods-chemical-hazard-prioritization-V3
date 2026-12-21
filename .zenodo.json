@@ -28,7 +28,7 @@
     "evidence extraction",
     "risk assessment"
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
-  "notes": "Release prepared for author approval. The DOI is assigned by Zenodo when the release is published; none is recorded here."
+  "notes": "Version 1.0.1 replaces 1.0.0, whose validation workbooks still contained the records sampled for validation, with passages quoted from copyrighted source documents. The workbooks are now blank templates. Code, prompt, rules and methodology are unchanged."
 }

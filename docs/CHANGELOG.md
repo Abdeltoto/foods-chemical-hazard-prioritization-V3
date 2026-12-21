@@ -3,7 +3,9 @@
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the release plan in
 `docs/RELEASE_CHECKLIST.md`. The original release is commit `7a05b90` (manuscript foods-4763513).
 
-## [Unreleased]
+## [1.0.1] — 2026-12-20
+
+Replaces 1.0.0. No change to the code, prompt, rules or methodology.
 
 ### Removed
 - `validation_templates/*.xlsx`: every data row (233 sampled records). The copies published in 1.0.0 still contained the
@@ -35,7 +37,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 - Code licence changed from MIT to Apache-2.0, with a `NOTICE` file naming the authors; `CITATION.cff`, `.zenodo.json` and the
   README updated. Templates and documentation remain CC BY 4.0.
 
-## [1.0.0] — prepared, not published
+## [1.0.0] — 2026-12-20, withdrawn
+
+Published on GitHub and Zenodo, then withdrawn: its validation workbooks still contained the sampled records (see 1.0.1).
 
 ### Scientific integrity statement
 No extraction rule, LLM prompt, threshold, ordinal grid, unit conversion, severity rule or scoring function was changed.
