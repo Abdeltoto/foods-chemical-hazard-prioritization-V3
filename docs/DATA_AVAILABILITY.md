@@ -2,7 +2,7 @@
 
 ## What is in the repository
 
-* Code (Apache-2.0), the LLM prompt, rule files, schemas, blank validation templates and documentation (CC BY 4.0).
+* Code (Apache-2.0), the LLM prompt, rule files, schemas, blank validation templates (instructions, column headers and drop-down lists, no data row) and documentation (CC BY 4.0).
 * `data/demo_manifest.csv`: bibliographic and licence metadata of 17 open-access documents. **No PDF.**
 * `data/research_corpus_manifest.csv`: header only. It is filled by the authors with `ingest.py --inventory`
   (identifier, checksum, file name optional, page count); it never contains document content.
@@ -13,7 +13,7 @@
 |---|---|---|
 | Source PDFs of the research corpus | Publisher copyright | Reassemble from the literature search of the manuscript; the checksum inventory lets you verify identity |
 | Extracted evidence records, intermediate data | Derived from copyrighted text (verbatim passages) | Regenerate from your own copy of the corpus |
-| Completed validation workbooks | Quote source passages; reviewer data | On reasonable request to the authors |
+| Records sampled for validation, completed validation workbooks | Extracted study records that quote source passages; reviewer data | On reasonable request to the authors |
 | Chemi export, PubChem summary | Third-party data not licensed for redistribution here | From the original providers |
 | FDA TDS, NHANES/WWEIA, crosswalk, Canadian master workbook | Public (US) or expert-produced (Canada), large; not redistributed here | See `docs/REPRODUCING_THE_STUDY.md` |
 

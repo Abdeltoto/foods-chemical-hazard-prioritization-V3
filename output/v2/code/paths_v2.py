@@ -1,6 +1,6 @@
 """Filesystem layout of the pipeline.
 
-Defaults are exactly those of the original study (baseline commit 07cf2aa): every path is derived
+Defaults are exactly those of the original study (baseline commit 7a05b90): every path is derived
 from the location of this file, so an existing checkout behaves identically.
 
 Optional environment variables redirect the *inputs and outputs* without touching the code, which is

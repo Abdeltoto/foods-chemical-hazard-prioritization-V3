@@ -156,7 +156,7 @@ The study corpus and several external inputs are not distributed. [docs/REPRODUC
 python -m pytest tests
 ```
 
-The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hallucination guards (positive and negative cases), ingestion, an end-to-end run on a generated PDF, and an equivalence check between the original release (`07cf2aa`) and this revision. The legacy tests in `output/v2/code/` still need corpus-derived data that is not distributed and are not part of this suite.
+The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hallucination guards (positive and negative cases), ingestion, an end-to-end run on a generated PDF, and an equivalence check between the original release (`7a05b90`) and this revision. The legacy tests in `output/v2/code/` still need corpus-derived data that is not distributed and are not part of this suite.
 
 ## Human validation
 
@@ -164,9 +164,9 @@ The suite uses generated fixtures only: unit conversion, ordinal grids, LLM hall
 
 *Illustration of the blinded LLM extraction agreement protocol. No measured agreement value is depicted.*
 
-Human validation is integral to the research design. The repository provides blank assessment workbooks to make the validation criteria and experimental design inspectable. The published copies exclude completed judgments and reviewer information.
+Human validation is integral to the research design. The repository provides blank assessment workbooks to make the validation criteria and experimental design inspectable. The published copies are templates: they contain the instructions (sheet `Lisez-moi`), the column headers and the drop-down lists only. The sampled records are not distributed, because they are extracted study records and quote passages of copyrighted source documents; completed judgments and reviewer information are not distributed either.
 
-| Protocol | Sample | Purpose |
+| Protocol | Sample size (design) | Purpose |
 | --- | ---: | --- |
 | [Blinded LLM precision](validation_templates/Validation_aveugle_LLM_50.xlsx) | 50 records | Independent judgments by two assessors; precision and Cohen's κ |
 | [Table precision, rules v1.1](validation_templates/Validation_T4_tableaux_v1.1_2026-10-09.xlsx) | 50 + 20 records | Random precision sample and targeted food/MRL check |
@@ -188,9 +188,9 @@ See [workbook generation](Article1/revision/build_blind_workbooks.py), [mapping 
 | Resource | Availability |
 | --- | --- |
 | Source code, extraction prompt and evidence schemas | Included |
-| Blank validation workbooks | Included |
+| Blank validation workbooks (instructions and headers only) | Included |
 | Original source PDFs | Not redistributed owing to third-party copyright restrictions |
-| Full extracted evidence records | Not included in this repository |
+| Extracted evidence records, including the records sampled for validation | Not included in this repository |
 | Completed reviewer workbooks and expert decisions | Not included |
 | Canadian exposure master file and other study-specific inputs | Not included |
 | Study results | Manuscript and accompanying supplementary material, subject to publication status |

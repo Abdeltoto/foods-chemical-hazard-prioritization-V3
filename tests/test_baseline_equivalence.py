@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 REPO = Path(__file__).resolve().parents[1]
-BASELINE = "07cf2aa"
+BASELINE = "7a05b90"
 
 
 def _has_baseline() -> bool:

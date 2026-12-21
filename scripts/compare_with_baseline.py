@@ -7,7 +7,7 @@ Two independent checks:
   2. BEHAVIOUR: a generated synthetic PDF is processed by the baseline code (extracted with `git archive`)
      and by the current code (T1, T1b, T3 tagging, T4 tables); the outputs are compared cell by cell.
 
-    python scripts/compare_with_baseline.py [--baseline 07cf2aa] [--report reports/baseline_comparison.json]
+    python scripts/compare_with_baseline.py [--baseline 7a05b90] [--report reports/baseline_comparison.json]
 
 Exit code 0 = identical scientific code paths and identical outputs; 1 = a difference to be explained.
 """
@@ -94,7 +94,7 @@ def compare(base_data: Path, new_data: Path) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--baseline", default="07cf2aa")
+    ap.add_argument("--baseline", default="7a05b90")
     ap.add_argument("--report", default=None)
     a = ap.parse_args()
     report: dict = {"baseline": a.baseline, "head": git("rev-parse", "HEAD").strip()}

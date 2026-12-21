@@ -1,6 +1,6 @@
 # Implementation plan — reproducibility and FAIR improvements
 
-Branch: `improve/reproducibility-fair`. Baseline commit: `07cf2aa` (main).
+Branch: `improve/reproducibility-fair`. Baseline commit: `7a05b90` (main).
 Scope: packaging, ingestion, demonstration corpus, tests, documentation and release metadata.
 Out of scope: the scientific methodology. No extraction rule, prompt, threshold, grid or scoring
 function is modified. Every change below is additive or a strictly behaviour-preserving refactor,

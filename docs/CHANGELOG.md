@@ -1,9 +1,18 @@
 # Changelog
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the release plan in
-`docs/RELEASE_CHECKLIST.md`. The original release is commit `07cf2aa` (manuscript foods-4763513).
+`docs/RELEASE_CHECKLIST.md`. The original release is commit `7a05b90` (manuscript foods-4763513).
 
 ## [Unreleased]
+
+### Removed
+- `validation_templates/*.xlsx`: every data row (233 sampled records). The copies published in 1.0.0 still contained the
+  extracted records drawn for validation, with source passages quoted from copyrighted documents (`source_passage`,
+  `context_passage`, `texte`, `caption`), and the Canadian exposure values of the 27 mappings. They now hold the
+  instructions, column headers and drop-down lists only. `Article1/revision/export_blank_validation_templates.py`
+  produces them this way, and `tests/test_validation_templates.py` fails if a data row comes back.
+- History rewritten so that no commit contains the sampled records; the original release commit is now
+  `7a05b90`, and references to the baseline commit were updated accordingly.
 
 ### Fixed
 - Windows: `pipeline_runner/shims/t3_tag_corpus_no_v1.py` now calls `t3.main()` under `if __name__ == "__main__":`.

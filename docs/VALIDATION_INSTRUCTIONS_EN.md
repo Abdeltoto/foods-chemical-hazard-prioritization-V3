@@ -13,6 +13,8 @@ Common rules to all workbooks:
 * **NR** ("not reported") is a correct value whenever the source does not give the information, for example a
   toxicological reference value (ADI, ARfD, NOAEL) has no food, so NR is right for the food field.
 * Judge each record **against the PDF page cited**, not against what seems plausible.
+* The published workbooks contain no data row: the sampled records are not distributed (they quote copyrighted
+  source passages). The instructions below refer to the rows of the workbooks the reviewers received.
 * Completed workbooks are not distributed with this repository. They are read back with
   `output/v2/code/read_validation_workbook.py` and scored with `score_human_checks.py` / `score_extraction.py`.
 
