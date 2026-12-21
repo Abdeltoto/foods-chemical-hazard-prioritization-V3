@@ -6,6 +6,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 ## [Unreleased]
 
 ### Added
+- `data/research_corpus_checksums.csv`: SHA-1 checksum, T1 identifier and page count of each of the 2,601 PDF files of the study
+  corpus (2,458 analysed, 143 duplicates), exported from T1's `documents.csv`. No file name, title or content.
+  `tests/test_corpus_checksums.py` checks its structure and that it holds no file name.
 - Zenodo concept DOI `10.5281/zenodo.25464349` (all versions) in the README (badge and citation section) and in `CITATION.cff`
   (`doi`, `identifiers`); `tests/test_release_metadata.py` accepts this DOI only.
 

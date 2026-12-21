@@ -3,7 +3,8 @@
 | File | Content |
 |---|---|
 | `demo_manifest.csv` | The 17-document open-access demonstration corpus (filled). Built by `scripts/build_demo_manifest.py`, checksums written by `python ingest.py --manifest data/demo_manifest.csv --update-manifest`. |
-| `research_corpus_manifest.csv` | Header only. The authors complete it with `python ingest.py --inventory <corpus dir> --root <project root>` (identifier and checksum of each private PDF; nothing is copied). Intentionally empty in the public repository: no row is invented. |
+| `research_corpus_checksums.csv` | Checksum inventory of the study corpus, exported from T1 (`documents.csv`): `doc_id`, `sha1` of the PDF bytes, `n_pages`, `is_duplicate`, `duplicate_of`, one row per file (2,601 files; 2,458 analysed, 143 duplicates). No file name, title or content. To check that a PDF is the one used: `sha1sum file.pdf` (Linux), `shasum file.pdf` (macOS) or `Get-FileHash -Algorithm SHA1 file.pdf` (PowerShell), then look the value up in the `sha1` column. |
+| `research_corpus_manifest.csv` | Header only. The authors complete it with `python ingest.py --inventory <corpus dir> --root <project root>` (identifier and checksum of each private PDF; nothing is copied). Left empty in the public repository: the published inventory is `research_corpus_checksums.csv` (no file names). |
 
 The two manifests have the same columns and are kept **separate** so that the demonstration corpus can never be
 mistaken for the corpus of the study. The demonstration corpus is independent of the study results: it was assembled from open-access

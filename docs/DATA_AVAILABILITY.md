@@ -4,6 +4,9 @@
 
 * Code (Apache-2.0), the LLM prompt, rule files, schemas, blank validation templates (instructions, column headers and drop-down lists, no data row) and documentation (CC BY 4.0).
 * `data/demo_manifest.csv`: bibliographic and licence metadata of 17 open-access documents. **No PDF.**
+* `data/research_corpus_checksums.csv`: SHA-1 checksum, T1 identifier and page count of each PDF of the study corpus
+  (2,601 files; 2,458 analysed, 143 duplicates). No file name, title or content: it only lets a reader check that a PDF
+  they obtained themselves is one of the documents used.
 * `data/research_corpus_manifest.csv`: header only. It is filled by the authors with `ingest.py --inventory`
   (identifier, checksum, file name optional, page count); it never contains document content.
 

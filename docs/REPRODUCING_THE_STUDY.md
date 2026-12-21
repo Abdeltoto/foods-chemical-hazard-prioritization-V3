@@ -8,7 +8,7 @@ repository alone: they cannot, and the reasons are listed.
 
 | Stage | Script(s) | Needs | In the repository? | Reproducible by a third party? |
 |---|---|---|---|---|
-| Corpus | — | The 2,458-document PDF corpus | **No** (copyright). Inventory format: `python ingest.py --inventory DIR` | Only with the authors' corpus, or with an equivalent one assembled from the literature search described in the manuscript |
+| Corpus | — | The 2,458-document PDF corpus | **No** (copyright). Checksums of every file: `data/research_corpus_checksums.csv` | Only with the authors' corpus, or with an equivalent one assembled from the literature search described in the manuscript |
 | T1, T1b | `t1_preprocess.py`, `t1b_caption_tables.py` | PDFs | Code yes | Yes, on any PDFs |
 | T3 dictionary | `t3_build_dictionary.py` | Chemi export `trie/data/chemi_effects_24aug.csv`, PubChem summary `trie/data/pubchem_toxicity_summary.csv` | Seed list in code; exports **no** | Partly: the seed-only dictionary (`demo/dictionary/`) is shipped for demonstration |
 | T3 tagging | `t3_tag_corpus.py` | T1 outputs + dictionary | Code yes | Yes. Its optional "v1 vs v2" comparison needs `output/data/chemical_mentions.csv` of an earlier study version; `pipeline_runner/shims/t3_tag_corpus_no_v1.py` skips only that report |

@@ -196,7 +196,7 @@ See [workbook generation](Article1/revision/build_blind_workbooks.py), [mapping 
 | Canadian exposure master file and other study-specific inputs | Not included |
 | Study results | Manuscript and accompanying supplementary material, subject to publication status |
 | Demonstration corpus | Manifest of 17 open-access documents with individually verified licences ([data/demo_manifest.csv](data/demo_manifest.csv)); PDFs are fetched at run time, three are official links only |
-| Research-corpus checksum inventory | Header only ([data/research_corpus_manifest.csv](data/research_corpus_manifest.csv)); to be completed by the authors |
+| Research-corpus checksum inventory | Included: SHA-1 of each of the 2,601 PDF files (2,458 analysed, 143 duplicates), no file name or content ([data/research_corpus_checksums.csv](data/research_corpus_checksums.csv)) |
 
 Researchers can investigate the implementation and run applicable modules using material they are authorized to process. Access to the same input corpus, extraction responses, external data and expert decisions is necessary to reproduce the original study's numerical results.
 

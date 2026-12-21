@@ -13,8 +13,7 @@ still contained the records sampled for validation. **v1.0.1** replaces it, with
       `related_identifiers` entry (`isSupplementTo`) with its DOI in `.zenodo.json`. Never add a DOI that does not exist yet.
 - [ ] **Licences.** Code Apache-2.0 (with `NOTICE`); templates and documentation CC BY 4.0. Zenodo accepts one licence per record; Apache-2.0 is declared and the CC BY 4.0 scope is stated in the description.
       Confirm this is the intended presentation, or split the templates into a separate record.
-- [ ] **Corpus statement.** `data/research_corpus_manifest.csv` is empty. Decide whether to publish the checksum inventory (identifiers, checksums, optionally file names) of the
-      2,458-document corpus, using `python ingest.py --inventory ... [--no-filenames]`.
+- [x] **Corpus statement.** Checksum inventory published without file names: `data/research_corpus_checksums.csv` (SHA-1 from T1, 2,601 files).
 - [ ] **Third-party material.** Confirm that the demonstration manifest (metadata only) is acceptable to publish; review `docs/DATA_AVAILABILITY.md`.
 - [ ] **CI green** on the default branch (Python 3.12 and 3.13), then merge `improve/reproducibility-fair`.
 
