@@ -3,6 +3,12 @@
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the release plan in
 `docs/RELEASE_CHECKLIST.md`. The original release is commit `7a05b90` (manuscript foods-4763513).
 
+## [Unreleased]
+
+### Removed
+- `docs/FINAL_REPORT.md` and `docs/IMPROVEMENT_PLAN.md`: internal working notes of the reproducibility revision. Their
+  content is covered by this changelog, `docs/REPRODUCING_THE_STUDY.md`, `docs/DATA_AVAILABILITY.md` and the README.
+
 ## [1.0.1] — 2026-12-20
 
 Replaces 1.0.0. No change to the code, prompt, rules or methodology.
@@ -60,7 +66,7 @@ revised code on the same synthetic document (identical; report in `docs/baseline
 - `tests/` (61 tests): units and value parsing (positive, negative, missing, wrong units), ordinal grids and priority matrix, LLM hallucination
   guards, ingestion, end-to-end run on a generated PDF, `run_pipeline.py`, original-vs-revised equivalence.
 - `.github/workflows/ci.yml`: tests on Python 3.12 and 3.13 without API keys; demo manifest dry run.
-- `docs/`: `REPRODUCING_THE_STUDY.md`, `INGESTION.md`, `DATA_AVAILABILITY.md`, `VALIDATION_INSTRUCTIONS_EN.md`, `IMPROVEMENT_PLAN.md`, `RELEASE_CHECKLIST.md`.
+- `docs/`: `REPRODUCING_THE_STUDY.md`, `INGESTION.md`, `DATA_AVAILABILITY.md`, `VALIDATION_INSTRUCTIONS_EN.md`, `RELEASE_CHECKLIST.md`.
 - README rewritten (objectives, Mermaid workflow, structure, installation, quick start, data availability, validation, prompt versioning, limits).
 
 ### Changed
