@@ -6,6 +6,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 ## [Unreleased]
 
 ### Added
+- `scripts/benchmark_models.py`: runs the T4 text extraction once per model on the same passages, prompt, temperature and
+  guards, then compares yield, records rejected by each guard, pairwise agreement on extracted claims, token use, time and
+  cost, plus precision and recall when a validated reference set is given (`--reference`). `--estimate` prices a comparison
+  without any API call. Documented in `docs/BENCHMARK.md`; covered by `tests/test_benchmark_models.py`, which includes an
+  end-to-end run of two mock models on a generated PDF.
+- T4 provider `compatible`: any OpenAI-compatible endpoint (`T4_LLM_BASE_URL`, `T4_LLM_API_KEY`), including self-hosted
+  servers, with the same prompt, JSON mode, temperature 0, response cache and post-LLM guards as the `openai` provider. The
+  endpoint is part of the cache key, so two endpoints serving the same model name do not share cached responses. No change
+  to the prompt, the guards, the schema or any scoring rule.
 - `data/research_corpus_checksums.csv`: SHA-1 checksum, T1 identifier and page count of each of the 2,601 PDF files of the study
   corpus (2,458 analysed, 143 duplicates), exported from T1's `documents.csv`. No file name, title or content.
   `tests/test_corpus_checksums.py` checks its structure and that it holds no file name.

@@ -136,14 +136,32 @@ See [docs/INGESTION.md](docs/INGESTION.md) and [data/README.md](data/README.md).
 
 ### Configure LLM extraction
 
-The extraction module supports OpenAI, Anthropic and a deterministic mock provider:
+The extraction module supports OpenAI, Anthropic, any OpenAI-compatible endpoint and a deterministic mock provider:
 
 ```bash
 export OPENAI_API_KEY="your-api-key"
 python run_pipeline.py --mode demo --provider openai --model gpt-4o-mini-2024-07-18
 ```
 
+The `compatible` provider sends the same prompt, in JSON mode and at temperature 0, to any OpenAI-compatible endpoint (Gemini, Mistral, DeepSeek, Groq, OpenRouter) or to a self-hosted server such as vLLM or Ollama, which keeps the corpus on your own machine:
+
+```bash
+export T4_LLM_BASE_URL="http://localhost:11434/v1" T4_LLM_API_KEY="none"
+python run_pipeline.py --mode demo --provider compatible --model qwen3:8b
+```
+
 Mock outputs are tagged and excluded from real evidence merging. They must not be interpreted as scientific evidence. The individual scripts remain usable directly, for example `python output/v2/code/t4_llm_extract.py --estimate --docs 50`.
+
+### Comparing several models
+
+`scripts/benchmark_models.py` runs the T4 text extraction once per model on the same passages, with the same prompt and the same guards, then compares yield, rejected records, pairwise agreement, cost and — when a validated reference set is supplied — precision and recall. Start with `--estimate`, which costs nothing:
+
+```bash
+python scripts/benchmark_models.py --estimate --docs 20 \
+  --models openai:gpt-4o-mini,anthropic:claude-sonnet-4-0,compatible:gemini-2.5-flash
+```
+
+Agreement between models is not accuracy: the benchmark shows where human verification is worth most, it does not replace it. See [docs/BENCHMARK.md](docs/BENCHMARK.md).
 
 Do not commit API keys, copyrighted PDFs, private reviewer workbooks or restricted research data.
 
@@ -210,14 +228,14 @@ foods-chemical-hazard-prioritization-V3/
 ├── Article1/revision/          Revision analyses and validation scripts
 ├── data/                       Demo and research corpus manifests
 ├── demo/                       Seed-only substance dictionary for the demo
-├── docs/                       Reproduction, ingestion, data availability, changelog, release checklist
+├── docs/                       Reproduction, ingestion, data availability, model benchmark, changelog, release checklist
 ├── ingestion/                  Ingestion library
 ├── output/v2/
 │   ├── code/                   Original analysis pipeline (unchanged except paths_v2.py)
 │   └── schema/                 Schema, vocabularies and data dictionary
 ├── pipeline_runner/            Thin wrappers used by run_pipeline.py
 ├── prompts/                    Exact LLM system prompt, t4-llm-prompt-1.0
-├── scripts/                    Demo manifest builder, original-vs-revised comparison
+├── scripts/                    Demo manifest builder, original-vs-revised comparison, multi-model benchmark
 ├── tests/                      Test suite on synthetic fixtures
 ├── validation_templates/       Blank validation workbooks
 ├── ingest.py                   Corpus ingestion CLI

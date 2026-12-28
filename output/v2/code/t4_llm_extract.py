@@ -12,7 +12,9 @@ harmonized value is ever typed by the model. Every record is then checked by the
 Reproducibility: temperature 0, prompt version + SHA-256 and model name logged per run, and every
 response cached under cache/llm/<sha256>.json (key = provider, model, prompt version, passage).
 
-Providers (env T4_LLM_PROVIDER): openai | anthropic | mock. Model: env T4_LLM_MODEL.
+Providers (env T4_LLM_PROVIDER): openai | anthropic | compatible | mock. Model: env T4_LLM_MODEL.
+`compatible` is any OpenAI-compatible endpoint (T4_LLM_BASE_URL + T4_LLM_API_KEY): Gemini, Mistral,
+DeepSeek, Groq, OpenRouter, vLLM or a local Ollama server, with the same prompt and guards.
 `mock` is a deterministic regex stand-in used only to test the pipeline end to end; its records are
 tagged extractor "mock" and must never be used as evidence.
 
@@ -154,13 +156,26 @@ def _key(provider: str, model: str, user: str) -> str:
     return hashlib.sha256(json.dumps([provider, model, PROMPT_VERSION, SYSTEM_PROMPT, user]).encode()).hexdigest()
 
 
-def call_openai(model: str, user: str) -> tuple[str, dict]:
+def call_openai(model: str, user: str, base_url: str | None = None, api_key: str | None = None) -> tuple[str, dict]:
     from openai import OpenAI
-    r = OpenAI().chat.completions.create(
+    client = OpenAI(**{k: v for k, v in (("base_url", base_url), ("api_key", api_key)) if v})
+    r = client.chat.completions.create(
         model=model, temperature=0, response_format={"type": "json_object"},
         messages=[{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}])
     return r.choices[0].message.content, {"in": r.usage.prompt_tokens, "out": r.usage.completion_tokens,
                                           "model_version": r.model}
+
+
+def call_compatible(model: str, user: str) -> tuple[str, dict]:
+    """Any OpenAI-compatible chat endpoint (Gemini, Mistral, DeepSeek, Groq, OpenRouter, vLLM, Ollama).
+
+    T4_LLM_BASE_URL is the endpoint, T4_LLM_API_KEY the key ("none" for a local server without one).
+    The prompt, temperature, JSON mode, caching and the post-LLM guards are identical to `openai`.
+    """
+    base_url = os.environ.get("T4_LLM_BASE_URL")
+    if not base_url:
+        raise SystemExit("provider 'compatible' needs T4_LLM_BASE_URL (e.g. https://host/v1)")
+    return call_openai(model, user, base_url=base_url, api_key=os.environ.get("T4_LLM_API_KEY") or "none")
 
 
 def call_anthropic(model: str, user: str) -> tuple[str, dict]:
@@ -192,13 +207,17 @@ def call_mock(_model: str, user: str, mentions: list[str]) -> tuple[str, dict]:
 
 def ask(provider: str, model: str, user: str, mentions: list[str]) -> tuple[dict, dict, bool]:
     CACHE.mkdir(parents=True, exist_ok=True)
-    k = _key(provider, model, user)
+    # The endpoint is part of the cache key: two endpoints can serve the same model name.
+    cache_provider = (f"compatible@{os.environ.get('T4_LLM_BASE_URL', '')}" if provider == "compatible" else provider)
+    k = _key(cache_provider, model, user)
     f = CACHE / f"{k}.json"
     if f.exists():
         c = json.loads(f.read_text(encoding="utf-8"))
         return c["response"], c["usage"], True
     if provider == "openai":
         text, usage = call_openai(model, user)
+    elif provider == "compatible":
+        text, usage = call_compatible(model, user)
     elif provider == "anthropic":
         text, usage = call_anthropic(model, user)
     elif provider == "mock":
@@ -288,8 +307,9 @@ def main() -> None:
         (REPORTS / f"t4_llm_estimate_{name}.json").write_text(json.dumps(est, indent=2), encoding="utf-8")
         print(json.dumps(est, indent=2))
         return
-    if provider != "mock" and not os.environ.get({"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}[provider]):
-        raise SystemExit(f"no API key for {provider}; set it or use T4_LLM_PROVIDER=mock")
+    key_env = {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "compatible": "T4_LLM_API_KEY"}
+    if provider != "mock" and not os.environ.get(key_env[provider]):
+        raise SystemExit(f"no API key for {provider}; set {key_env[provider]} or use T4_LLM_PROVIDER=mock")
     d = Dictionary.load(DATA)
     docs = pd.read_csv(DATA / "documents.csv", encoding="utf-8-sig", dtype={"year": str})
     years = dict(zip(docs["doc_id"], docs["year"].fillna(NR)))
