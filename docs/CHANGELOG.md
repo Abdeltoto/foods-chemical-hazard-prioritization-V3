@@ -21,6 +21,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 - Zenodo concept DOI `10.5281/zenodo.25464349` (all versions) in the README (badge and citation section) and in `CITATION.cff`
   (`doi`, `identifiers`); `tests/test_release_metadata.py` accepts this DOI only.
 
+### Changed
+- `scripts/compare_with_baseline.py`: the source check now also compares, statement by statement, the parts of
+  `t4_llm_extract.py` that decide what is sent to a model and what is kept from its answer (`PROMPT_VERSION`,
+  `LLM_FIELDS`, `SYSTEM_PROMPT`, `KEEP_KEYS`, `OCCURRENCE_VARS`, the four guard regular expressions,
+  `select_passages`, `user_prompt` and `to_records`). Adding a provider therefore no longer fails the check, while any
+  change to the prompt, the passage selector or the guards does — including one that leaves the T1-T4 outputs identical.
+
 ### Removed
 - `docs/FINAL_REPORT.md` and `docs/IMPROVEMENT_PLAN.md`: internal working notes of the reproducibility revision. Their
   content is covered by this changelog, `docs/REPRODUCING_THE_STUDY.md`, `docs/DATA_AVAILABILITY.md` and the README.
