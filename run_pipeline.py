@@ -146,7 +146,8 @@ class Runner:
                             f"neither {self.data / 'substances.csv'} nor {chemi} found; see docs/REPRODUCING_THE_STUDY.md")
                 return False
         if self.a.provider and self.a.provider != "mock":
-            key = {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}.get(self.a.provider)
+            key = {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY",
+                   "compatible": "T4_LLM_API_KEY"}.get(self.a.provider)
             if key and not os.environ.get(key) and not self.a.dry_run:
                 self.record("llm_credentials", "FAILED", f"{key} is not set (use --provider mock for a key-free run)")
                 return False
@@ -244,8 +245,9 @@ class Runner:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--mode", choices=["demo", "research"], required=True)
-    ap.add_argument("--provider", choices=["mock", "openai", "anthropic"], default=None,
-                    help="LLM provider for T4 (demo default: mock; research: required)")
+    ap.add_argument("--provider", choices=["mock", "openai", "anthropic", "compatible"], default=None,
+                    help="LLM provider for T4 (demo default: mock; research: required). 'compatible' is any "
+                         "OpenAI-compatible endpoint: set T4_LLM_BASE_URL and T4_LLM_API_KEY")
     ap.add_argument("--model", default=None, help="LLM model name (sets T4_LLM_MODEL)")
     ap.add_argument("--corpus", help="research mode: folder with the PDFs")
     ap.add_argument("--root", help="research mode: project root that the document ids are relative to "

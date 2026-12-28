@@ -6,11 +6,27 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions follow the rel
 ## [Unreleased]
 
 ### Added
+- `scripts/benchmark_models.py`: runs the T4 text extraction once per model on the same passages, prompt, temperature and
+  guards, then compares yield, records rejected by each guard, pairwise agreement on extracted claims, token use, time and
+  cost, plus precision and recall when a validated reference set is given (`--reference`). `--estimate` prices a comparison
+  without any API call. Documented in `docs/BENCHMARK.md`; covered by `tests/test_benchmark_models.py`, which includes an
+  end-to-end run of two mock models on a generated PDF.
+- T4 provider `compatible`: any OpenAI-compatible endpoint (`T4_LLM_BASE_URL`, `T4_LLM_API_KEY`), including self-hosted
+  servers, with the same prompt, JSON mode, temperature 0, response cache and post-LLM guards as the `openai` provider. The
+  endpoint is part of the cache key, so two endpoints serving the same model name do not share cached responses. No change
+  to the prompt, the guards, the schema or any scoring rule.
 - `data/research_corpus_checksums.csv`: SHA-1 checksum, T1 identifier and page count of each of the 2,601 PDF files of the study
   corpus (2,458 analysed, 143 duplicates), exported from T1's `documents.csv`. No file name, title or content.
   `tests/test_corpus_checksums.py` checks its structure and that it holds no file name.
 - Zenodo concept DOI `10.5281/zenodo.25464349` (all versions) in the README (badge and citation section) and in `CITATION.cff`
   (`doi`, `identifiers`); `tests/test_release_metadata.py` accepts this DOI only.
+
+### Changed
+- `scripts/compare_with_baseline.py`: the source check now also compares, statement by statement, the parts of
+  `t4_llm_extract.py` that decide what is sent to a model and what is kept from its answer (`PROMPT_VERSION`,
+  `LLM_FIELDS`, `SYSTEM_PROMPT`, `KEEP_KEYS`, `OCCURRENCE_VARS`, the four guard regular expressions,
+  `select_passages`, `user_prompt` and `to_records`). Adding a provider therefore no longer fails the check, while any
+  change to the prompt, the passage selector or the guards does — including one that leaves the T1-T4 outputs identical.
 
 ### Removed
 - `docs/FINAL_REPORT.md` and `docs/IMPROVEMENT_PLAN.md`: internal working notes of the reproducibility revision. Their
